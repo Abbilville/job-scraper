@@ -1,115 +1,7 @@
 {
-  "last_updated": "2026-11-28T11:02:37.784867+00:00",
+  "last_updated": "2026-11-28T19:15:08.846276+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4490586717": {
-      "title": "技术销售工程师",
-      "company": "BLUETTI",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490586717",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:39.904527+00:00",
-      "status": "sent"
-    },
-    "li-4489565069": {
-      "title": "System Integration",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489565069",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:42.055735+00:00",
-      "status": "sent"
-    },
-    "li-4489563785": {
-      "title": "Technical Support EDC",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489563785",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:43.405309+00:00",
-      "status": "sent"
-    },
-    "li-4488910675": {
-      "title": "System Analyst",
-      "company": "Diksha Technologies",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488910675",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:44.619655+00:00",
-      "status": "sent"
-    },
-    "li-4489562251": {
-      "title": "Middle DevOps Engineer",
-      "company": "PT Evolusi Teknologi Solusi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489562251",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:46.433962+00:00",
-      "status": "sent"
-    },
-    "li-4489566132": {
-      "title": "Site Reliability Engineer",
-      "company": "StraitsX",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489566132",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:47.637674+00:00",
-      "status": "sent"
-    },
-    "li-4490596205": {
-      "title": "Site Reliability Engineer",
-      "company": "StraitsX",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490596205",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:48.994746+00:00",
-      "status": "sent"
-    },
-    "li-4490577987": {
-      "title": "Support Engineer - Data & Infrastructure",
-      "company": "ATI Business Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490577987",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:50.276630+00:00",
-      "status": "sent"
-    },
-    "li-4488915992": {
-      "title": "Engineering Manager",
-      "company": "Aliz",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488915992",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:51.459770+00:00",
-      "status": "sent"
-    },
-    "li-4489554315": {
-      "title": "Technical Delivery Manager - Life Insurance",
-      "company": "Nityo Infotech Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489554315",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:52.969672+00:00",
-      "status": "sent"
-    },
-    "li-4489547679": {
-      "title": "Data Engineer (Middle Level)",
-      "company": "Nityo Infotech Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489547679",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:54.201161+00:00",
-      "status": "sent"
-    },
-    "li-4490583873": {
-      "title": "Graduate Analyst - Summer 2027",
-      "company": "Rystad Energy",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490583873",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:55.361781+00:00",
-      "status": "sent"
-    },
     "li-4489547884": {
       "title": "Engineering Manager, Unified API",
       "company": "StraitsX",
@@ -9000,6 +8892,114 @@
       "job_url": "https://www.linkedin.com/jobs/view/4461969072",
       "date_posted": "2026-11-28",
       "first_seen": "2026-11-28T11:02:37.784728+00:00",
+      "status": "sent"
+    },
+    "li-4461952438": {
+      "title": "BCG Platinion AI Tech Architect (Hiring across Singapore, Malaysia, Thailand, Indonesia)",
+      "company": "Boston Consulting Group (BCG)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4461952438",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:14:54.732928+00:00",
+      "status": "rejected"
+    },
+    "li-4495382616": {
+      "title": "Data Warehouse Intern",
+      "company": "tiket.com",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495382616",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:14:54.873415+00:00",
+      "status": "sent"
+    },
+    "li-4479383947": {
+      "title": "Deliveries Demand Strategy, Assistant Manager",
+      "company": "Grab",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4479383947",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:14:55.983352+00:00",
+      "status": "sent"
+    },
+    "li-4471892384": {
+      "title": "Hybrid BI & Azure Data Engineer",
+      "company": "Thales",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4471892384",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:14:57.374197+00:00",
+      "status": "sent"
+    },
+    "li-4495349943": {
+      "title": "DevOps Dev",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495349943",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:14:58.602787+00:00",
+      "status": "sent"
+    },
+    "li-4453521065": {
+      "title": "FORECASTING",
+      "company": "Brink’s Inc",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4453521065",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:14:59.947745+00:00",
+      "status": "sent"
+    },
+    "li-4434123191": {
+      "title": "Finance Control Analyst",
+      "company": "JTI",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4434123191",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:15:01.329725+00:00",
+      "status": "sent"
+    },
+    "li-4477385453": {
+      "title": "Specialist, Allocator",
+      "company": "adidas",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4477385453",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:15:03.329643+00:00",
+      "status": "sent"
+    },
+    "li-4480825780": {
+      "title": "Performance Marketing Executive (Shopee, Lazada, Tiktok Ads)",
+      "company": "Intrepid Asia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4480825780",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:15:04.674217+00:00",
+      "status": "sent"
+    },
+    "li-4495384134": {
+      "title": "Management Trainee",
+      "company": "Vplus Global Jakarta",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495384134",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:15:05.970275+00:00",
+      "status": "sent"
+    },
+    "li-4495383141": {
+      "title": "Business Advisor",
+      "company": "PT Trans Hybrid Communication",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495383141",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:15:07.572170+00:00",
+      "status": "sent"
+    },
+    "li-4495375644": {
+      "title": "Presales Staff (Telco)",
+      "company": "PT. Intikom Berlian Mustika",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495375644",
+      "date_posted": "2026-11-28",
+      "first_seen": "2026-11-28T19:15:08.846101+00:00",
       "status": "sent"
     }
   }
