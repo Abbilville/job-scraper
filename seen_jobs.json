@@ -1,61 +1,7 @@
 {
-  "last_updated": "2026-11-29T01:44:40.310589+00:00",
+  "last_updated": "2026-11-29T11:11:08.192196+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4490591329": {
-      "title": "Market & Liquidity Risk Analytics & Methodology",
-      "company": "KB Bank",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490591329",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:57.993009+00:00",
-      "status": "sent"
-    },
-    "li-4479789884": {
-      "title": "Commercial Enablement Manager",
-      "company": "Pfizer",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4479789884",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:59.182926+00:00",
-      "status": "sent"
-    },
-    "li-4490592625": {
-      "title": "Chartist / Data Analyst",
-      "company": "Populix",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490592625",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:00.358984+00:00",
-      "status": "sent"
-    },
-    "li-4489575334": {
-      "title": "Ecommerce Manager",
-      "company": "Publicis Groupe Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489575334",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:01.571655+00:00",
-      "status": "sent"
-    },
-    "li-4489541872": {
-      "title": "Ecommerce Manager",
-      "company": "PT Auraluxe Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489541872",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:02.853340+00:00",
-      "status": "sent"
-    },
-    "li-4479787954": {
-      "title": "CFC Excellence Manager",
-      "company": "Pfizer",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4479787954",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:04.085671+00:00",
-      "status": "sent"
-    },
     "li-4489563276": {
       "title": "Technical Project Manager",
       "company": "PT IDstar Cipta Teknologi (IDstar)",
@@ -9000,6 +8946,60 @@
       "job_url": "https://www.linkedin.com/jobs/view/4495395482",
       "date_posted": "2026-11-29",
       "first_seen": "2026-11-29T01:44:40.310454+00:00",
+      "status": "sent"
+    },
+    "li-4462853450": {
+      "title": "Technology Architect",
+      "company": "PT Chandra Asri Pacific Tbk",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4462853450",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T11:11:03.192731+00:00",
+      "status": "rejected"
+    },
+    "li-4461989409": {
+      "title": "Distribution Strategy - Zurich General Takaful Indonesia",
+      "company": "Zurich Insurance",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4461989409",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T11:11:03.313659+00:00",
+      "status": "sent"
+    },
+    "li-4496079277": {
+      "title": "Strategic Planning Analyst",
+      "company": "PT Elnusa Tbk",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496079277",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T11:11:04.509770+00:00",
+      "status": "sent"
+    },
+    "li-4494290065": {
+      "title": "Commercial Excellence Manager, Emerging Markets SEA",
+      "company": "Edrington",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4494290065",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T11:11:05.669785+00:00",
+      "status": "sent"
+    },
+    "li-4461989410": {
+      "title": "Digital Project Manager - Zurich Asuransi Indonesia",
+      "company": "Zurich Insurance",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4461989410",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T11:11:06.946206+00:00",
+      "status": "sent"
+    },
+    "li-4441076717": {
+      "title": "Application Engineer",
+      "company": "Johnson Controls",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4441076717",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T11:11:08.192039+00:00",
       "status": "sent"
     }
   }
