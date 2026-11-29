@@ -1,16 +1,7 @@
 {
-  "last_updated": "2026-11-28T19:15:08.846276+00:00",
+  "last_updated": "2026-11-29T01:44:40.310589+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4489547884": {
-      "title": "Engineering Manager, Unified API",
-      "company": "StraitsX",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489547884",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:37:56.610009+00:00",
-      "status": "sent"
-    },
     "li-4490591329": {
       "title": "Market & Liquidity Risk Analytics & Methodology",
       "company": "KB Bank",
@@ -9000,6 +8991,15 @@
       "job_url": "https://www.linkedin.com/jobs/view/4495375644",
       "date_posted": "2026-11-28",
       "first_seen": "2026-11-28T19:15:08.846101+00:00",
+      "status": "sent"
+    },
+    "li-4495395482": {
+      "title": "Golang Backend Developer",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495395482",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T01:44:40.310454+00:00",
       "status": "sent"
     }
   }
