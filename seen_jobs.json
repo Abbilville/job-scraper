@@ -1,106 +1,7 @@
 {
-  "last_updated": "2026-11-29T11:11:08.192196+00:00",
+  "last_updated": "2026-11-29T19:39:54.319057+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4489563276": {
-      "title": "Technical Project Manager",
-      "company": "PT IDstar Cipta Teknologi (IDstar)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489563276",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:05.402417+00:00",
-      "status": "sent"
-    },
-    "li-4490598369": {
-      "title": "(2026 - BA) Business Analyst",
-      "company": "PT IKONSULTAN INOVATAMA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490598369",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:06.621060+00:00",
-      "status": "sent"
-    },
-    "li-4481683143": {
-      "title": "Commercial Development (temporary/contract-based)",
-      "company": "L'Oréal",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4481683143",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:07.917444+00:00",
-      "status": "sent"
-    },
-    "li-4464513332": {
-      "title": "Freelance Oracle Functional Consultant - SCM",
-      "company": "ABeam Consulting Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4464513332",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:09.310845+00:00",
-      "status": "sent"
-    },
-    "li-4489570619": {
-      "title": "IT Product Operation untuk Fintech/Banking/Digital Payment",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489570619",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:12.512343+00:00",
-      "status": "sent"
-    },
-    "li-4464524163": {
-      "title": "Freelance Oracle Functional Consultant - FIN",
-      "company": "ABeam Consulting Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4464524163",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:14.014383+00:00",
-      "status": "sent"
-    },
-    "li-4481360516": {
-      "title": "Oncology Brand Manager",
-      "company": "AstraZeneca",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4481360516",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:15.235459+00:00",
-      "status": "sent"
-    },
-    "li-4489546830": {
-      "title": "Information Technology Project Manager",
-      "company": "NawaData",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489546830",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:16.414628+00:00",
-      "status": "sent"
-    },
-    "li-4490591647": {
-      "title": "(2026 - PM) Project Manager – Custom Application",
-      "company": "PT IKONSULTAN INOVATAMA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490591647",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:17.793284+00:00",
-      "status": "sent"
-    },
-    "li-4489561832": {
-      "title": "SAP Modul FI-AA (Asset Accounting)",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489561832",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:19.040445+00:00",
-      "status": "sent"
-    },
-    "li-4489541927": {
-      "title": "Management Trainee Program",
-      "company": "Life at Viction",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489541927",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:20.203005+00:00",
-      "status": "sent"
-    },
     "li-4437035227": {
       "title": "SAP FICO Consultant",
       "company": "ABeam Consulting Indonesia",
@@ -9000,6 +8901,105 @@
       "job_url": "https://www.linkedin.com/jobs/view/4441076717",
       "date_posted": "2026-11-29",
       "first_seen": "2026-11-29T11:11:08.192039+00:00",
+      "status": "sent"
+    },
+    "li-4324980219": {
+      "title": "Data Scientist",
+      "company": "Kredivo Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4324980219",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:41.939003+00:00",
+      "status": "sent"
+    },
+    "li-4495615587": {
+      "title": "TikTok Shop by Tokopedia - Channel Operations Specialist, Shopping Center - Indonesia",
+      "company": "TikTok",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495615587",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:43.037391+00:00",
+      "status": "sent"
+    },
+    "li-4495604943": {
+      "title": "Platform Engineer",
+      "company": "Pintarnya",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495604943",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:44.197560+00:00",
+      "status": "sent"
+    },
+    "li-4495622188": {
+      "title": "Data Engineer",
+      "company": "Insura Media Solusi",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495622188",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:45.340135+00:00",
+      "status": "sent"
+    },
+    "li-4488769160": {
+      "title": "Tencent Cloud – Solution Architecture Intern, Gen AI & Cloud(Indoensia)",
+      "company": "Tencent",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4488769160",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:46.502573+00:00",
+      "status": "sent"
+    },
+    "in-6561b525442fc360": {
+      "title": "Fullstack Developer",
+      "company": "TOPMOON",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=6561b525442fc360",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:48.325229+00:00",
+      "status": "sent"
+    },
+    "li-4463192820": {
+      "title": "Engineer, Systems - Datacenter",
+      "company": "CommScope",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4463192820",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:49.416612+00:00",
+      "status": "sent"
+    },
+    "li-4495607805": {
+      "title": "Solution Business Partner SME",
+      "company": "Hypernet Technologies",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495607805",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:50.652014+00:00",
+      "status": "sent"
+    },
+    "li-4495606844": {
+      "title": "Junior Product/IT Operation (Berpengalaman dengan Monitoring Tools)",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495606844",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:51.849771+00:00",
+      "status": "sent"
+    },
+    "li-4495623278": {
+      "title": "Junior IT Operations L1/System Engineer L1/IT Engineer L1.",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495623278",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:53.016262+00:00",
+      "status": "sent"
+    },
+    "li-4495617388": {
+      "title": "Junior SAP Functional/Consultant Modul FI-AA (Asset Accounting) or FICO or MM",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495617388",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-29T19:39:54.318883+00:00",
       "status": "sent"
     }
   }
