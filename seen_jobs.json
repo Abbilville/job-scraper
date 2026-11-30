@@ -1,340 +1,7 @@
 {
-  "last_updated": "2026-11-30T02:18:50.259071+00:00",
+  "last_updated": "2026-11-30T12:35:24.526952+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4489591212": {
-      "title": "Marketing Manager (Consumer Electronic Gadget and Accessories)",
-      "company": "Blibli",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489591212",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:09.843905+00:00",
-      "status": "sent"
-    },
-    "li-4489578833": {
-      "title": "Software Engineer",
-      "company": "Pinhome",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489578833",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:11.068763+00:00",
-      "status": "sent"
-    },
-    "li-4489592698": {
-      "title": "Ingénieur logiciel",
-      "company": "jarakadev",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489592698",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:12.405940+00:00",
-      "status": "sent"
-    },
-    "li-4488953467": {
-      "title": "Controls Engineer",
-      "company": "Johnson Controls",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488953467",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:13.711676+00:00",
-      "status": "sent"
-    },
-    "li-4490741930": {
-      "title": "Hardware Engineer (Imaging & Field Devices)",
-      "company": "Hadl.ai",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490741930",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:14.996145+00:00",
-      "status": "sent"
-    },
-    "li-4490748858": {
-      "title": "Professional Services Consultant",
-      "company": "NetApp",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490748858",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:16.270021+00:00",
-      "status": "sent"
-    },
-    "li-4482830645": {
-      "title": "AI Platform Engineer",
-      "company": "TechConnect",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4482830645",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:17.479003+00:00",
-      "status": "sent"
-    },
-    "li-4436194486": {
-      "title": "Cybersecurity Engineer",
-      "company": "TechConnect",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4436194486",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:18.740449+00:00",
-      "status": "sent"
-    },
-    "li-4490708486": {
-      "title": "Inclusive Growth Analyst (Re-advertisement)[Open to internal and external applicants]",
-      "company": "International Civil Aviation Organization",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490708486",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:19.927592+00:00",
-      "status": "sent"
-    },
-    "li-4440034412": {
-      "title": "Marketing Intelligence",
-      "company": "TechConnect",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4440034412",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:21.244790+00:00",
-      "status": "sent"
-    },
-    "li-4490769368": {
-      "title": "Credit Reviewer - Commercial & Corporate",
-      "company": "Amar Bank",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490769368",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:22.442448+00:00",
-      "status": "sent"
-    },
-    "li-4489599399": {
-      "title": "Controlling Manager",
-      "company": "Siemens",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489599399",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:23.764318+00:00",
-      "status": "sent"
-    },
-    "li-4490764100": {
-      "title": "Expression of Interest - IT Specialist – Design Reviewer (Port & Infrastructure Construction)",
-      "company": "Worley",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490764100",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:25.026442+00:00",
-      "status": "sent"
-    },
-    "li-4437160396": {
-      "title": "Monitoring",
-      "company": "Brink’s Inc",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4437160396",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:26.324745+00:00",
-      "status": "sent"
-    },
-    "li-4453413462": {
-      "title": "Solution Consultant 2",
-      "company": "Palo Alto Networks",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4453413462",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:27.844913+00:00",
-      "status": "sent"
-    },
-    "li-4490523206": {
-      "title": "Management Representative & PDCA Analyst - AIS",
-      "company": "PT Astra International Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490523206",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-14T03:53:41.399776+00:00",
-      "status": "sent"
-    },
-    "li-4490511766": {
-      "title": "ATN - Risk Analyst",
-      "company": "PT Astra International Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490511766",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-14T03:53:42.671677+00:00",
-      "status": "sent"
-    },
-    "li-4489849642": {
-      "title": "Management Trainee - Jakarta (Jabodetabek Area)",
-      "company": "Life at Viction",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489849642",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T03:53:43.927172+00:00",
-      "status": "sent"
-    },
-    "li-4489859079": {
-      "title": "Management Trainee - Jakarta (Jabodetabek Area)",
-      "company": "Viction Generation",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489859079",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T03:53:45.143094+00:00",
-      "status": "sent"
-    },
-    "li-4491001741": {
-      "title": "Specialist, Advisory Services, Southeast Asia",
-      "company": "Women's World Banking",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491001741",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-14T03:53:46.334279+00:00",
-      "status": "sent"
-    },
-    "li-4489846778": {
-      "title": "Sap B1 support consultan",
-      "company": "PT Anugrah Visi Inti Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489846778",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T03:53:47.558396+00:00",
-      "status": "sent"
-    },
-    "li-4489859205": {
-      "title": "Management Trainee (Jakarta)",
-      "company": "Viction Generation",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489859205",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T03:53:48.908921+00:00",
-      "status": "sent"
-    },
-    "li-4489857250": {
-      "title": "Design Operations",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489857250",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T03:53:50.123329+00:00",
-      "status": "sent"
-    },
-    "li-4489854258": {
-      "title": "Internship",
-      "company": "Generali Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489854258",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T03:53:51.281996+00:00",
-      "status": "sent"
-    },
-    "li-4489865829": {
-      "title": "Consultant, Services Project Program Management",
-      "company": "Dell Technologies",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489865829",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:35.308399+00:00",
-      "status": "rejected"
-    },
-    "li-4464862010": {
-      "title": "T&T Consultant - Technology Strategy & Transformation - ID",
-      "company": "Deloitte",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4464862010",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:35.679078+00:00",
-      "status": "sent"
-    },
-    "li-4479024333": {
-      "title": "Fraud Operations Manager",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4479024333",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:36.941318+00:00",
-      "status": "sent"
-    },
-    "li-4489562379": {
-      "title": "Golang Dev",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489562379",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:38.257965+00:00",
-      "status": "sent"
-    },
-    "li-4437006185": {
-      "title": "Sales Application Engineer",
-      "company": "Siemens Energy",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4437006185",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:39.424777+00:00",
-      "status": "sent"
-    },
-    "li-4455416763": {
-      "title": "Pricing Analyst - Zurich Asuransi Indonesia",
-      "company": "Zurich Insurance",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4455416763",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:40.664005+00:00",
-      "status": "sent"
-    },
-    "li-4473140278": {
-      "title": "Manager, Production Finance - Indonesia",
-      "company": "Netflix",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4473140278",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:41.928112+00:00",
-      "status": "sent"
-    },
-    "li-4491071166": {
-      "title": "Intern - Channel & Partner Operations",
-      "company": "aCommerce",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491071166",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:43.160457+00:00",
-      "status": "sent"
-    },
-    "li-4474153700": {
-      "title": "Market Category Manager, Marketing Procurement(SEA)",
-      "company": "Diageo",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4474153700",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:44.342771+00:00",
-      "status": "sent"
-    },
-    "li-4489869571": {
-      "title": "Product Manager EDC (Tech IT).",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489869571",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:45.703936+00:00",
-      "status": "sent"
-    },
-    "li-4489868513": {
-      "title": "Design Ops / Design Operations. ( Tech Bank IT ).",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489868513",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T12:39:47.026201+00:00",
-      "status": "sent"
-    },
-    "li-4456766592": {
-      "title": "Controls Engineer - CGK, AWS Control, Deployment and Service Team",
-      "company": "Amazon Web Services (AWS)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4456766592",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T19:34:36.027737+00:00",
-      "status": "rejected"
-    },
-    "li-4446968739": {
-      "title": "Mobile Engineer - Client User & Transaction",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4446968739",
-      "date_posted": "2026-11-14",
-      "first_seen": "2026-11-14T19:34:37.097883+00:00",
-      "status": "sent"
-    },
     "li-4434540861": {
       "title": "Anaplan Consultant (Managerial)",
       "company": "EY",
@@ -9000,6 +8667,339 @@
       "job_url": "https://www.linkedin.com/jobs/view/4495648276",
       "date_posted": "2026-11-29",
       "first_seen": "2026-11-30T02:18:50.258904+00:00",
+      "status": "sent"
+    },
+    "in-f44ba562be8ba05b": {
+      "title": "Project Manager",
+      "company": "Motorola Solutions",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=f44ba562be8ba05b",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:47.051867+00:00",
+      "status": "rejected"
+    },
+    "in-d8b7395afa30b12e": {
+      "title": "Product Engineering Specialist - Indonesia",
+      "company": "Atlas Copco Group",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=d8b7395afa30b12e",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:47.051885+00:00",
+      "status": "rejected"
+    },
+    "li-4495922059": {
+      "title": "Dept Head, AI Engineer",
+      "company": "PT. Integra Putra Mandiri",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495922059",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:47.051889+00:00",
+      "status": "rejected"
+    },
+    "li-4494519604": {
+      "title": "Technical data analyst/ Sr Data engineer",
+      "company": "Accord Innovations",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4494519604",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:47.051892+00:00",
+      "status": "rejected"
+    },
+    "in-3e2c00397a4b26c3": {
+      "title": "Full Stack Developer (Golang)",
+      "company": "PT Shapeup Fitness Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=3e2c00397a4b26c3",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:47.051895+00:00",
+      "status": "rejected"
+    },
+    "li-4488826511": {
+      "title": "Sr Marketing Manager",
+      "company": "Visa",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4488826511",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:47.051898+00:00",
+      "status": "rejected"
+    },
+    "in-92b2a6673fd57c99": {
+      "title": "Strategic & Planning Digital & Sustainability, Associate",
+      "company": "Grab",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=92b2a6673fd57c99",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:47.173197+00:00",
+      "status": "sent"
+    },
+    "li-4495934666": {
+      "title": "Strategic & Planning Digital & Sustainability, Associate",
+      "company": "Grab",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495934666",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:48.304092+00:00",
+      "status": "sent"
+    },
+    "li-4454528732": {
+      "title": "Product Associate (Talent Pool)",
+      "company": "Garena",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4454528732",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:49.468229+00:00",
+      "status": "sent"
+    },
+    "in-9bd05188f6a6ace7": {
+      "title": "Pre-Sales Engineer Intern",
+      "company": "Motorola Solutions",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=9bd05188f6a6ace7",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:50.613160+00:00",
+      "status": "sent"
+    },
+    "in-ec2eb8bcbe1753c0": {
+      "title": "Data Center Infrastructure Engineer",
+      "company": "Amazon.com",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=ec2eb8bcbe1753c0",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:51.754631+00:00",
+      "status": "sent"
+    },
+    "li-4495931580": {
+      "title": "SAP ABAP",
+      "company": "Lancesoft Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495931580",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:52.904547+00:00",
+      "status": "sent"
+    },
+    "li-4491134205": {
+      "title": "Data & Automation Engineer (Production System)",
+      "company": "DELOS",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491134205",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:54.042001+00:00",
+      "status": "sent"
+    },
+    "li-4495933246": {
+      "title": "DevOps Engineer",
+      "company": "Bit Group Asia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495933246",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:55.227783+00:00",
+      "status": "sent"
+    },
+    "li-4495916662": {
+      "title": "Cloud Engineer",
+      "company": "Glints",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495916662",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:56.486364+00:00",
+      "status": "sent"
+    },
+    "li-4495923573": {
+      "title": "Junior Data Engineer",
+      "company": "PT IDstar Cipta Teknologi (IDstar)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495923573",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:57.629574+00:00",
+      "status": "sent"
+    },
+    "li-4495906547": {
+      "title": "Cloud Engineer",
+      "company": "Glints",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495906547",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:34:58.859566+00:00",
+      "status": "sent"
+    },
+    "li-4494517692": {
+      "title": "CYME Application Engineer - APAC",
+      "company": "Eaton",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4494517692",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:00.032242+00:00",
+      "status": "sent"
+    },
+    "li-4495908779": {
+      "title": "Technical Engineer - Security",
+      "company": "Synnex Metrodata Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495908779",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:01.425150+00:00",
+      "status": "sent"
+    },
+    "li-4495931585": {
+      "title": "Product Engineering Specialist - Indonesia",
+      "company": "Atlas Copco Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495931585",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:02.698102+00:00",
+      "status": "sent"
+    },
+    "li-4495910271": {
+      "title": "Application Engineer",
+      "company": "PT Gamma Mitra Lestari",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495910271",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:03.874698+00:00",
+      "status": "sent"
+    },
+    "li-4495901357": {
+      "title": "技術営業兼コーディネーター",
+      "company": "JAC Recruitment",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495901357",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:05.099843+00:00",
+      "status": "sent"
+    },
+    "li-4494531200": {
+      "title": "AI Strategy & Consulting Manager",
+      "company": "Artefact",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4494531200",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:06.285797+00:00",
+      "status": "sent"
+    },
+    "li-4496320922": {
+      "title": "Pre-Sales Engineer Intern",
+      "company": "Motorola Solutions",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496320922",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:07.446618+00:00",
+      "status": "sent"
+    },
+    "li-4495694996": {
+      "title": "Sales Engineer (Industrial Projects & MRO)",
+      "company": "TATea",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495694996",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:08.613405+00:00",
+      "status": "sent"
+    },
+    "li-4495915081": {
+      "title": "Data Analyst",
+      "company": "Tech Troops",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495915081",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:09.841921+00:00",
+      "status": "sent"
+    },
+    "li-4339110504": {
+      "title": "Intern - Professional",
+      "company": "FedEx",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4339110504",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:11.479857+00:00",
+      "status": "sent"
+    },
+    "li-4496321387": {
+      "title": "Machine Learning Intern",
+      "company": "NRI Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496321387",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:12.680907+00:00",
+      "status": "sent"
+    },
+    "li-4495922625": {
+      "title": "Category Management",
+      "company": "Nityo Infotech Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495922625",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:14.586042+00:00",
+      "status": "sent"
+    },
+    "li-4496324923": {
+      "title": "CRM Manager (Retail)",
+      "company": "Michael Page",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496324923",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:15.821299+00:00",
+      "status": "sent"
+    },
+    "li-4495905573": {
+      "title": "Digital Contact & Incident Management Specialist",
+      "company": "PT Bank Raya Indonesia Tbk.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495905573",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:16.935801+00:00",
+      "status": "sent"
+    },
+    "li-4496325798": {
+      "title": "Specialist - Product Commercialization",
+      "company": "Meiyume",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496325798",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:18.147277+00:00",
+      "status": "sent"
+    },
+    "li-4494533481": {
+      "title": "Innovation & Commercialization Manager",
+      "company": "PepsiCo",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4494533481",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:19.295539+00:00",
+      "status": "sent"
+    },
+    "li-4495927522": {
+      "title": "Product Management Intern",
+      "company": "Kinobi AI",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495927522",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:20.602998+00:00",
+      "status": "sent"
+    },
+    "li-4436320286": {
+      "title": "Business Manager - Niche Multi-Brand Store",
+      "company": "LUXASIA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4436320286",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:21.850864+00:00",
+      "status": "sent"
+    },
+    "li-4495932219": {
+      "title": "Finance Transformation Analyst",
+      "company": "JAPFA Food",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495932219",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:23.249261+00:00",
+      "status": "sent"
+    },
+    "li-4496343000": {
+      "title": "Oracle Fusion Functional Consultant - SCM",
+      "company": "Michael Page",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496343000",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T12:35:24.526802+00:00",
       "status": "sent"
     }
   }
