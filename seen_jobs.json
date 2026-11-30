@@ -1,106 +1,7 @@
 {
-  "last_updated": "2026-11-29T19:39:54.319057+00:00",
+  "last_updated": "2026-11-30T02:18:50.259071+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4437035227": {
-      "title": "SAP FICO Consultant",
-      "company": "ABeam Consulting Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4437035227",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T13:38:21.448758+00:00",
-      "status": "sent"
-    },
-    "li-4490747855": {
-      "title": "Fullstack Developer ( Onsite Jakarta )",
-      "company": "Referensiin_Aja",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490747855",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:01.894519+00:00",
-      "status": "rejected"
-    },
-    "li-4465029514": {
-      "title": "Solution Architect Analyst - AID",
-      "company": "PT Astra International Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4465029514",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:01.894545+00:00",
-      "status": "rejected"
-    },
-    "li-4436181745": {
-      "title": "Financing Analytics & Modeling Division Head",
-      "company": "TechConnect",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4436181745",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:01.894550+00:00",
-      "status": "rejected"
-    },
-    "li-4489598165": {
-      "title": "Commerce Specialist, Large Customer Sales, Southeast Asia",
-      "company": "Google",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489598165",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:01.894554+00:00",
-      "status": "rejected"
-    },
-    "li-4481665880": {
-      "title": "Data Scientist (Product Analytics) - Financial Services",
-      "company": "Grab",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4481665880",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:02.093413+00:00",
-      "status": "sent"
-    },
-    "li-4453420375": {
-      "title": "SAP Material Management - Managerial Consultant",
-      "company": "EY",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4453420375",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:03.525015+00:00",
-      "status": "sent"
-    },
-    "li-4489578638": {
-      "title": "Business Improvement Manager",
-      "company": "Blibli",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489578638",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:04.696598+00:00",
-      "status": "sent"
-    },
-    "li-4464519081": {
-      "title": "Sales Analytics Executive",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4464519081",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:05.906075+00:00",
-      "status": "sent"
-    },
-    "li-4446710062": {
-      "title": "Process Improvement Executive - Ops",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4446710062",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:07.194023+00:00",
-      "status": "sent"
-    },
-    "li-4489585873": {
-      "title": "Business Function Implement Practitioner",
-      "company": "Accenture Southeast Asia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489585873",
-      "date_posted": "2026-11-13",
-      "first_seen": "2026-11-13T21:06:08.476252+00:00",
-      "status": "sent"
-    },
     "li-4489591212": {
       "title": "Marketing Manager (Consumer Electronic Gadget and Accessories)",
       "company": "Blibli",
@@ -9000,6 +8901,105 @@
       "job_url": "https://www.linkedin.com/jobs/view/4495617388",
       "date_posted": "2026-11-29",
       "first_seen": "2026-11-29T19:39:54.318883+00:00",
+      "status": "sent"
+    },
+    "li-4495669507": {
+      "title": "Solution Architect",
+      "company": "Digital Solusi Prima",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495669507",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:38.797256+00:00",
+      "status": "rejected"
+    },
+    "li-4495683079": {
+      "title": "Midd Data Engineer",
+      "company": "Insura Media Solusi",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495683079",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:39.048758+00:00",
+      "status": "sent"
+    },
+    "li-4495669537": {
+      "title": "Anaplan Consultant",
+      "company": "VISEO ASIA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495669537",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:40.287294+00:00",
+      "status": "sent"
+    },
+    "li-4495671428": {
+      "title": "Product Manager.",
+      "company": "Mobius Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495671428",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:41.445984+00:00",
+      "status": "sent"
+    },
+    "li-4495657795": {
+      "title": "IT Project Manager",
+      "company": "AMK Technology Sdn Bhd",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495657795",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:42.800064+00:00",
+      "status": "sent"
+    },
+    "li-4496096817": {
+      "title": "Marketplace Operations & Merchandising Specialist",
+      "company": "EPOS",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496096817",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:44.030288+00:00",
+      "status": "sent"
+    },
+    "li-4496305399": {
+      "title": "Ecommerce Growth & Performance Specialist",
+      "company": "EPOS",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496305399",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:45.454824+00:00",
+      "status": "sent"
+    },
+    "li-4495669418": {
+      "title": "Ecommerce Specialist",
+      "company": "CARESO",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495669418",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:46.624782+00:00",
+      "status": "sent"
+    },
+    "li-4495659959": {
+      "title": "Management Trainee (Sudirman)",
+      "company": "Viction One",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495659959",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:47.835268+00:00",
+      "status": "sent"
+    },
+    "li-4495670551": {
+      "title": "Management Trainee (Jakarta Selatan)",
+      "company": "Life at Viction",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495670551",
+      "date_posted": "2026-11-30",
+      "first_seen": "2026-11-30T02:18:49.036916+00:00",
+      "status": "sent"
+    },
+    "li-4495648276": {
+      "title": "Marketing Specialist",
+      "company": "Vplus Platinum 8 Indonesia (Official)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495648276",
+      "date_posted": "2026-11-29",
+      "first_seen": "2026-11-30T02:18:50.258904+00:00",
       "status": "sent"
     }
   }
