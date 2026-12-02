@@ -1,61 +1,7 @@
 {
-  "last_updated": "2026-12-01T05:20:31.934613+00:00",
+  "last_updated": "2026-12-02T00:38:09.870182+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4438599029": {
-      "title": "Territory Sales Manager - Data Centre",
-      "company": "Victaulic",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4438599029",
-      "date_posted": "2026-11-15",
-      "first_seen": "2026-11-15T18:08:05.013850+00:00",
-      "status": "sent"
-    },
-    "li-4490230450": {
-      "title": "Technical Manager",
-      "company": "PT.Ratech Artha Prima",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490230450",
-      "date_posted": "2026-11-15",
-      "first_seen": "2026-11-15T18:08:06.466760+00:00",
-      "status": "sent"
-    },
-    "li-4457524760": {
-      "title": "Forecasting",
-      "company": "Brink’s Inc",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4457524760",
-      "date_posted": "2026-11-15",
-      "first_seen": "2026-11-15T18:08:07.681960+00:00",
-      "status": "sent"
-    },
-    "li-4491251373": {
-      "title": "PRUStellar - Strategy Analyst Intern",
-      "company": "Prudential Syariah",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491251373",
-      "date_posted": "2026-11-15",
-      "first_seen": "2026-11-15T18:08:08.874539+00:00",
-      "status": "sent"
-    },
-    "li-4413954375": {
-      "title": "Monitoring",
-      "company": "Brink’s Inc",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4413954375",
-      "date_posted": "2026-11-15",
-      "first_seen": "2026-11-15T18:08:10.256852+00:00",
-      "status": "sent"
-    },
-    "li-4482657242": {
-      "title": "CU ODM Specialist",
-      "company": "Ericsson",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4482657242",
-      "date_posted": "2026-11-15",
-      "first_seen": "2026-11-15T18:08:11.474686+00:00",
-      "status": "sent"
-    },
     "li-4487994550": {
       "title": "IT Operations Manager (Banking - Experienced in Data Center)",
       "company": "HeadHunter",
@@ -9000,6 +8946,60 @@
       "job_url": "https://id.indeed.com/viewjob?jk=ab53a13bf28460cd",
       "date_posted": "2026-12-01",
       "first_seen": "2026-12-01T05:20:31.934401+00:00",
+      "status": "sent"
+    },
+    "in-407b22d6719d73d1": {
+      "title": "Assistant HR Data Engineering & Analytics Manager",
+      "company": "Kredivo Group",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=407b22d6719d73d1",
+      "date_posted": "2026-12-01",
+      "first_seen": "2026-12-02T00:38:03.543933+00:00",
+      "status": "sent"
+    },
+    "li-4497072962": {
+      "title": "Android Developer",
+      "company": "PT. Akhdani Reka Solusi",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497072962",
+      "date_posted": "2026-12-01",
+      "first_seen": "2026-12-02T00:38:04.741210+00:00",
+      "status": "sent"
+    },
+    "li-4496275430": {
+      "title": "JAVA DEVELOPER – APLIKASI PERBANKAN",
+      "company": "PT NEXUS WIDE INDONESIA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496275430",
+      "date_posted": "2026-12-01",
+      "first_seen": "2026-12-02T00:38:05.972816+00:00",
+      "status": "sent"
+    },
+    "li-4497084820": {
+      "title": "Production Support Services",
+      "company": "PT. Kairos Utama Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497084820",
+      "date_posted": "2026-12-01",
+      "first_seen": "2026-12-02T00:38:07.410451+00:00",
+      "status": "sent"
+    },
+    "in-badf5dc1b8f0d797": {
+      "title": "HRIS - Product Manager",
+      "company": "Seven Retail",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=badf5dc1b8f0d797",
+      "date_posted": "2026-12-01",
+      "first_seen": "2026-12-02T00:38:08.687833+00:00",
+      "status": "sent"
+    },
+    "in-f6de748648b7d38b": {
+      "title": "Assistant Operations Manager - Fuel",
+      "company": "Bureau Veritas",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=f6de748648b7d38b",
+      "date_posted": "2026-12-01",
+      "first_seen": "2026-12-02T00:38:09.870022+00:00",
       "status": "sent"
     }
   }
