@@ -1,115 +1,7 @@
 {
-  "last_updated": "2026-12-04T14:09:42.297551+00:00",
+  "last_updated": "2026-12-04T22:15:00.094496+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4479985282": {
-      "title": "Data Engineer",
-      "company": "Beyondsoft Singapore",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4479985282",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:34:50.255616+00:00",
-      "status": "sent"
-    },
-    "li-4490981533": {
-      "title": "Presales Engineer",
-      "company": "Zettagrid Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490981533",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:34:51.423660+00:00",
-      "status": "sent"
-    },
-    "li-4490992270": {
-      "title": "Gen AI Developer",
-      "company": "Lancesoft Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490992270",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:34:52.626339+00:00",
-      "status": "sent"
-    },
-    "li-4490197016": {
-      "title": "Presales Enterprise - Medan",
-      "company": "PT Link Net Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490197016",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:34:55.666814+00:00",
-      "status": "sent"
-    },
-    "li-4490981842": {
-      "title": "Business Development (IT Solution)",
-      "company": "Lanterna Learning",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490981842",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:34:56.862394+00:00",
-      "status": "sent"
-    },
-    "li-4490972922": {
-      "title": "Implementation Consultant",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490972922",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:34:58.094651+00:00",
-      "status": "sent"
-    },
-    "li-4490983826": {
-      "title": "Kotlin Dev",
-      "company": "Accord Innovations",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490983826",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:34:59.358816+00:00",
-      "status": "sent"
-    },
-    "li-4490165912": {
-      "title": "Cyber Security Consultant - Penetration Testing ( APAC )",
-      "company": "Bitdefender",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490165912",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:01.638686+00:00",
-      "status": "sent"
-    },
-    "li-4491115045": {
-      "title": "DevOps Engineer",
-      "company": "Indocyber Global Teknologi, PT",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491115045",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:02.947118+00:00",
-      "status": "sent"
-    },
-    "li-4490997241": {
-      "title": "System Engineer L1",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490997241",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:04.226014+00:00",
-      "status": "sent"
-    },
-    "li-4490985385": {
-      "title": "System Analyst (.NET)",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490985385",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:05.686631+00:00",
-      "status": "sent"
-    },
-    "li-4491117012": {
-      "title": "IT Infra & Sys Engineer – Vulnerability Remediation (Insurance)",
-      "company": "KAZOKKU",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491117012",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:06.945579+00:00",
-      "status": "sent"
-    },
     "in-a2386bec76652ec3": {
       "title": "Application Services, Data & AI- Presales",
       "company": "SoftwareOne",
@@ -9000,6 +8892,114 @@
       "job_url": "https://www.linkedin.com/jobs/view/4497519189",
       "date_posted": "2026-12-04",
       "first_seen": "2026-12-04T14:09:42.297360+00:00",
+      "status": "sent"
+    },
+    "li-4454989700": {
+      "title": "Sales Data Analyst, Assistant Manager (IC)",
+      "company": "Kredivo Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4454989700",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:46.116991+00:00",
+      "status": "sent"
+    },
+    "li-4479498961": {
+      "title": "Sales Force Effectiveness Manager",
+      "company": "Procter & Gamble",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4479498961",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:47.288267+00:00",
+      "status": "sent"
+    },
+    "li-4498801176": {
+      "title": "TikTok Shop - Service Delivery Program Manager",
+      "company": "TikTok",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498801176",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:48.630151+00:00",
+      "status": "sent"
+    },
+    "li-4454740446": {
+      "title": "Technology Risk - Associate",
+      "company": "EY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4454740446",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:49.965159+00:00",
+      "status": "sent"
+    },
+    "li-4490387731": {
+      "title": "Data Engineer (Software Asset Management)",
+      "company": "Thales",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4490387731",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:51.159574+00:00",
+      "status": "sent"
+    },
+    "li-4438134081": {
+      "title": "Procurement Intelligent and AI Innovation",
+      "company": "TechConnect",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4438134081",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:52.362152+00:00",
+      "status": "sent"
+    },
+    "li-4498559674": {
+      "title": "Early Careers: 2027 Graduate Program - Corporate Risk & Broking Graduate Analyst - Indonesia",
+      "company": "WTW",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498559674",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:53.655481+00:00",
+      "status": "sent"
+    },
+    "li-4498563936": {
+      "title": "Systems iT Officer",
+      "company": "The Ritz-Carlton Hotel Company, L.L.C.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498563936",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:55.055312+00:00",
+      "status": "sent"
+    },
+    "li-4497384098": {
+      "title": "Technical Support Engineer",
+      "company": "PT BelFone Communications Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497384098",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:56.377169+00:00",
+      "status": "sent"
+    },
+    "li-4498560905": {
+      "title": "IT Staff Perbankan",
+      "company": "Mutualplus Global Resources",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498560905",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:57.648030+00:00",
+      "status": "sent"
+    },
+    "li-4453413462": {
+      "title": "Solution Consultant 2",
+      "company": "Palo Alto Networks",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4453413462",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:14:58.856534+00:00",
+      "status": "sent"
+    },
+    "li-4497564303": {
+      "title": "Data Center System Administrator",
+      "company": "Lenovo",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497564303",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-04T22:15:00.094357+00:00",
       "status": "sent"
     }
   }
