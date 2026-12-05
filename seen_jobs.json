@@ -1,52 +1,7 @@
 {
-  "last_updated": "2026-12-04T22:15:00.094496+00:00",
+  "last_updated": "2026-12-05T04:59:40.292339+00:00",
   "total_seen": 1000,
   "jobs": {
-    "in-a2386bec76652ec3": {
-      "title": "Application Services, Data & AI- Presales",
-      "company": "SoftwareOne",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=a2386bec76652ec3",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:08.126762+00:00",
-      "status": "sent"
-    },
-    "li-4490193038": {
-      "title": "Software Engineer (AI Training)",
-      "company": "Alignerr",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490193038",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:09.357271+00:00",
-      "status": "sent"
-    },
-    "li-4490182251": {
-      "title": "Data Engineer (Azure)",
-      "company": "VLink Inc",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490182251",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:10.772544+00:00",
-      "status": "sent"
-    },
-    "li-4490993113": {
-      "title": "Data Engineer",
-      "company": "Secure Company",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490993113",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:12.088298+00:00",
-      "status": "sent"
-    },
-    "li-4491103500": {
-      "title": "Tableau Developer",
-      "company": "Tvaksa Technologies Private Limited",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491103500",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:13.333388+00:00",
-      "status": "sent"
-    },
     "li-4490961292": {
       "title": "Analyst",
       "company": "Pt tirta intimizu nusantara",
@@ -9000,6 +8955,51 @@
       "job_url": "https://www.linkedin.com/jobs/view/4497564303",
       "date_posted": "2026-12-04",
       "first_seen": "2026-12-04T22:15:00.094357+00:00",
+      "status": "sent"
+    },
+    "li-4497385177": {
+      "title": "Java Developer_Spring Boot",
+      "company": "ONE INDONESIA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497385177",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T04:59:35.330039+00:00",
+      "status": "sent"
+    },
+    "li-4497383338": {
+      "title": "Power BI Developer",
+      "company": "PT. ELISTEC INFORMATIKA UTAMA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497383338",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T04:59:36.580339+00:00",
+      "status": "sent"
+    },
+    "li-4497596709": {
+      "title": "Finance Manager",
+      "company": "PT. CYK RESOURCES INDONESIA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497596709",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T04:59:37.800007+00:00",
+      "status": "sent"
+    },
+    "li-4497579694": {
+      "title": "Brand Finance Business Partner Manager",
+      "company": "PZ Cussons",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497579694",
+      "date_posted": "2026-12-04",
+      "first_seen": "2026-12-05T04:59:39.049632+00:00",
+      "status": "sent"
+    },
+    "in-70e8437a539a92ca": {
+      "title": "Brand Finance Business Partner Manager",
+      "company": "PZ Cussons",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=70e8437a539a92ca",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T04:59:40.292198+00:00",
       "status": "sent"
     }
   }
