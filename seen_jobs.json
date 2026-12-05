@@ -1,115 +1,7 @@
 {
-  "last_updated": "2026-12-05T04:59:40.292339+00:00",
+  "last_updated": "2026-12-05T14:50:48.437688+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4490961292": {
-      "title": "Analyst",
-      "company": "Pt tirta intimizu nusantara",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490961292",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:14.562216+00:00",
-      "status": "sent"
-    },
-    "li-4490989877": {
-      "title": "Business Consultant",
-      "company": "TAXSAM.CO",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490989877",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:15.730583+00:00",
-      "status": "sent"
-    },
-    "li-4490182342": {
-      "title": "Financial Planning and Analysis Manager",
-      "company": "Digital Realty Bersama",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490182342",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:16.936960+00:00",
-      "status": "sent"
-    },
-    "li-4490992924": {
-      "title": "Finance & Accounting Executive APAC",
-      "company": "Confidential Jobs",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490992924",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:18.129258+00:00",
-      "status": "sent"
-    },
-    "li-4490982379": {
-      "title": "SAP FICO Consultant (Immediate Joiner)",
-      "company": "Nityo Infotech Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490982379",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:19.336591+00:00",
-      "status": "sent"
-    },
-    "li-4490995591": {
-      "title": "IT Project Manager/BA",
-      "company": "BIT - Barito Technologies Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490995591",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:20.540487+00:00",
-      "status": "sent"
-    },
-    "li-4491114072": {
-      "title": "Information Technology Project Manager",
-      "company": "Asiatek Solusi Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491114072",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:21.781759+00:00",
-      "status": "sent"
-    },
-    "li-4490970945": {
-      "title": "Marketing Growth GTM",
-      "company": "Nityo Infotech Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490970945",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:22.985999+00:00",
-      "status": "sent"
-    },
-    "li-4490998250": {
-      "title": "Assistant Manager - PMO (AI Projects)",
-      "company": "ASIX",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490998250",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:24.229894+00:00",
-      "status": "sent"
-    },
-    "li-4490975805": {
-      "title": "Business Analyst",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490975805",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:25.762064+00:00",
-      "status": "sent"
-    },
-    "li-4490975930": {
-      "title": "Assistant Category Manager (E-commerce)",
-      "company": "Intrepid Asia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490975930",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:26.986049+00:00",
-      "status": "sent"
-    },
-    "li-4490990164": {
-      "title": "Technical Delivery Manager (Hybrid)",
-      "company": "Nityo Infotech Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490990164",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T05:35:28.248449+00:00",
-      "status": "sent"
-    },
     "li-4490973657": {
       "title": "Reasearch and Development Manager",
       "company": "Recruitment PT Anggana Catur Prima",
@@ -9000,6 +8892,114 @@
       "job_url": "https://id.indeed.com/viewjob?jk=70e8437a539a92ca",
       "date_posted": "2026-12-05",
       "first_seen": "2026-12-05T04:59:40.292198+00:00",
+      "status": "sent"
+    },
+    "li-4446051139": {
+      "title": "T&T Analyst/Consultant - Technology Strategy & Transformation (Telco) - ID",
+      "company": "Deloitte",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4446051139",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:33.783614+00:00",
+      "status": "sent"
+    },
+    "li-4481630046": {
+      "title": "SAP FSCM Consultant",
+      "company": "Accenture Southeast Asia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4481630046",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:35.027538+00:00",
+      "status": "sent"
+    },
+    "li-4464862010": {
+      "title": "T&T Consultant - Technology Strategy & Transformation - ID",
+      "company": "Deloitte",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4464862010",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:36.402928+00:00",
+      "status": "sent"
+    },
+    "li-4464844915": {
+      "title": "T&T Consultant - Technology Strategy & Transformation - ID",
+      "company": "Deloitte",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4464844915",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:37.702617+00:00",
+      "status": "sent"
+    },
+    "li-4464522180": {
+      "title": "Freelance Oracle Technical Consultant - EBS",
+      "company": "ABeam Consulting Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4464522180",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:38.902373+00:00",
+      "status": "sent"
+    },
+    "li-4497509449": {
+      "title": "Data Engineer (2 Years Experience)",
+      "company": "PT IDstar Cipta Teknologi (IDstar)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497509449",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:40.171809+00:00",
+      "status": "sent"
+    },
+    "li-4497743790": {
+      "title": "SIEM Engineer (Project Based)",
+      "company": "Lintasarta",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497743790",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:41.605555+00:00",
+      "status": "sent"
+    },
+    "li-4497740802": {
+      "title": "Junior UAT Tester",
+      "company": "AMK Technology Sdn Bhd",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497740802",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:42.934980+00:00",
+      "status": "sent"
+    },
+    "li-4497733847": {
+      "title": "Application Support",
+      "company": "PT Amber Solusi Internasional",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497733847",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:44.190940+00:00",
+      "status": "sent"
+    },
+    "li-4466075081": {
+      "title": "Technical Service Representative",
+      "company": "Sherwin-Williams",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4466075081",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:45.884593+00:00",
+      "status": "sent"
+    },
+    "li-4464524163": {
+      "title": "Freelance Oracle Functional Consultant - FIN",
+      "company": "ABeam Consulting Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4464524163",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:47.147513+00:00",
+      "status": "sent"
+    },
+    "in-3c4f6ba431b36d03": {
+      "title": "UAT Tester",
+      "company": "AMK Technology Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=3c4f6ba431b36d03",
+      "date_posted": "2026-12-05",
+      "first_seen": "2026-12-05T14:50:48.437540+00:00",
       "status": "sent"
     }
   }
