@@ -1,70 +1,7 @@
 {
-  "last_updated": "2026-12-05T22:04:42.499567+00:00",
+  "last_updated": "2026-12-06T04:40:16.435634+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4490442115": {
-      "title": "Business Analyst Staff",
-      "company": "PT. Tirta Sukses Perkasa (subsidiary of Indofood)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490442115",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:29.944484+00:00",
-      "status": "sent"
-    },
-    "li-4483296409": {
-      "title": "B2B Affiliate Intern",
-      "company": "tiket.com",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4483296409",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:31.220126+00:00",
-      "status": "sent"
-    },
-    "li-4483625586": {
-      "title": "Product Management Intern (Flight)",
-      "company": "tiket.com",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4483625586",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:32.524368+00:00",
-      "status": "sent"
-    },
-    "li-4491156539": {
-      "title": "Business Analyst, Indonesia (2027)",
-      "company": "Boston Consulting Group (BCG)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491156539",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:33.750621+00:00",
-      "status": "sent"
-    },
-    "li-4491121832": {
-      "title": "Back End Developer",
-      "company": "Course",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491121832",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:34.984743+00:00",
-      "status": "sent"
-    },
-    "li-4409286269": {
-      "title": "Frontend Developer",
-      "company": "NTT DATA, Inc.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4409286269",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:36.282093+00:00",
-      "status": "sent"
-    },
-    "li-4491170801": {
-      "title": "Programmer AS400",
-      "company": "PT Pronata Data Insani",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491170801",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:37.439412+00:00",
-      "status": "sent"
-    },
     "li-4491129823": {
       "title": "MIS & BI Officer",
       "company": "Puninar Logistics",
@@ -9000,6 +8937,69 @@
       "job_url": "https://www.linkedin.com/jobs/view/4474162017",
       "date_posted": "2026-12-05",
       "first_seen": "2026-12-05T22:04:42.499369+00:00",
+      "status": "sent"
+    },
+    "li-4497779280": {
+      "title": "SAP Consultant",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497779280",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T04:40:09.031517+00:00",
+      "status": "sent"
+    },
+    "li-4497759841": {
+      "title": "Business Development Engineer Trainee",
+      "company": "Eonchemicals Putra",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497759841",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T04:40:10.217020+00:00",
+      "status": "sent"
+    },
+    "in-bbddd5f1206fcf88": {
+      "title": "AI Data Collectors",
+      "company": "Robometrics AI",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=bbddd5f1206fcf88",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T04:40:11.598580+00:00",
+      "status": "sent"
+    },
+    "li-4497709907": {
+      "title": "Management Trainee",
+      "company": "Viction One",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497709907",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T04:40:12.768019+00:00",
+      "status": "sent"
+    },
+    "li-4497784043": {
+      "title": "Management Trainee Program",
+      "company": "Viction Icon",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497784043",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T04:40:13.943224+00:00",
+      "status": "sent"
+    },
+    "li-4498933872": {
+      "title": "Corporate Finance/Business Development Specialist (Renewable Energy & Investment)",
+      "company": "Paesa Pasindo Engineering",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498933872",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T04:40:15.120817+00:00",
+      "status": "sent"
+    },
+    "li-4497764842": {
+      "title": "IT Project Manager",
+      "company": "MSBU Konsultan",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497764842",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T04:40:16.435480+00:00",
       "status": "sent"
     }
   }
