@@ -1,97 +1,7 @@
 {
-  "last_updated": "2026-12-06T04:40:16.435634+00:00",
+  "last_updated": "2026-12-06T14:50:04.271182+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4491129823": {
-      "title": "MIS & BI Officer",
-      "company": "Puninar Logistics",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491129823",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:38.973670+00:00",
-      "status": "sent"
-    },
-    "li-4491146241": {
-      "title": "AI & Integration Engineer",
-      "company": "Metatech ID",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491146241",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:40.326113+00:00",
-      "status": "sent"
-    },
-    "li-4491131480": {
-      "title": "Associate Engineer",
-      "company": "Metatech ID",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491131480",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:41.657347+00:00",
-      "status": "sent"
-    },
-    "li-4491157749": {
-      "title": "ETL Developer",
-      "company": "Diksha Technologies",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491157749",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:42.868307+00:00",
-      "status": "sent"
-    },
-    "li-4491132548": {
-      "title": "IT Core System Development",
-      "company": "PT Bank Muamalat Indonesia Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491132548",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:44.090668+00:00",
-      "status": "sent"
-    },
-    "li-4491135470": {
-      "title": "Database Administrator",
-      "company": "PT. Trees Solutions",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491135470",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:45.391265+00:00",
-      "status": "sent"
-    },
-    "li-4409293066": {
-      "title": "Database Administrator",
-      "company": "NTT DATA, Inc.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4409293066",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:48.727885+00:00",
-      "status": "sent"
-    },
-    "li-4491163720": {
-      "title": "Odoo Functional",
-      "company": "Anysoft.ID",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491163720",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:49.933716+00:00",
-      "status": "sent"
-    },
-    "li-4409284382": {
-      "title": "TS Implementation Engineer (L1)",
-      "company": "NTT DATA, Inc.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4409284382",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:51.328511+00:00",
-      "status": "sent"
-    },
-    "li-4491121155": {
-      "title": "Voip Engineer",
-      "company": "Metatech ID",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491121155",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:52.624828+00:00",
-      "status": "sent"
-    },
     "li-4491157841": {
       "title": "Key Management Analyst",
       "company": "Lintasarta",
@@ -9000,6 +8910,96 @@
       "job_url": "https://www.linkedin.com/jobs/view/4497764842",
       "date_posted": "2026-12-06",
       "first_seen": "2026-12-06T04:40:16.435480+00:00",
+      "status": "sent"
+    },
+    "li-4479024333": {
+      "title": "Fraud Operations Manager",
+      "company": "Traveloka",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4479024333",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:49:52.477401+00:00",
+      "status": "sent"
+    },
+    "li-4456766592": {
+      "title": "Controls Engineer - CGK, AWS Control, Deployment and Service Team",
+      "company": "Amazon Web Services (AWS)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4456766592",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:49:53.735154+00:00",
+      "status": "sent"
+    },
+    "li-4497789296": {
+      "title": "Software Engineer & Developer (Junior)",
+      "company": "Bintang Aplikasi Perkasa, PT",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497789296",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:49:54.987377+00:00",
+      "status": "sent"
+    },
+    "li-4409287242": {
+      "title": "BI Developer",
+      "company": "NTT DATA, Inc.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4409287242",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:49:56.222944+00:00",
+      "status": "sent"
+    },
+    "li-4497790395": {
+      "title": "Freelance Network Engineer / Infrastructure Engineer - Mikrotik (Jakarta)",
+      "company": "PT. Sarana Abadi Makmur Bersama",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497790395",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:49:57.532118+00:00",
+      "status": "sent"
+    },
+    "li-4438599029": {
+      "title": "Territory Sales Manager - Data Centre",
+      "company": "Victaulic",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4438599029",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:49:58.887603+00:00",
+      "status": "sent"
+    },
+    "li-4464222583": {
+      "title": "Fullstack Developer",
+      "company": "NTT DATA, Inc.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4464222583",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:50:00.157347+00:00",
+      "status": "sent"
+    },
+    "li-4473140278": {
+      "title": "Manager, Production Finance - Indonesia",
+      "company": "Netflix",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4473140278",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:50:01.511793+00:00",
+      "status": "sent"
+    },
+    "li-4481911118": {
+      "title": "Binance Accelerator Program - Marketing (South East Asia)",
+      "company": "Binance",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4481911118",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:50:02.859955+00:00",
+      "status": "sent"
+    },
+    "li-4496401553": {
+      "title": "SAP SD Functional",
+      "company": "Diksha Technologies",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496401553",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T14:50:04.271038+00:00",
       "status": "sent"
     }
   }
