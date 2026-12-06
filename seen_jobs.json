@@ -1,34 +1,7 @@
 {
-  "last_updated": "2026-12-06T14:50:04.271182+00:00",
+  "last_updated": "2026-12-06T22:09:25.309664+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4491157841": {
-      "title": "Key Management Analyst",
-      "company": "Lintasarta",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491157841",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:53.816034+00:00",
-      "status": "sent"
-    },
-    "li-4417477726": {
-      "title": "Sales Operations",
-      "company": "Monee",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4417477726",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:55.070688+00:00",
-      "status": "sent"
-    },
-    "li-4490424310": {
-      "title": "SME Retention Data & Operations Intern",
-      "company": "DOKU, PT NUSA SATU INTI ARTHA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490424310",
-      "date_posted": "2026-11-17",
-      "first_seen": "2026-11-17T15:07:56.228860+00:00",
-      "status": "sent"
-    },
     "li-4481875341": {
       "title": "Regional CRM Manager",
       "company": "ShopBack",
@@ -9000,6 +8973,33 @@
       "job_url": "https://www.linkedin.com/jobs/view/4496401553",
       "date_posted": "2026-12-06",
       "first_seen": "2026-12-06T14:50:04.271038+00:00",
+      "status": "sent"
+    },
+    "li-4473454444": {
+      "title": "Dynamics 365 CRM Solution Architect",
+      "company": "EY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4473454444",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T22:09:25.126381+00:00",
+      "status": "rejected"
+    },
+    "li-4489395177": {
+      "title": "Solution Sales Expert (AI Expertise)",
+      "company": "SAP",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4489395177",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T22:09:25.126405+00:00",
+      "status": "rejected"
+    },
+    "li-4497798605": {
+      "title": "Sales Engineer",
+      "company": "Flowserve Corporation",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497798605",
+      "date_posted": "2026-12-06",
+      "first_seen": "2026-12-06T22:09:25.309517+00:00",
       "status": "sent"
     }
   }
