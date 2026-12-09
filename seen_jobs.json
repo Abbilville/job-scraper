@@ -1,151 +1,7 @@
 {
-  "last_updated": "2026-12-08T17:24:29.603437+00:00",
+  "last_updated": "2026-12-09T02:59:50.455945+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4492422059": {
-      "title": "Java Developer",
-      "company": "PT IKONSULTAN INOVATAMA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492422059",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:08.971010+00:00",
-      "status": "sent"
-    },
-    "li-4492126830": {
-      "title": "Mobile Developer",
-      "company": "PT IDstar Cipta Teknologi (IDstar)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492126830",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:10.361198+00:00",
-      "status": "sent"
-    },
-    "li-4491372952": {
-      "title": "SharePoint & Power Platform Developer",
-      "company": "Avanade",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491372952",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:11.548238+00:00",
-      "status": "sent"
-    },
-    "li-4492299522": {
-      "title": "Angular Dev",
-      "company": "Accord Innovations",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492299522",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:12.769558+00:00",
-      "status": "sent"
-    },
-    "li-4492287915": {
-      "title": "Full-Stack Web Developer Intern",
-      "company": "INNOCEAN Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492287915",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:14.009497+00:00",
-      "status": "sent"
-    },
-    "li-4492122689": {
-      "title": "Golang",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492122689",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:15.213017+00:00",
-      "status": "sent"
-    },
-    "li-4492119866": {
-      "title": "Middleware WebMethods",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492119866",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:16.438376+00:00",
-      "status": "sent"
-    },
-    "li-4492291835": {
-      "title": "Production Support Engineer (Oracle/SQL)",
-      "company": "Asiatek Solusi Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492291835",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:17.630446+00:00",
-      "status": "sent"
-    },
-    "li-4492294101": {
-      "title": "Solutions Engineer",
-      "company": "Cisco",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492294101",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:18.865660+00:00",
-      "status": "sent"
-    },
-    "li-4482296759": {
-      "title": "Field Application Engineer, PQ",
-      "company": "Eaton",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4482296759",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:20.087251+00:00",
-      "status": "sent"
-    },
-    "li-4492132204": {
-      "title": "Sales Engineer",
-      "company": "PT INTERNASIONAL ASIA PASIFIK SINERGI",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492132204",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:21.303124+00:00",
-      "status": "sent"
-    },
-    "li-4492127805": {
-      "title": "Presales Cybersecurity",
-      "company": "Protergo",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492127805",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:22.550024+00:00",
-      "status": "sent"
-    },
-    "li-4492130446": {
-      "title": "Sales Engineer",
-      "company": "PT MISENA Refrigeration Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492130446",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:23.811605+00:00",
-      "status": "sent"
-    },
-    "li-4491382486": {
-      "title": "Android Kotlin",
-      "company": "PT 360 Teknologi Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491382486",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:25.129774+00:00",
-      "status": "sent"
-    },
-    "li-4492404324": {
-      "title": "DevOps",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492404324",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:26.487048+00:00",
-      "status": "sent"
-    },
-    "li-4492116546": {
-      "title": "Engineering Manager",
-      "company": "ASTRO",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492116546",
-      "date_posted": "2026-11-19",
-      "first_seen": "2026-11-19T10:54:27.739989+00:00",
-      "status": "sent"
-    },
     "li-4492130470": {
       "title": "Quality Assurance Automation Engineer",
       "company": "Rapid Technology",
@@ -9000,6 +8856,150 @@
       "job_url": "https://www.linkedin.com/jobs/view/4475886530",
       "date_posted": "2026-12-08",
       "first_seen": "2026-12-08T17:24:29.603248+00:00",
+      "status": "sent"
+    },
+    "li-4500203639": {
+      "title": "Sr. Fullstack Developer",
+      "company": "Ultra Voucher",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500203639",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:32.679811+00:00",
+      "status": "rejected"
+    },
+    "li-4500219159": {
+      "title": "Solution Architect",
+      "company": "VIDA Digital Identity",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500219159",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:32.679822+00:00",
+      "status": "rejected"
+    },
+    "li-4499088304": {
+      "title": "Solution Architect",
+      "company": "Digital Solusi Prima",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499088304",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:32.679826+00:00",
+      "status": "rejected"
+    },
+    "li-4499086342": {
+      "title": "Cloud Migration Solution Architect",
+      "company": "PT Amber Solusi Internasional",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499086342",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:32.679830+00:00",
+      "status": "rejected"
+    },
+    "li-4499073861": {
+      "title": "Middle Dotnet Developer",
+      "company": "TechTiera Services Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499073861",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:34.401881+00:00",
+      "status": "sent"
+    },
+    "li-4499075827": {
+      "title": "Java Developer (Banking)",
+      "company": "AbiShar Consulting Services",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499075827",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:35.668996+00:00",
+      "status": "sent"
+    },
+    "li-4499080646": {
+      "title": ".NET Developer",
+      "company": "PT Pro Sigmaka Mandiri",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499080646",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:36.884715+00:00",
+      "status": "sent"
+    },
+    "li-4499074866": {
+      "title": "Mid-Level Software Engineer (Japanese Speaking)",
+      "company": "PT HiThink Technology Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499074866",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:38.153586+00:00",
+      "status": "sent"
+    },
+    "li-4499084457": {
+      "title": "DevOps Engineer New",
+      "company": "Ruang Partners",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499084457",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:39.323918+00:00",
+      "status": "sent"
+    },
+    "li-4499073686": {
+      "title": "BE Go Lang Dev",
+      "company": "Insura Media Solusi",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499073686",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:40.575388+00:00",
+      "status": "sent"
+    },
+    "li-4499070018": {
+      "title": "AI Engineer",
+      "company": "Diksha Technologies",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499070018",
+      "date_posted": "2026-12-08",
+      "first_seen": "2026-12-09T02:59:41.836616+00:00",
+      "status": "sent"
+    },
+    "li-4498676309": {
+      "title": "SPECIFIER",
+      "company": "HOCO GROUP",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498676309",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:43.043899+00:00",
+      "status": "sent"
+    },
+    "li-4491110538": {
+      "title": "Service Delivery Engineer 1",
+      "company": "Tetra Pak",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491110538",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:44.366501+00:00",
+      "status": "sent"
+    },
+    "li-4499078701": {
+      "title": "Sales Engineer (High-voltage Electrical Equipment Manufacturer)",
+      "company": "PT Iron Plus Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499078701",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:45.588957+00:00",
+      "status": "sent"
+    },
+    "li-4499076872": {
+      "title": "Data Engineer (Snowflake)",
+      "company": "PT IDstar Cipta Teknologi (IDstar)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499076872",
+      "date_posted": "2026-12-09",
+      "first_seen": "2026-12-09T02:59:46.720706+00:00",
+      "status": "sent"
+    },
+    "in-6ff77a6f46bb8ccf": {
+      "title": "Cash Service Manager, China Corridor",
+      "company": "Standard Chartered Bank",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=6ff77a6f46bb8ccf",
+      "date_posted": "2026-12-08",
+      "first_seen": "2026-12-09T02:59:50.455758+00:00",
       "status": "sent"
     }
   }
