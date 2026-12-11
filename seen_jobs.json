@@ -1,142 +1,7 @@
 {
-  "last_updated": "2026-12-10T07:14:07.683173+00:00",
+  "last_updated": "2026-12-11T02:09:08.945214+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4492906378": {
-      "title": "(2026 - Dev) Software Developer",
-      "company": "PT IKONSULTAN INOVATAMA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492906378",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:03.462294+00:00",
-      "status": "sent"
-    },
-    "li-4492557914": {
-      "title": "iOS Developer",
-      "company": "Accord Innovations",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492557914",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:04.690396+00:00",
-      "status": "sent"
-    },
-    "li-4492561546": {
-      "title": "ABAP Developer",
-      "company": "Asiatek Solusi Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492561546",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:05.889333+00:00",
-      "status": "sent"
-    },
-    "li-4492570425": {
-      "title": "DevOps Engineer",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492570425",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:06.997225+00:00",
-      "status": "sent"
-    },
-    "li-4492556744": {
-      "title": "DevSecOps Engineer",
-      "company": "UangMe",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492556744",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:08.114224+00:00",
-      "status": "sent"
-    },
-    "li-4492573113": {
-      "title": "Junior Data Engineer",
-      "company": "SIGMATECH",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492573113",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:09.231500+00:00",
-      "status": "sent"
-    },
-    "li-4450101490": {
-      "title": "Data Scientist",
-      "company": "CBI Credit Bureau Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4450101490",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:10.332468+00:00",
-      "status": "sent"
-    },
-    "li-4492764583": {
-      "title": "IT Infrastructure/DevOps",
-      "company": "PT Asuransi Digital Bersama Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492764583",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:11.432039+00:00",
-      "status": "sent"
-    },
-    "li-4491699232": {
-      "title": "SAP PP Consultant",
-      "company": "Diksha Technologies",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491699232",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:12.632232+00:00",
-      "status": "sent"
-    },
-    "li-4492564379": {
-      "title": "Full Stack Engineer",
-      "company": "PT IDstar Cipta Teknologi (IDstar)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492564379",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:13.803501+00:00",
-      "status": "sent"
-    },
-    "li-4485302243": {
-      "title": "Sales Engineer",
-      "company": "Ingersoll Rand",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4485302243",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:14.953860+00:00",
-      "status": "sent"
-    },
-    "li-4492570059": {
-      "title": "Sales Engineer (talent pool)",
-      "company": "PT Airindo Sakti",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492570059",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:16.083862+00:00",
-      "status": "sent"
-    },
-    "li-4491900297": {
-      "title": "Sales Engineer",
-      "company": "Konecranes",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491900297",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:17.210880+00:00",
-      "status": "sent"
-    },
-    "li-4492571599": {
-      "title": "Inside Sales Engineer (Industrial Automation)",
-      "company": "Gateway Search",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492571599",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:18.316718+00:00",
-      "status": "sent"
-    },
-    "li-4492572467": {
-      "title": "Enterprise Network Engineer",
-      "company": "PT. Intikom Berlian Mustika",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492572467",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:19.489870+00:00",
-      "status": "sent"
-    },
     "li-4492296498": {
       "title": "Information Technology Operations",
       "company": "Entrepreneur Trust Digital | Entrust Digital",
@@ -9000,6 +8865,141 @@
       "job_url": "https://id.indeed.com/viewjob?jk=a54bd18d7901c4f6",
       "date_posted": "2026-12-10",
       "first_seen": "2026-12-10T07:14:07.682985+00:00",
+      "status": "sent"
+    },
+    "in-7cb7e75c2b2d00af": {
+      "title": "Partner Account Manager, HPE Networking",
+      "company": "Hewlett Packard Enterprise | HPE",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=7cb7e75c2b2d00af",
+      "date_posted": "2026-12-10",
+      "first_seen": "2026-12-11T02:08:51.750763+00:00",
+      "status": "rejected"
+    },
+    "in-4d0a06466b7e794a": {
+      "title": "PRGM Intern",
+      "company": "Danone",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=4d0a06466b7e794a",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:08:52.023203+00:00",
+      "status": "sent"
+    },
+    "li-4499787384": {
+      "title": "Commercial Credit Analyst",
+      "company": "PT BRI Multifinance Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499787384",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:08:53.252931+00:00",
+      "status": "sent"
+    },
+    "li-4499769999": {
+      "title": "Back End Developer",
+      "company": "Nusantech",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499769999",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:08:54.573696+00:00",
+      "status": "sent"
+    },
+    "li-4499788303": {
+      "title": "ServiceNow ITOM Developer",
+      "company": "Tech Mahindra",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499788303",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:08:55.801639+00:00",
+      "status": "sent"
+    },
+    "li-4499780701": {
+      "title": "Automation Business Analyst",
+      "company": "PT IDstar Cipta Teknologi (IDstar)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499780701",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:08:57.116615+00:00",
+      "status": "sent"
+    },
+    "li-4499784583": {
+      "title": "Quality Assurance Engineer",
+      "company": "PHINCON",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499784583",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:08:58.346418+00:00",
+      "status": "sent"
+    },
+    "li-4499774961": {
+      "title": "Developer Relations & Community Specialist render.oyenza.com",
+      "company": "Oyenza",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499774961",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:08:59.633968+00:00",
+      "status": "sent"
+    },
+    "li-4499780564": {
+      "title": "Test Engineer",
+      "company": "Tech Mahindra",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499780564",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:09:00.914100+00:00",
+      "status": "sent"
+    },
+    "in-019b41731949c5f6": {
+      "title": "SAMPOERNA ACADEMY - HUMAN RESOURCE STAFF",
+      "company": "Sampoerna Academy",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=019b41731949c5f6",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:09:02.393450+00:00",
+      "status": "sent"
+    },
+    "li-4499775822": {
+      "title": "Data Analyst",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499775822",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:09:03.839020+00:00",
+      "status": "sent"
+    },
+    "li-4489532212": {
+      "title": "Emerging Affluent Reward Management & Support",
+      "company": "PT Bank SMBC Indonesia Tbk",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4489532212",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:09:05.143347+00:00",
+      "status": "sent"
+    },
+    "li-4499783664": {
+      "title": "Product Manager",
+      "company": "Indivara Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499783664",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T02:09:06.389490+00:00",
+      "status": "sent"
+    },
+    "li-4501033906": {
+      "title": "UX Researcher",
+      "company": "Aleph-Labs",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501033906",
+      "date_posted": "2026-12-10",
+      "first_seen": "2026-12-11T02:09:07.707911+00:00",
+      "status": "sent"
+    },
+    "in-1f262b0e91608ddc": {
+      "title": "KYC Operations Intmd Analyst - Manager",
+      "company": "Citi",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=1f262b0e91608ddc",
+      "date_posted": "2026-12-10",
+      "first_seen": "2026-12-11T02:09:08.945073+00:00",
       "status": "sent"
     }
   }
