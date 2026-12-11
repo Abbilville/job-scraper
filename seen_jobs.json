@@ -1,205 +1,7 @@
 {
-  "last_updated": "2026-12-11T02:09:08.945214+00:00",
+  "last_updated": "2026-12-11T18:50:19.120753+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4492296498": {
-      "title": "Information Technology Operations",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492296498",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:20.702368+00:00",
-      "status": "sent"
-    },
-    "li-4492788991": {
-      "title": "Data Analyst",
-      "company": "AlloFresh",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492788991",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:21.841441+00:00",
-      "status": "sent"
-    },
-    "li-4492562306": {
-      "title": "Corporate Planning Analyst",
-      "company": "PT. Suzuki Indomobil Motor",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492562306",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:22.957623+00:00",
-      "status": "sent"
-    },
-    "li-4492784871": {
-      "title": "Management Trainee Market Intelligence System",
-      "company": "Arista Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492784871",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:24.111565+00:00",
-      "status": "sent"
-    },
-    "li-4475794447": {
-      "title": "Pricing Strategy Specialist",
-      "company": "Manulife",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4475794447",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:25.289327+00:00",
-      "status": "sent"
-    },
-    "li-4492901517": {
-      "title": "Analyst, Market and Liquidity, Risk Management Department (Contract)",
-      "company": "MUFG",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492901517",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:26.451849+00:00",
-      "status": "sent"
-    },
-    "li-4492555996": {
-      "title": "Treasury Assets & Liability Data Management",
-      "company": "PT Bank SMBC Indonesia Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492555996",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:27.638268+00:00",
-      "status": "sent"
-    },
-    "li-4492566727": {
-      "title": "Seller Management Project Specialist, SPX Express",
-      "company": "SPX Express",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492566727",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:28.775934+00:00",
-      "status": "sent"
-    },
-    "in-8374d69cd7dc2d40": {
-      "title": "THE AMERICAN UNIVERSITY OF INDONESIA - STUDENT RECRUITMENT OFFICER (EDUCATION CONSULTANT)",
-      "company": "Sampoerna University",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=8374d69cd7dc2d40",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:29.943592+00:00",
-      "status": "sent"
-    },
-    "in-8e8dcfd0d2b588e2": {
-      "title": "Portfolio Sales Professional",
-      "company": "PT Innomotics",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=8e8dcfd0d2b588e2",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:31.135410+00:00",
-      "status": "sent"
-    },
-    "li-4491694936": {
-      "title": "Product Manager",
-      "company": "Diksha Technologies",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491694936",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:32.409514+00:00",
-      "status": "sent"
-    },
-    "li-4483828517": {
-      "title": "Product & Marketing Operations",
-      "company": "MIFX",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4483828517",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:33.498605+00:00",
-      "status": "sent"
-    },
-    "li-4492569571": {
-      "title": "Business Analyst (Middle Lvl)",
-      "company": "PT IDstar Cipta Teknologi (IDstar)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492569571",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:34.675980+00:00",
-      "status": "sent"
-    },
-    "li-4492563411": {
-      "title": "Country Manager",
-      "company": "Traze Andalan Futures",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492563411",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:35.896735+00:00",
-      "status": "sent"
-    },
-    "li-4492917202": {
-      "title": "(2026 - BA TS) Business Analyst - Treasury",
-      "company": "PT IKONSULTAN INOVATAMA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492917202",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:37.103245+00:00",
-      "status": "sent"
-    },
-    "li-4370799403": {
-      "title": "Transformation & Project Specialist",
-      "company": "UOB",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4370799403",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:38.213358+00:00",
-      "status": "sent"
-    },
-    "li-4492905295": {
-      "title": "Junior Project Manager",
-      "company": "PT. Intikom Berlian Mustika",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492905295",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:39.555754+00:00",
-      "status": "sent"
-    },
-    "li-4492784271": {
-      "title": "IT Field Administrator",
-      "company": "Caterpillar Inc.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492784271",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:40.725515+00:00",
-      "status": "sent"
-    },
-    "li-4492567460": {
-      "title": "Information Technology Operations Engineer",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492567460",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:41.889449+00:00",
-      "status": "sent"
-    },
-    "li-4492905371": {
-      "title": "IT Specialist (Site)",
-      "company": "Airswift",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492905371",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:42.990760+00:00",
-      "status": "sent"
-    },
-    "li-4492560646": {
-      "title": "Network & Infrastructure Architecture",
-      "company": "PT Bank Multiarta Sentosa Tbk (Bank MAS)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492560646",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:44.228309+00:00",
-      "status": "sent"
-    },
-    "li-4492905375": {
-      "title": "IT Specialist",
-      "company": "Airswift",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492905375",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T10:43:45.380482+00:00",
-      "status": "sent"
-    },
     "li-4485228583": {
       "title": "Tencent Cloud – Solution Architect, Big Data & AI (Indonesia)",
       "company": "Tencent",
@@ -9000,6 +8802,204 @@
       "job_url": "https://id.indeed.com/viewjob?jk=1f262b0e91608ddc",
       "date_posted": "2026-12-10",
       "first_seen": "2026-12-11T02:09:08.945073+00:00",
+      "status": "sent"
+    },
+    "in-c3926d64436bfb00": {
+      "title": "Leader, Sales (Splunk Indonesia)",
+      "company": "Cisco",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=c3926d64436bfb00",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:49:53.967825+00:00",
+      "status": "rejected"
+    },
+    "in-c1fd08e72d4a81bc": {
+      "title": "CRM Customer Lifecycle & Retention Specialist - Strategic Accounts",
+      "company": "Hubexo",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=c1fd08e72d4a81bc",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:49:53.967842+00:00",
+      "status": "rejected"
+    },
+    "li-4467767632": {
+      "title": "TC - Data Exchange Platform Advisor",
+      "company": "EY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4467767632",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:49:54.183793+00:00",
+      "status": "sent"
+    },
+    "li-4467781496": {
+      "title": "TC - Biometric Advisor",
+      "company": "EY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4467781496",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:49:55.470537+00:00",
+      "status": "sent"
+    },
+    "li-4467787460": {
+      "title": "TC - Security Advisor",
+      "company": "EY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4467787460",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:49:56.767692+00:00",
+      "status": "sent"
+    },
+    "li-4501387039": {
+      "title": "Esports & Marketing Specialist",
+      "company": "Garena",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501387039",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:49:58.013926+00:00",
+      "status": "sent"
+    },
+    "li-4466864058": {
+      "title": "Junior Consultant - Supply Chain & Operations",
+      "company": "EY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4466864058",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:49:59.269157+00:00",
+      "status": "sent"
+    },
+    "li-4501375405": {
+      "title": "Infrastructure & DevOps Engineer",
+      "company": "Integrasia Innovation Center (Innocent)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501375405",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:00.579431+00:00",
+      "status": "sent"
+    },
+    "li-4500187194": {
+      "title": "Finance Digitalization Intern",
+      "company": "Siemens",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500187194",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:01.786845+00:00",
+      "status": "sent"
+    },
+    "li-4496736967": {
+      "title": "Commercial Technology Specialist",
+      "company": "WebBeds",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496736967",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:03.088836+00:00",
+      "status": "sent"
+    },
+    "li-4491771637": {
+      "title": "Workday Consultant",
+      "company": "Beca",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491771637",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:04.345974+00:00",
+      "status": "sent"
+    },
+    "li-4477155317": {
+      "title": "FP&A and IBP (Intergrated Business Process)  Manager",
+      "company": "PepsiCo",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4477155317",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:05.686923+00:00",
+      "status": "sent"
+    },
+    "li-4500147934": {
+      "title": "Ecommerce Business Specialist",
+      "company": "Papadoc Golf",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500147934",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:06.936794+00:00",
+      "status": "sent"
+    },
+    "in-d252757a86fed67e": {
+      "title": "Account Manager",
+      "company": "Agoda",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=d252757a86fed67e",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:08.158283+00:00",
+      "status": "sent"
+    },
+    "in-fccafe4de7003b87": {
+      "title": "PROJECT ASSISTANT (Regional Project Liaison Officer)",
+      "company": "unesco",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=fccafe4de7003b87",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:09.337759+00:00",
+      "status": "sent"
+    },
+    "in-a99db2b13e56c2e6": {
+      "title": "Manager, Client Consulting",
+      "company": "Visa",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=a99db2b13e56c2e6",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:10.508455+00:00",
+      "status": "sent"
+    },
+    "li-4499179529": {
+      "title": "HPE Product Manager (Networking)",
+      "company": "Tech Data APAC",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499179529",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:12.030063+00:00",
+      "status": "sent"
+    },
+    "li-4495584606": {
+      "title": "Commercial Technology Team Leader",
+      "company": "WebBeds",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495584606",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:13.260702+00:00",
+      "status": "sent"
+    },
+    "li-4439803804": {
+      "title": "SAP PP Consultant",
+      "company": "ABeam Consulting Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4439803804",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:14.805571+00:00",
+      "status": "sent"
+    },
+    "li-4501398687": {
+      "title": "Manager, Client Consulting",
+      "company": "Visa",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501398687",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:16.177922+00:00",
+      "status": "sent"
+    },
+    "li-4492744054": {
+      "title": "Customer Success Technical Advisor",
+      "company": "TrendAI",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4492744054",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:17.507179+00:00",
+      "status": "sent"
+    },
+    "li-4492906697": {
+      "title": "Solutions Engineer (Service Provider Security)",
+      "company": "Cisco",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4492906697",
+      "date_posted": "2026-12-11",
+      "first_seen": "2026-12-11T18:50:19.120593+00:00",
       "status": "sent"
     }
   }
