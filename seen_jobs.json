@@ -1,124 +1,7 @@
 {
-  "last_updated": "2026-12-11T18:50:19.120753+00:00",
+  "last_updated": "2026-12-12T10:49:53.958781+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4485228583": {
-      "title": "Tencent Cloud – Solution Architect, Big Data & AI (Indonesia)",
-      "company": "Tencent",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4485228583",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:48.847025+00:00",
-      "status": "rejected"
-    },
-    "in-8a655ec4c49f9913": {
-      "title": "Bancassurance Sales Trainer Manager",
-      "company": "Manulife",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=8a655ec4c49f9913",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:48.847044+00:00",
-      "status": "rejected"
-    },
-    "li-4448996433": {
-      "title": "Data Governance Engineer",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4448996433",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:49.088544+00:00",
-      "status": "sent"
-    },
-    "li-4476793486": {
-      "title": "Data Center Operations Trainee, AWS Data Center Operation",
-      "company": "Amazon Web Services (AWS)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4476793486",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:50.301131+00:00",
-      "status": "sent"
-    },
-    "li-4476280119": {
-      "title": "T&T Consultant - SAP MM - ID",
-      "company": "Deloitte",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4476280119",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:51.507748+00:00",
-      "status": "sent"
-    },
-    "li-4475792620": {
-      "title": "Solution Specialist, Finance Systems",
-      "company": "Grab",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4475792620",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:53.637267+00:00",
-      "status": "sent"
-    },
-    "li-4431800432": {
-      "title": "T&T Consultant - AMS (SAP FICO) - SEA",
-      "company": "Deloitte",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4431800432",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:54.873286+00:00",
-      "status": "sent"
-    },
-    "li-4431495546": {
-      "title": "T&T Consultant - Workday HCM Functional/ Data - MY / ID / TH / PH",
-      "company": "Deloitte",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4431495546",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:56.203989+00:00",
-      "status": "sent"
-    },
-    "li-4448997511": {
-      "title": "Business Analyst, Internship, Indonesia",
-      "company": "Boston Consulting Group (BCG)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4448997511",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:57.466038+00:00",
-      "status": "sent"
-    },
-    "li-4467851459": {
-      "title": "Associate to Consultant, Technology & Digital Advantage Practice",
-      "company": "Boston Consulting Group (BCG)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4467851459",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:58.596710+00:00",
-      "status": "sent"
-    },
-    "li-4492811509": {
-      "title": "Full Stack Software Developer – Python / TypeScript / Azure",
-      "company": "Hawksworth",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492811509",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:21:59.723493+00:00",
-      "status": "sent"
-    },
-    "li-4466291329": {
-      "title": "PS Technical Consultant II Jakarta",
-      "company": "NCR Atleos",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4466291329",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:00.846116+00:00",
-      "status": "sent"
-    },
-    "li-4492806665": {
-      "title": "Manufacture Digitalization Intern #2",
-      "company": "Siemens",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492806665",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:01.989955+00:00",
-      "status": "sent"
-    },
     "li-4492809612": {
       "title": "Manufacture Digitalization Intern",
       "company": "Siemens",
@@ -9000,6 +8883,123 @@
       "job_url": "https://www.linkedin.com/jobs/view/4492906697",
       "date_posted": "2026-12-11",
       "first_seen": "2026-12-11T18:50:19.120593+00:00",
+      "status": "sent"
+    },
+    "li-4483070205": {
+      "title": "Sr. Sales Engineer, CFS",
+      "company": "Johnson Controls",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4483070205",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:40.273977+00:00",
+      "status": "rejected"
+    },
+    "in-041235160cc279c8": {
+      "title": "Plasma Center Manager",
+      "company": "Takeda Pharmaceuticals",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=041235160cc279c8",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:40.273994+00:00",
+      "status": "rejected"
+    },
+    "li-4483029792": {
+      "title": "Special Project Intern (TikTok Shop by Tokopedia) - 2026 Start",
+      "company": "TikTok",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4483029792",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:40.635421+00:00",
+      "status": "sent"
+    },
+    "li-4500545827": {
+      "title": "Data Engineer",
+      "company": "Alphalitical",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500545827",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:41.819584+00:00",
+      "status": "sent"
+    },
+    "li-4500554629": {
+      "title": "Coding Instructor Internship (PAID)",
+      "company": "The Lab Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500554629",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:43.393393+00:00",
+      "status": "sent"
+    },
+    "li-4500553876": {
+      "title": "IT Engineer Intern  .",
+      "company": "KPN Corp",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500553876",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:44.739490+00:00",
+      "status": "sent"
+    },
+    "li-4500566184": {
+      "title": "IT Data Analyst / Data Analisis. (Bank Tech IT)",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500566184",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:45.917480+00:00",
+      "status": "sent"
+    },
+    "li-4500564173": {
+      "title": "Commercial Planning & Business Analyst",
+      "company": "EssilorLuxottica",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500564173",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:47.072978+00:00",
+      "status": "sent"
+    },
+    "li-4500555614": {
+      "title": "Content Analyst",
+      "company": "Benson Capital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500555614",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:48.282044+00:00",
+      "status": "sent"
+    },
+    "li-4492903730": {
+      "title": "Business Controller",
+      "company": "Air Liquide",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4492903730",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:49.625785+00:00",
+      "status": "sent"
+    },
+    "li-4500547588": {
+      "title": "Marketplace & Performance Marketing Associate",
+      "company": "AsmaraKu (FAVO)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500547588",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:51.445545+00:00",
+      "status": "sent"
+    },
+    "li-4500561010": {
+      "title": "Graduate Management Trainee (Jakarta Area)",
+      "company": "PT. Victory International (Branch Satrio Tower)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500561010",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:52.628386+00:00",
+      "status": "sent"
+    },
+    "li-4370799403": {
+      "title": "Transformation & Project Specialist",
+      "company": "UOB",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4370799403",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-12T10:49:53.958597+00:00",
       "status": "sent"
     }
   }
