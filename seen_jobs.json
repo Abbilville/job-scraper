@@ -1,34 +1,7 @@
 {
-  "last_updated": "2026-12-12T10:49:53.958781+00:00",
+  "last_updated": "2026-12-13T03:27:40.053052+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4492809612": {
-      "title": "Manufacture Digitalization Intern",
-      "company": "Siemens",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492809612",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:03.186072+00:00",
-      "status": "sent"
-    },
-    "li-4492824084": {
-      "title": "Digital Industries - Project and Service Execution Intern",
-      "company": "Siemens",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492824084",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:04.402540+00:00",
-      "status": "sent"
-    },
-    "in-8ac25a2c35e83b0a": {
-      "title": "Production Technician-Intern VII",
-      "company": "Siemens",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=8ac25a2c35e83b0a",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:05.620656+00:00",
-      "status": "sent"
-    },
     "in-58c9cbb92570e1ce": {
       "title": "Production Technician-Intern XI",
       "company": "Siemens",
@@ -9000,6 +8973,33 @@
       "job_url": "https://www.linkedin.com/jobs/view/4370799403",
       "date_posted": "2026-12-12",
       "first_seen": "2026-12-12T10:49:53.958597+00:00",
+      "status": "sent"
+    },
+    "li-4501740432": {
+      "title": "Fullstack Software Developer",
+      "company": "Gositus.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501740432",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-13T03:27:37.381157+00:00",
+      "status": "sent"
+    },
+    "li-4500592579": {
+      "title": "Data Analyst",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500592579",
+      "date_posted": "2026-12-13",
+      "first_seen": "2026-12-13T03:27:38.873979+00:00",
+      "status": "sent"
+    },
+    "li-4500582314": {
+      "title": "Management Trainee Program (Jakarta District)",
+      "company": "VIF Sona Topas Jakarta",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500582314",
+      "date_posted": "2026-12-12",
+      "first_seen": "2026-12-13T03:27:40.052920+00:00",
       "status": "sent"
     }
   }
