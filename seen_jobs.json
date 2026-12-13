@@ -1,61 +1,7 @@
 {
-  "last_updated": "2026-12-13T03:27:40.053052+00:00",
+  "last_updated": "2026-12-13T20:33:20.362354+00:00",
   "total_seen": 1000,
   "jobs": {
-    "in-58c9cbb92570e1ce": {
-      "title": "Production Technician-Intern XI",
-      "company": "Siemens",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=58c9cbb92570e1ce",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:06.827446+00:00",
-      "status": "sent"
-    },
-    "in-8052db72b2a77770": {
-      "title": "Production Technician-Intern III",
-      "company": "Siemens",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=8052db72b2a77770",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:08.086870+00:00",
-      "status": "sent"
-    },
-    "in-791e6204e0b5e222": {
-      "title": "Production Technician-Intern VIII",
-      "company": "Siemens",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=791e6204e0b5e222",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:09.285624+00:00",
-      "status": "sent"
-    },
-    "in-29be5286e8550055": {
-      "title": "Production Technician-Intern X",
-      "company": "Siemens",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=29be5286e8550055",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:10.617793+00:00",
-      "status": "sent"
-    },
-    "in-17ae9fea6a577eb6": {
-      "title": "Production Technician-Intern IX",
-      "company": "Siemens",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=17ae9fea6a577eb6",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:11.905806+00:00",
-      "status": "sent"
-    },
-    "in-84832d8705fb2e45": {
-      "title": "Manufacture Engineer Intern",
-      "company": "Siemens",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=84832d8705fb2e45",
-      "date_posted": "2026-11-20",
-      "first_seen": "2026-11-20T19:22:13.179883+00:00",
-      "status": "sent"
-    },
     "in-9c667406e2d4fb36": {
       "title": "Business Controller",
       "company": "Air Liquide",
@@ -9000,6 +8946,60 @@
       "job_url": "https://www.linkedin.com/jobs/view/4500582314",
       "date_posted": "2026-12-12",
       "first_seen": "2026-12-13T03:27:40.052920+00:00",
+      "status": "sent"
+    },
+    "li-4500916521": {
+      "title": "Dotnet Consultant",
+      "company": "PT IDstar Cipta Teknologi (IDstar)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500916521",
+      "date_posted": "2026-12-13",
+      "first_seen": "2026-12-13T20:33:12.976145+00:00",
+      "status": "sent"
+    },
+    "li-4500922406": {
+      "title": "Quality Assurance Engineer",
+      "company": "Indocyber Global Teknologi, PT",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500922406",
+      "date_posted": "2026-12-13",
+      "first_seen": "2026-12-13T20:33:14.258897+00:00",
+      "status": "sent"
+    },
+    "li-4500912721": {
+      "title": "Management Trainee (Jakarta Area)",
+      "company": "Viction Icon",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500912721",
+      "date_posted": "2026-12-13",
+      "first_seen": "2026-12-13T20:33:15.457987+00:00",
+      "status": "sent"
+    },
+    "li-4500589696": {
+      "title": "IT Governance.",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500589696",
+      "date_posted": "2026-12-13",
+      "first_seen": "2026-12-13T20:33:17.223562+00:00",
+      "status": "sent"
+    },
+    "li-4500914486": {
+      "title": "Operational Coordinator",
+      "company": "PT RAJO GADANG NUSANTARA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500914486",
+      "date_posted": "2026-12-13",
+      "first_seen": "2026-12-13T20:33:19.130273+00:00",
+      "status": "sent"
+    },
+    "li-4500916621": {
+      "title": "Operations Manager",
+      "company": "Ojire",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500916621",
+      "date_posted": "2026-12-13",
+      "first_seen": "2026-12-13T20:33:20.362195+00:00",
       "status": "sent"
     }
   }
