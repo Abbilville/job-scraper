@@ -1,88 +1,7 @@
 {
-  "last_updated": "2026-12-16T16:27:53.819782+00:00",
+  "last_updated": "2026-12-16T23:38:03.416906+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4494313559": {
-      "title": "Application Engineer",
-      "company": "Mettler-Toledo International, Inc",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494313559",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:24.422871+00:00",
-      "status": "sent"
-    },
-    "li-4494314140": {
-      "title": "Presales Cybersecurity",
-      "company": "Protergo",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494314140",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:25.549357+00:00",
-      "status": "sent"
-    },
-    "li-4494309038": {
-      "title": "Implementation Consultant",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494309038",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:26.767252+00:00",
-      "status": "sent"
-    },
-    "li-4493744454": {
-      "title": "Cloud & Edge Infrastructure Engineer",
-      "company": "PT Mitra Solusi Telematika",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4493744454",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:27.956409+00:00",
-      "status": "sent"
-    },
-    "li-4494094713": {
-      "title": "DevOps Engineer",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494094713",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:29.203953+00:00",
-      "status": "sent"
-    },
-    "li-4494090892": {
-      "title": "IT Infrastructure Support Specialist",
-      "company": "PT Asuransi Jiwa Sequis Life",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494090892",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:30.350055+00:00",
-      "status": "sent"
-    },
-    "li-4494300467": {
-      "title": "Administrator Database",
-      "company": "BIT - Barito Technologies Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494300467",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:31.568247+00:00",
-      "status": "sent"
-    },
-    "li-4494096765": {
-      "title": "Apprenticeship - Data Analytics",
-      "company": "Prudential Indonesia (PT Prudential Life Assurance)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494096765",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:32.680073+00:00",
-      "status": "sent"
-    },
-    "li-4494306840": {
-      "title": "Data Engineer",
-      "company": "IYKRA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494306840",
-      "date_posted": "2026-11-24",
-      "first_seen": "2026-11-24T07:27:33.781542+00:00",
-      "status": "sent"
-    },
     "li-4493999201": {
       "title": "Consulting Manager, Marsh Workforce and Rewards, Indonesia",
       "company": "Marsh",
@@ -9000,6 +8919,87 @@
       "job_url": "https://www.linkedin.com/jobs/view/4502137300",
       "date_posted": "2026-12-16",
       "first_seen": "2026-12-16T16:27:53.819596+00:00",
+      "status": "sent"
+    },
+    "li-4503240588": {
+      "title": "Finance Specialist",
+      "company": "McKinsey & Company",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503240588",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:37:53.383300+00:00",
+      "status": "sent"
+    },
+    "li-4503270500": {
+      "title": "Brand Marketing Strategy Associate Jakarta",
+      "company": "Ruangguru",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503270500",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:37:54.564648+00:00",
+      "status": "sent"
+    },
+    "li-4502189286": {
+      "title": "Technology Manager (App)",
+      "company": "Tentang Anak",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4502189286",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:37:55.744691+00:00",
+      "status": "sent"
+    },
+    "li-4503270501": {
+      "title": "Web Developer",
+      "company": "PT. Kairos Utama Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503270501",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:37:57.000613+00:00",
+      "status": "sent"
+    },
+    "li-4503274277": {
+      "title": "Software Developer",
+      "company": "PT. Kairos Utama Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503274277",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:37:58.233124+00:00",
+      "status": "sent"
+    },
+    "li-4503274279": {
+      "title": "Apps Tech Specialist (ATS)",
+      "company": "PASIFIK SATELIT NUSANTARA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503274279",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:37:59.447723+00:00",
+      "status": "sent"
+    },
+    "li-4503278021": {
+      "title": "System Analyst",
+      "company": "Bumi Amartha Teknologi Mandiri",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503278021",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:38:00.701311+00:00",
+      "status": "sent"
+    },
+    "li-4502189285": {
+      "title": "Wholesale Banking Analyst",
+      "company": "Bank Shinhan Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4502189285",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:38:02.121140+00:00",
+      "status": "sent"
+    },
+    "li-4503277145": {
+      "title": "Environment & Social Responsibility (ESR) Analyst",
+      "company": "Asuransi Astra",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503277145",
+      "date_posted": "2026-12-16",
+      "first_seen": "2026-12-16T23:38:03.416784+00:00",
       "status": "sent"
     }
   }
