@@ -1,25 +1,7 @@
 {
-  "last_updated": "2026-12-17T19:28:12.708112+00:00",
+  "last_updated": "2026-12-17T23:59:46.114860+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4494927311": {
-      "title": "Musti Musik AI Applied Engineer Intern",
-      "company": "Musti Musik",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494927311",
-      "date_posted": "2026-11-25",
-      "first_seen": "2026-11-25T16:24:34.329656+00:00",
-      "status": "sent"
-    },
-    "li-4467394463": {
-      "title": "Data Engineer",
-      "company": "NTT DATA, Inc.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4467394463",
-      "date_posted": "2026-11-25",
-      "first_seen": "2026-11-25T16:24:35.581696+00:00",
-      "status": "sent"
-    },
     "li-4494633301": {
       "title": "Technical Solution, Payment",
       "company": "PayerMax",
@@ -9000,6 +8982,24 @@
       "job_url": "https://www.linkedin.com/jobs/view/4502407906",
       "date_posted": "2026-12-17",
       "first_seen": "2026-12-17T19:28:12.707959+00:00",
+      "status": "sent"
+    },
+    "li-4471882642": {
+      "title": "QA Engineer (ShopeePay) - Sea Labs",
+      "company": "Sea",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4471882642",
+      "date_posted": "2026-12-17",
+      "first_seen": "2026-12-17T23:59:43.933786+00:00",
+      "status": "sent"
+    },
+    "li-4502477129": {
+      "title": "IT Support",
+      "company": "PT. Metrodata Electronics Tbk.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4502477129",
+      "date_posted": "2026-12-17",
+      "first_seen": "2026-12-17T23:59:46.114722+00:00",
       "status": "sent"
     }
   }
