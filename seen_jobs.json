@@ -1,187 +1,7 @@
 {
-  "last_updated": "2026-12-18T17:03:20.929353+00:00",
+  "last_updated": "2026-12-18T21:24:28.290826+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4495041216": {
-      "title": "Product Manager EDC (Bank IT).",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495041216",
-      "date_posted": "2026-11-26",
-      "first_seen": "2026-11-26T20:41:34.800957+00:00",
-      "status": "sent"
-    },
-    "li-4461715284": {
-      "title": "Service Tendering Specialist",
-      "company": "Hitachi Energy",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4461715284",
-      "date_posted": "2026-11-26",
-      "first_seen": "2026-11-26T20:41:36.033836+00:00",
-      "status": "sent"
-    },
-    "li-4453087782": {
-      "title": "MONITORING",
-      "company": "Brink’s Inc",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4453087782",
-      "date_posted": "2026-11-26",
-      "first_seen": "2026-11-26T20:41:37.215531+00:00",
-      "status": "sent"
-    },
-    "li-4485821230": {
-      "title": "IT Auditor",
-      "company": "TÜV SÜD",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4485821230",
-      "date_posted": "2026-11-26",
-      "first_seen": "2026-11-26T20:41:38.519633+00:00",
-      "status": "sent"
-    },
-    "li-4495075067": {
-      "title": "Cloud Migration Solution Architect",
-      "company": "PT Amber Solusi Internasional",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495075067",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:34.283605+00:00",
-      "status": "rejected"
-    },
-    "li-4495011574": {
-      "title": "Fullstack Developer (Golang & React js)",
-      "company": "AVOWS INFO SOLUTIONS PRIVATE LIMITED",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495011574",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:34.459279+00:00",
-      "status": "sent"
-    },
-    "li-4495074014": {
-      "title": "⁠IT Programmer - Batam",
-      "company": "PT Global Service Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495074014",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:35.643701+00:00",
-      "status": "sent"
-    },
-    "li-4495070331": {
-      "title": "Technical Analyst",
-      "company": "Accord Innovations",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495070331",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:36.885090+00:00",
-      "status": "sent"
-    },
-    "li-4495232776": {
-      "title": "IT Infrastructure/DevOps",
-      "company": "PT Asuransi Digital Bersama Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495232776",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:38.029333+00:00",
-      "status": "sent"
-    },
-    "li-4495052890": {
-      "title": "Quality Assurance",
-      "company": "Indocyber Global Teknologi, PT",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495052890",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:39.246227+00:00",
-      "status": "sent"
-    },
-    "li-4495068309": {
-      "title": "IT Quality Assurance (4-6 Month Contract)",
-      "company": "Indocyber Global Teknologi, PT",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495068309",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:40.556975+00:00",
-      "status": "sent"
-    },
-    "li-4493866420": {
-      "title": "L2 Kubernetes Administrator",
-      "company": "Pride Global",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4493866420",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:41.749955+00:00",
-      "status": "sent"
-    },
-    "li-4493854589": {
-      "title": "L2 Support Engineer",
-      "company": "Pride Global",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4493854589",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:42.944707+00:00",
-      "status": "sent"
-    },
-    "li-4495052892": {
-      "title": "Operation Engineer",
-      "company": "Asiatek Solusi Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495052892",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:44.217699+00:00",
-      "status": "sent"
-    },
-    "li-4495072191": {
-      "title": "Kubernetes Administrator",
-      "company": "BULL-IT SOLUTIONS LTD",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495072191",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:45.403888+00:00",
-      "status": "sent"
-    },
-    "li-4493855808": {
-      "title": "L2 Cloud Administrator",
-      "company": "Pride Global",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4493855808",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:46.647782+00:00",
-      "status": "sent"
-    },
-    "li-4495558076": {
-      "title": "Presales AI Engineer",
-      "company": "PT. Metrodata Electronics Tbk.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495558076",
-      "date_posted": "2026-11-26",
-      "first_seen": "2026-11-27T03:22:47.929893+00:00",
-      "status": "sent"
-    },
-    "li-4495073167": {
-      "title": "Business Analyst",
-      "company": "Lancesoft Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495073167",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:49.168238+00:00",
-      "status": "sent"
-    },
-    "li-4495069344": {
-      "title": "Business Development Consultant",
-      "company": "RoviSys",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495069344",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:50.316476+00:00",
-      "status": "sent"
-    },
-    "li-4495061516": {
-      "title": "Video/Audio System Engineer (Project Based)",
-      "company": "Lintasarta",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495061516",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:51.502299+00:00",
-      "status": "sent"
-    },
     "li-4495060687": {
       "title": "PM Cloud Migration (AWS, Azure)",
       "company": "PT Amber Solusi Internasional",
@@ -9000,6 +8820,186 @@
       "job_url": "https://www.linkedin.com/jobs/view/4502924546",
       "date_posted": "2026-12-18",
       "first_seen": "2026-12-18T17:03:20.929159+00:00",
+      "status": "sent"
+    },
+    "li-4504143125": {
+      "title": "IBM Maximo Architect (MAS and OpenShift) (Indonesia)",
+      "company": "Max Accelerate Ventures",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504143125",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:11.663740+00:00",
+      "status": "rejected"
+    },
+    "li-4504145030": {
+      "title": "IBM Maximo Solution Architect (Indonesia)",
+      "company": "Max Accelerate Ventures",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504145030",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:11.663760+00:00",
+      "status": "rejected"
+    },
+    "in-40c07a87fc4513bf": {
+      "title": "DevOps Solutions Architect",
+      "company": "Provectus",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=40c07a87fc4513bf",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:11.663764+00:00",
+      "status": "rejected"
+    },
+    "in-e0ead52a64952a33": {
+      "title": "Sr. Manager, Content Planning, Indonesia",
+      "company": "WPP Media",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=e0ead52a64952a33",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:11.663767+00:00",
+      "status": "rejected"
+    },
+    "in-be241843e6e17bca": {
+      "title": "Trade Marketing Manager",
+      "company": "PT Indofood Sukses Makmur Tbk",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=be241843e6e17bca",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:11.663770+00:00",
+      "status": "rejected"
+    },
+    "in-383888ab9d71eb15": {
+      "title": "IBM Maximo Architect (MAS and OpenShift) (Indonesia)",
+      "company": "MaxAccelerate",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=383888ab9d71eb15",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:11.663773+00:00",
+      "status": "rejected"
+    },
+    "in-4f500456240699d0": {
+      "title": "IBM Maximo Solution Architect (Indonesia)",
+      "company": "MaxAccelerate",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=4f500456240699d0",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:11.663776+00:00",
+      "status": "rejected"
+    },
+    "li-4502976129": {
+      "title": "SAP S/4HANA Security & Authorization Consultant",
+      "company": "Accenture Southeast Asia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4502976129",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:12.087131+00:00",
+      "status": "sent"
+    },
+    "li-4477590830": {
+      "title": "SAP FICO Consultant",
+      "company": "Accenture Southeast Asia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4477590830",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:13.310410+00:00",
+      "status": "sent"
+    },
+    "in-283308a95d8b0566": {
+      "title": "Key Account Manager",
+      "company": "PT Indofood Sukses Makmur Tbk",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=283308a95d8b0566",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:14.524752+00:00",
+      "status": "sent"
+    },
+    "li-4504130684": {
+      "title": "IBM Maximo Techno-Functional Developer (Indonesia)",
+      "company": "Max Accelerate Ventures",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504130684",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:16.403233+00:00",
+      "status": "sent"
+    },
+    "li-4495596413": {
+      "title": "Development Operations (DevOps) Engineer",
+      "company": "TechConnect",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495596413",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:17.711688+00:00",
+      "status": "sent"
+    },
+    "li-4462145024": {
+      "title": "DevOps Engineer (Contract Basis)",
+      "company": "TechConnect",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4462145024",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:19.007295+00:00",
+      "status": "sent"
+    },
+    "in-dd635066cd612485": {
+      "title": "East Asia HSE & TIQ Manager",
+      "company": "Bureau Veritas",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=dd635066cd612485",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:20.224651+00:00",
+      "status": "sent"
+    },
+    "in-1e2425294e327047": {
+      "title": "Technical Trainer Intern",
+      "company": "Wismilak",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=1e2425294e327047",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:21.654171+00:00",
+      "status": "sent"
+    },
+    "in-ff5769ab92f3abd9": {
+      "title": "Engineering Data Management Intern",
+      "company": "Wismilak",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=ff5769ab92f3abd9",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:23.156193+00:00",
+      "status": "sent"
+    },
+    "in-8fd02abb4492602e": {
+      "title": "Accounting Data & Asset Intern",
+      "company": "Wismilak",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=8fd02abb4492602e",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:24.420856+00:00",
+      "status": "sent"
+    },
+    "in-f6c93f841fdb6094": {
+      "title": "Mechanical Engineering Intern",
+      "company": "Wismilak",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=f6c93f841fdb6094",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:25.694071+00:00",
+      "status": "sent"
+    },
+    "in-2c079b8e565f301c": {
+      "title": "Design Manager (Data Center Project)",
+      "company": "Bureau Veritas",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=2c079b8e565f301c",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:27.011945+00:00",
+      "status": "sent"
+    },
+    "in-1c66276655338517": {
+      "title": "Content Creator (DYI, crafts)| DTC E-commerce | 100% Remote EU",
+      "company": "Foxelli Group",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=1c66276655338517",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-18T21:24:28.290694+00:00",
       "status": "sent"
     }
   }
