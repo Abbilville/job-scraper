@@ -1,70 +1,7 @@
 {
-  "last_updated": "2026-12-18T21:24:28.290826+00:00",
+  "last_updated": "2026-12-19T02:56:29.353902+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4495060687": {
-      "title": "PM Cloud Migration (AWS, Azure)",
-      "company": "PT Amber Solusi Internasional",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495060687",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:52.660702+00:00",
-      "status": "sent"
-    },
-    "li-4495065299": {
-      "title": "Cloud Administrator -Tencent",
-      "company": "BULL-IT SOLUTIONS LTD",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495065299",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:53.847973+00:00",
-      "status": "sent"
-    },
-    "li-4495072123": {
-      "title": "Linux Administrator",
-      "company": "BULL-IT SOLUTIONS LTD",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495072123",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:55.026953+00:00",
-      "status": "sent"
-    },
-    "li-4493853905": {
-      "title": "L2 Unix/Linux Administrator",
-      "company": "Pride Global",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4493853905",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:56.272111+00:00",
-      "status": "sent"
-    },
-    "li-4495058610": {
-      "title": "VMware Administrator",
-      "company": "BULL-IT SOLUTIONS LTD",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495058610",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:57.549171+00:00",
-      "status": "sent"
-    },
-    "li-4495073255": {
-      "title": "Product Strategy & Analyst",
-      "company": "Nityo Infotech Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495073255",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:58.824240+00:00",
-      "status": "sent"
-    },
-    "li-4495051894": {
-      "title": "Data Quality Analyst",
-      "company": "DOT Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495051894",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:22:59.972394+00:00",
-      "status": "sent"
-    },
     "li-4495050857": {
       "title": "Economic and Social Research Intern",
       "company": "VIA VINCERE",
@@ -9000,6 +8937,69 @@
       "job_url": "https://id.indeed.com/viewjob?jk=1c66276655338517",
       "date_posted": "2026-12-18",
       "first_seen": "2026-12-18T21:24:28.290694+00:00",
+      "status": "sent"
+    },
+    "li-4503312284": {
+      "title": "IT Staff",
+      "company": "PT Indofood CBP Sukses Makmur Tbk - Noodle Division",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503312284",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-19T02:56:21.582770+00:00",
+      "status": "sent"
+    },
+    "li-4503315430": {
+      "title": "AVP Identity and Access Management",
+      "company": "PT. Indosat Tbk",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503315430",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T02:56:22.853992+00:00",
+      "status": "sent"
+    },
+    "li-4503323242": {
+      "title": "AVP Endpoint Security",
+      "company": "PT. Indosat Tbk",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503323242",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T02:56:24.125238+00:00",
+      "status": "sent"
+    },
+    "li-4504155931": {
+      "title": "Backend Developer",
+      "company": "Bumi Amartha Teknologi Mandiri",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504155931",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-19T02:56:25.255357+00:00",
+      "status": "sent"
+    },
+    "li-4499965389": {
+      "title": "Executive Data Analyst",
+      "company": "WPP Media",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499965389",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-19T02:56:26.436629+00:00",
+      "status": "sent"
+    },
+    "li-4487847281": {
+      "title": "Sampoerna Internship Program - Marketing Intern",
+      "company": "PT HM Sampoerna Tbk.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4487847281",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-19T02:56:28.119056+00:00",
+      "status": "sent"
+    },
+    "li-4504158803": {
+      "title": "Marketing Intern Regular Internship",
+      "company": "PT Surya Artha Nusantara Finance",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504158803",
+      "date_posted": "2026-12-18",
+      "first_seen": "2026-12-19T02:56:29.353684+00:00",
       "status": "sent"
     }
   }
