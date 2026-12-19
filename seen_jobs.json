@@ -1,88 +1,7 @@
 {
-  "last_updated": "2026-12-19T02:56:29.353902+00:00",
+  "last_updated": "2026-12-19T08:48:00.608789+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4495050857": {
-      "title": "Economic and Social Research Intern",
-      "company": "VIA VINCERE",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495050857",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:01.140403+00:00",
-      "status": "sent"
-    },
-    "li-4495059700": {
-      "title": "Credit Analyst",
-      "company": "Nityo Infotech Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495059700",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:02.613545+00:00",
-      "status": "sent"
-    },
-    "li-4493861284": {
-      "title": "Digital Ads Manager",
-      "company": "Tentang Anak",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4493861284",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:03.802777+00:00",
-      "status": "sent"
-    },
-    "li-4495060644": {
-      "title": "Management Trainee (Jakarta District)",
-      "company": "Life at Viction",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495060644",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:04.990788+00:00",
-      "status": "sent"
-    },
-    "li-4495054831": {
-      "title": "MCN Creator Management",
-      "company": "GeekPlanner",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495054831",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:06.250522+00:00",
-      "status": "sent"
-    },
-    "li-4495068320": {
-      "title": "Mangement Trainee Program (Area Jakarta)",
-      "company": "Viction Generation",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495068320",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:07.420629+00:00",
-      "status": "sent"
-    },
-    "li-4495056768": {
-      "title": "Program Intern",
-      "company": "Resiliensia Institute",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495056768",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:08.621658+00:00",
-      "status": "sent"
-    },
-    "li-4495065385": {
-      "title": "IT Product Manager",
-      "company": "AbiShar Technologies",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495065385",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:09.881252+00:00",
-      "status": "sent"
-    },
-    "li-4495066234": {
-      "title": "Product Manager – Food Ingredients",
-      "company": "Huabao Flavours & Fragrances Co., Ltd.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495066234",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:11.073194+00:00",
-      "status": "sent"
-    },
     "li-4495068341": {
       "title": "Business Application Support Specialist",
       "company": "PT Amber Solusi Internasional",
@@ -9000,6 +8919,87 @@
       "job_url": "https://www.linkedin.com/jobs/view/4504158803",
       "date_posted": "2026-12-18",
       "first_seen": "2026-12-19T02:56:29.353684+00:00",
+      "status": "sent"
+    },
+    "li-4503332881": {
+      "title": "E-Commerce Executive",
+      "company": "PT Beautymax Essential Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503332881",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:47:53.012788+00:00",
+      "status": "rejected"
+    },
+    "in-96fd844215b687ef": {
+      "title": "Orthopedic Implant Sales Manager (Trauma & Arthroplasty)",
+      "company": "PT Orthocare",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=96fd844215b687ef",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:47:53.012804+00:00",
+      "status": "rejected"
+    },
+    "li-4503350128": {
+      "title": "IT operation L0",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503350128",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:47:53.226688+00:00",
+      "status": "sent"
+    },
+    "li-4503341752": {
+      "title": "Junior Operations Performance Management",
+      "company": "Allianz Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503341752",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:47:54.442864+00:00",
+      "status": "sent"
+    },
+    "in-a791d8bd2fd2425e": {
+      "title": "Product Owner",
+      "company": "MSBU Konsultan",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=a791d8bd2fd2425e",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:47:55.652880+00:00",
+      "status": "sent"
+    },
+    "li-4503368011": {
+      "title": "Graduate Management Trainee (Jakarta)",
+      "company": "Viction One",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503368011",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:47:56.931178+00:00",
+      "status": "sent"
+    },
+    "li-4503363276": {
+      "title": "Apprenticeship - Program Management (PRULeads)",
+      "company": "Prudential Indonesia (PT Prudential Life Assurance)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503363276",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:47:58.119853+00:00",
+      "status": "sent"
+    },
+    "li-4503347727": {
+      "title": "Accounting",
+      "company": "Confidential",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503347727",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:47:59.293248+00:00",
+      "status": "sent"
+    },
+    "in-be2d89caf90cfe06": {
+      "title": "BUSINESS DEVELOPMENT (CORPORATE & MICE)",
+      "company": "PT. GARUDA ABADI",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=be2d89caf90cfe06",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T08:48:00.608657+00:00",
       "status": "sent"
     }
   }
