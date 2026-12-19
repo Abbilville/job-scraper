@@ -1,88 +1,7 @@
 {
-  "last_updated": "2026-12-19T14:48:06.541902+00:00",
+  "last_updated": "2026-12-19T18:57:37.141643+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4470114983": {
-      "title": "Software Developer",
-      "company": "NTT DATA, Inc.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4470114983",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:26.223629+00:00",
-      "status": "sent"
-    },
-    "li-4495598299": {
-      "title": "Digital Operations Frontier",
-      "company": "TechConnect",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495598299",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:27.717904+00:00",
-      "status": "sent"
-    },
-    "li-4495804577": {
-      "title": "System & Cloud Engineer",
-      "company": "DOKU, PT NUSA SATU INTI ARTHA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495804577",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:28.905368+00:00",
-      "status": "sent"
-    },
-    "li-4443137105": {
-      "title": "Advance Analytics Manager",
-      "company": "ABeam Consulting Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4443137105",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:30.137297+00:00",
-      "status": "sent"
-    },
-    "li-4488120884": {
-      "title": "Applications Specialist - Molecular Imaging",
-      "company": "GE HealthCare",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488120884",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:31.417447+00:00",
-      "status": "sent"
-    },
-    "li-4488142013": {
-      "title": "Applications Specialist - MRI, Indonesia",
-      "company": "GE HealthCare",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488142013",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:32.667232+00:00",
-      "status": "sent"
-    },
-    "li-4495099058": {
-      "title": "Presales Cybersecurity",
-      "company": "Protergo",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495099058",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:33.921094+00:00",
-      "status": "sent"
-    },
-    "in-d3113b8368506a0f": {
-      "title": "Tech Sol B2C Specialist",
-      "company": "Philip Morris International",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=d3113b8368506a0f",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:35.115571+00:00",
-      "status": "sent"
-    },
-    "li-4495594684": {
-      "title": "Sampoerna Internship Program - Data, Insights & Analytics Intern",
-      "company": "PT HM Sampoerna Tbk.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495594684",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:36.462749+00:00",
-      "status": "sent"
-    },
     "li-4453091763": {
       "title": "FORECASTING",
       "company": "Brink’s Inc",
@@ -9000,6 +8919,87 @@
       "job_url": "https://www.linkedin.com/jobs/view/4476662541",
       "date_posted": "2026-12-19",
       "first_seen": "2026-12-19T14:48:06.541765+00:00",
+      "status": "sent"
+    },
+    "li-4366820149": {
+      "title": "Product Analyst",
+      "company": "Kredivo Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4366820149",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:27.308953+00:00",
+      "status": "sent"
+    },
+    "li-4469456294": {
+      "title": "FSRM (Financial Service Risk Management)  Junior Consultant",
+      "company": "EY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4469456294",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:28.536912+00:00",
+      "status": "sent"
+    },
+    "li-4504366432": {
+      "title": "SAP FICO",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504366432",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:30.065100+00:00",
+      "status": "sent"
+    },
+    "li-4504370341": {
+      "title": "SAP Functional (MM & FI-AA)",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504370341",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:31.305671+00:00",
+      "status": "sent"
+    },
+    "li-4440189402": {
+      "title": "Managing Consultant, Advisor and Consulting Service, Deploy (Acquiring)",
+      "company": "Mastercard",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4440189402",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:32.482975+00:00",
+      "status": "sent"
+    },
+    "li-4495320560": {
+      "title": "KYC Operations Manager - AVP",
+      "company": "Citi",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495320560",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:33.622251+00:00",
+      "status": "sent"
+    },
+    "li-4503381065": {
+      "title": "Management Trainee (South Jakarta)",
+      "company": "VIF Sona Topas Jakarta",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503381065",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:34.742542+00:00",
+      "status": "sent"
+    },
+    "li-4477316351": {
+      "title": "A400M Flight Operations Specialist",
+      "company": "Airbus",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4477316351",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:35.940822+00:00",
+      "status": "sent"
+    },
+    "li-4504364576": {
+      "title": "IT Product Manager",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504364576",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T18:57:37.141544+00:00",
       "status": "sent"
     }
   }
