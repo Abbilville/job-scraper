@@ -1,43 +1,7 @@
 {
-  "last_updated": "2026-12-19T18:57:37.141643+00:00",
+  "last_updated": "2026-12-19T23:37:59.460881+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4453091763": {
-      "title": "FORECASTING",
-      "company": "Brink’s Inc",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4453091763",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:38.237709+00:00",
-      "status": "sent"
-    },
-    "li-4495082830": {
-      "title": "Growth Strategy Analyst",
-      "company": "Nityo Infotech Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495082830",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:39.544413+00:00",
-      "status": "sent"
-    },
-    "li-4486241176": {
-      "title": "Pricing Specialist, APAC",
-      "company": "Sandvik",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4486241176",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:40.891970+00:00",
-      "status": "sent"
-    },
-    "li-4495806087": {
-      "title": "AVP-Digital Opex Management",
-      "company": "PT. Indosat Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495806087",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:42.212158+00:00",
-      "status": "sent"
-    },
     "li-4495595607": {
       "title": "Commercial P&I Executive",
       "company": "PT HM Sampoerna Tbk.",
@@ -9000,6 +8964,42 @@
       "job_url": "https://www.linkedin.com/jobs/view/4504364576",
       "date_posted": "2026-12-19",
       "first_seen": "2026-12-19T18:57:37.141544+00:00",
+      "status": "sent"
+    },
+    "li-4503390177": {
+      "title": "Client Solutions Manager (App and Web Performance), Indonesia",
+      "company": "TikTok",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503390177",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T23:37:55.952004+00:00",
+      "status": "sent"
+    },
+    "li-4503378650": {
+      "title": "TikTok Shop by Tokopedia - Affiliate Operations Specialist, Semi-Consignment - Indonesia",
+      "company": "TikTok",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503378650",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T23:37:57.170867+00:00",
+      "status": "sent"
+    },
+    "li-4503374838": {
+      "title": "Creator Operations Manager (Top Creator, Dine-in) - TikTok Local Services",
+      "company": "TikTok",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503374838",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T23:37:58.342165+00:00",
+      "status": "sent"
+    },
+    "li-4503381145": {
+      "title": "Management Trainee Program (Jakarta Only)",
+      "company": "VIF Sona Topas Jakarta",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503381145",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T23:37:59.460733+00:00",
       "status": "sent"
     }
   }
