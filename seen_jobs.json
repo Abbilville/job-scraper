@@ -1,106 +1,7 @@
 {
-  "last_updated": "2026-12-19T08:48:00.608789+00:00",
+  "last_updated": "2026-12-19T14:48:06.541902+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4495068341": {
-      "title": "Business Application Support Specialist",
-      "company": "PT Amber Solusi Internasional",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495068341",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:12.308522+00:00",
-      "status": "sent"
-    },
-    "li-4495017047": {
-      "title": "Business Development Internship",
-      "company": "MPM Group (PT Mitra Pinasthika Mustika Tbk)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495017047",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T03:23:13.528785+00:00",
-      "status": "sent"
-    },
-    "li-4457078867": {
-      "title": "AVP-Market Research & Intelligence",
-      "company": "PT. Indosat Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4457078867",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:15.231565+00:00",
-      "status": "rejected"
-    },
-    "li-4478870465": {
-      "title": "Software Engineer II (Growth, Analytics & Discovery)",
-      "company": "tiket.com",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4478870465",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:15.616878+00:00",
-      "status": "sent"
-    },
-    "li-4495081927": {
-      "title": "T&T Consultant - Deloitte Digital (Salesforce Developer) - ID",
-      "company": "Deloitte",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495081927",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:16.899218+00:00",
-      "status": "sent"
-    },
-    "li-4462786983": {
-      "title": "InfraOps Engineer (SDE 1)",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4462786983",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:18.184056+00:00",
-      "status": "sent"
-    },
-    "li-4479139076": {
-      "title": "Fashion Global Regional Key Account Manager Project Intern (TikTok Shop by Tokopedia) - 2026 Start - 2027 Start",
-      "company": "TikTok",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4479139076",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:19.504311+00:00",
-      "status": "sent"
-    },
-    "li-4495305503": {
-      "title": "AI Engineer",
-      "company": "AUTOPEDIA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495305503",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:20.971046+00:00",
-      "status": "sent"
-    },
-    "li-4495593603": {
-      "title": "AI Engineer",
-      "company": "Triputra Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495593603",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:22.147986+00:00",
-      "status": "sent"
-    },
-    "li-4495077119": {
-      "title": "Go Developer",
-      "company": "Entrepreneur Trust Digital | Entrust Digital",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495077119",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:23.422127+00:00",
-      "status": "sent"
-    },
-    "li-4495088992": {
-      "title": "Site Reliability Engineer ( DevOps, CI/CD )",
-      "company": "MSBU Konsultan",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495088992",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:24.862565+00:00",
-      "status": "sent"
-    },
     "li-4470114983": {
       "title": "Software Developer",
       "company": "NTT DATA, Inc.",
@@ -9000,6 +8901,105 @@
       "job_url": "https://id.indeed.com/viewjob?jk=be2d89caf90cfe06",
       "date_posted": "2026-12-19",
       "first_seen": "2026-12-19T08:48:00.608657+00:00",
+      "status": "sent"
+    },
+    "li-4421598343": {
+      "title": "AI Software Engineering Consultant (Managerial)",
+      "company": "EY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4421598343",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:47:53.538584+00:00",
+      "status": "sent"
+    },
+    "li-4460215456": {
+      "title": "QA Engineering Manager (SDE 5)",
+      "company": "Kredivo Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4460215456",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:47:54.971858+00:00",
+      "status": "sent"
+    },
+    "li-4442038415": {
+      "title": "Associate, Indonesia (2027)",
+      "company": "Boston Consulting Group (BCG)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4442038415",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:47:56.620752+00:00",
+      "status": "sent"
+    },
+    "li-4442045121": {
+      "title": "Consultant, Internship, Indonesia",
+      "company": "Boston Consulting Group (BCG)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4442045121",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:47:57.812289+00:00",
+      "status": "sent"
+    },
+    "li-4503362834": {
+      "title": "Dotnet Developer",
+      "company": "MSBU Konsultan",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503362834",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:47:59.125323+00:00",
+      "status": "sent"
+    },
+    "li-4487761401": {
+      "title": "Applications Manager",
+      "company": "Avanade",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4487761401",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:48:00.366281+00:00",
+      "status": "sent"
+    },
+    "li-4495825680": {
+      "title": "Systems Analyst",
+      "company": "PT HM Sampoerna Tbk.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495825680",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:48:01.542372+00:00",
+      "status": "sent"
+    },
+    "li-4470609865": {
+      "title": "Sales Engineer, Runtech",
+      "company": "Ingersoll Rand",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4470609865",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:48:02.753030+00:00",
+      "status": "sent"
+    },
+    "li-4503357494": {
+      "title": "Finance Business Partner Executive APAC",
+      "company": "Himalaya Wellness Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503357494",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:48:03.983380+00:00",
+      "status": "sent"
+    },
+    "li-4460917414": {
+      "title": "Sales & Retail Operations Manager - Make Up",
+      "company": "LUXASIA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4460917414",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:48:05.158198+00:00",
+      "status": "sent"
+    },
+    "li-4476662541": {
+      "title": "Bid and Contract Management",
+      "company": "NTT DATA, Inc.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4476662541",
+      "date_posted": "2026-12-19",
+      "first_seen": "2026-12-19T14:48:06.541765+00:00",
       "status": "sent"
     }
   }
