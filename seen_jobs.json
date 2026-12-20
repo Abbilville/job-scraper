@@ -1,97 +1,7 @@
 {
-  "last_updated": "2026-12-20T14:58:19.306650+00:00",
+  "last_updated": "2026-12-20T18:59:21.808476+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4488176639": {
-      "title": "Software Engineer (Flight TDM)",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488176639",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:22.580016+00:00",
-      "status": "sent"
-    },
-    "li-4488187075": {
-      "title": "Software Engineer (Customer Care)",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488187075",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:23.942998+00:00",
-      "status": "sent"
-    },
-    "li-4488178622": {
-      "title": "Mobile Engineer (1-year Contract)",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488178622",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:25.191076+00:00",
-      "status": "sent"
-    },
-    "li-4488182323": {
-      "title": "DevSecOps Engineer",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488182323",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:26.514192+00:00",
-      "status": "sent"
-    },
-    "li-4488188047": {
-      "title": "Manager, Backend Engineering",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488188047",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:27.787416+00:00",
-      "status": "sent"
-    },
-    "li-4488184319": {
-      "title": "Mobile Engineering Manager",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488184319",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:29.083400+00:00",
-      "status": "sent"
-    },
-    "li-4488186176": {
-      "title": "Performance Marketing Analyst",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488186176",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:30.282942+00:00",
-      "status": "sent"
-    },
-    "li-4488167960": {
-      "title": "Collection Strategy Manager",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488167960",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:31.643366+00:00",
-      "status": "sent"
-    },
-    "li-4488181331": {
-      "title": "Customer Care Operations Manager (Flight)",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488181331",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:32.924889+00:00",
-      "status": "sent"
-    },
-    "li-4495373334": {
-      "title": "Data Engineer",
-      "company": "Insignia.co.id",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495373334",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:35.147541+00:00",
-      "status": "sent"
-    },
     "li-4495359533": {
       "title": "IT INFRASTRUCTURE & OPERATIONS STAFF",
       "company": "NDN",
@@ -9000,6 +8910,96 @@
       "job_url": "https://www.linkedin.com/jobs/view/4503612508",
       "date_posted": "2026-12-20",
       "first_seen": "2026-12-20T14:58:19.306480+00:00",
+      "status": "sent"
+    },
+    "li-4488420166": {
+      "title": "Channel Category Modern Trade Analys",
+      "company": "Danone",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4488420166",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:10.923517+00:00",
+      "status": "sent"
+    },
+    "li-4461979887": {
+      "title": "Product Support - Core Banking",
+      "company": "Kredivo Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4461979887",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:12.076342+00:00",
+      "status": "sent"
+    },
+    "li-4432969868": {
+      "title": "Sales Development Engineer (Data Center), Commercial Building Services Indonesia",
+      "company": "GRUNDFOS",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4432969868",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:13.440973+00:00",
+      "status": "sent"
+    },
+    "li-4471881694": {
+      "title": "Industrial Manager - Transfer of Production",
+      "company": "Thales",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4471881694",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:14.785777+00:00",
+      "status": "sent"
+    },
+    "li-4503611744": {
+      "title": "Livestreaming Marketplace Ecommerce Coordinator",
+      "company": "Slate Brands",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503611744",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:15.929629+00:00",
+      "status": "sent"
+    },
+    "li-4503601868": {
+      "title": "Growth Assistant Manager F&B",
+      "company": "KOI Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503601868",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:17.073222+00:00",
+      "status": "sent"
+    },
+    "li-4504523253": {
+      "title": "Brand Manager (Adidas)",
+      "company": "Kanmo Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504523253",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:18.256288+00:00",
+      "status": "sent"
+    },
+    "li-4503611669": {
+      "title": "IT Project Management Officer",
+      "company": "Asiatek Solusi Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503611669",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:19.390788+00:00",
+      "status": "sent"
+    },
+    "li-4503624067": {
+      "title": "Information Technology Auditor",
+      "company": "AVOWS GLOBAL IT SOLUTIONS PRIVATE LIMITED",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503624067",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:20.535833+00:00",
+      "status": "sent"
+    },
+    "li-4503609734": {
+      "title": "Technical Support Engineer",
+      "company": "Anypic",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503609734",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T18:59:21.808280+00:00",
       "status": "sent"
     }
   }
