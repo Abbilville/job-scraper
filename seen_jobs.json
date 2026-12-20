@@ -1,43 +1,7 @@
 {
-  "last_updated": "2026-12-19T23:37:59.460881+00:00",
+  "last_updated": "2026-12-20T08:50:24.276713+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4495595607": {
-      "title": "Commercial P&I Executive",
-      "company": "PT HM Sampoerna Tbk.",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495595607",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:43.430963+00:00",
-      "status": "sent"
-    },
-    "li-4495805593": {
-      "title": "Engineer Asset Estimating",
-      "company": "Thiess",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495805593",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:44.618937+00:00",
-      "status": "sent"
-    },
-    "li-4495802599": {
-      "title": "Digital Fundraising Manager",
-      "company": "Save the Children International",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495802599",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:45.838819+00:00",
-      "status": "sent"
-    },
-    "li-4487701907": {
-      "title": "Product Manager - Card",
-      "company": "Atome",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4487701907",
-      "date_posted": "2026-11-27",
-      "first_seen": "2026-11-27T15:46:47.158236+00:00",
-      "status": "sent"
-    },
     "li-4486738765": {
       "title": "Product Management & Implementation",
       "company": "Sunlife",
@@ -9000,6 +8964,42 @@
       "job_url": "https://www.linkedin.com/jobs/view/4503381145",
       "date_posted": "2026-12-19",
       "first_seen": "2026-12-19T23:37:59.460733+00:00",
+      "status": "sent"
+    },
+    "li-4504391722": {
+      "title": "Partner Manager (IT Solutions)",
+      "company": "Robert Walters",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504391722",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T08:50:20.329317+00:00",
+      "status": "rejected"
+    },
+    "li-4503601353": {
+      "title": "Management Trainee Program",
+      "company": "VIFX Digital",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503601353",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T08:50:20.506128+00:00",
+      "status": "sent"
+    },
+    "li-4503397328": {
+      "title": "Graduated Management Trainee Program",
+      "company": "Viction Icon",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503397328",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T08:50:21.794437+00:00",
+      "status": "sent"
+    },
+    "li-4503385972": {
+      "title": "Management Trainee Program (Jakarta Area)",
+      "company": "Vplus Platinum 8 Indonesia (Official)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503385972",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-20T08:50:24.276553+00:00",
       "status": "sent"
     }
   }
