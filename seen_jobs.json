@@ -1,70 +1,7 @@
 {
-  "last_updated": "2026-12-21T13:46:13.098782+00:00",
+  "last_updated": "2026-12-21T22:17:42.486350+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4496261243": {
-      "title": "Fullstack Dev",
-      "company": "HTC Global Services",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496261243",
-      "date_posted": "2026-12-01",
-      "first_seen": "2026-12-01T05:19:48.649231+00:00",
-      "status": "sent"
-    },
-    "li-4496255419": {
-      "title": ".Net Developer (Data/ ETL Knowledge)",
-      "company": "Lancesoft Indonesia",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496255419",
-      "date_posted": "2026-12-01",
-      "first_seen": "2026-12-01T05:19:49.890536+00:00",
-      "status": "sent"
-    },
-    "li-4495661884": {
-      "title": "DevOps Engineer",
-      "company": "Ruang Partners",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495661884",
-      "date_posted": "2026-12-01",
-      "first_seen": "2026-12-01T05:19:51.066589+00:00",
-      "status": "sent"
-    },
-    "li-4495928135": {
-      "title": "Mobile Developer (Kotlin/Swift)",
-      "company": "AVOWS GLOBAL IT SOLUTIONS PRIVATE LIMITED",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495928135",
-      "date_posted": "2026-12-01",
-      "first_seen": "2026-12-01T05:19:52.269516+00:00",
-      "status": "sent"
-    },
-    "li-4496249607": {
-      "title": "Sap Advanced Business Application Programming Developer",
-      "company": "PT Prime Agri Resources Tbk",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496249607",
-      "date_posted": "2026-12-01",
-      "first_seen": "2026-12-01T05:19:53.466670+00:00",
-      "status": "sent"
-    },
-    "li-4496261142": {
-      "title": "Android Developer",
-      "company": "AVOWS INFO SOLUTIONS PRIVATE LIMITED",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496261142",
-      "date_posted": "2026-12-01",
-      "first_seen": "2026-12-01T05:19:54.665440+00:00",
-      "status": "sent"
-    },
-    "li-4496238930": {
-      "title": "System Analyst (.NET)",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496238930",
-      "date_posted": "2026-12-01",
-      "first_seen": "2026-12-01T05:19:55.837976+00:00",
-      "status": "sent"
-    },
     "li-4496252541": {
       "title": "SAP INTEGRATION CONSULTANT",
       "company": "PT Conext Solusi Digital",
@@ -9000,6 +8937,69 @@
       "job_url": "https://www.linkedin.com/jobs/view/4503675008",
       "date_posted": "2026-12-21",
       "first_seen": "2026-12-21T13:46:13.098576+00:00",
+      "status": "sent"
+    },
+    "li-4495931585": {
+      "title": "Product Engineering Specialist - Indonesia",
+      "company": "Atlas Copco Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4495931585",
+      "date_posted": "2026-12-21",
+      "first_seen": "2026-12-21T22:17:35.739198+00:00",
+      "status": "rejected"
+    },
+    "in-93777f9b306fb366": {
+      "title": "B2B Business Development Manager",
+      "company": "Pinhome",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=93777f9b306fb366",
+      "date_posted": "2026-12-21",
+      "first_seen": "2026-12-21T22:17:35.739220+00:00",
+      "status": "rejected"
+    },
+    "li-4504596436": {
+      "title": "DevSecOps Engineer",
+      "company": "Hakkōda, an IBM Company",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504596436",
+      "date_posted": "2026-12-21",
+      "first_seen": "2026-12-21T22:17:35.954143+00:00",
+      "status": "sent"
+    },
+    "li-4504896236": {
+      "title": "Junior Golang Developer",
+      "company": "Bumi Amartha Teknologi Mandiri",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504896236",
+      "date_posted": "2026-12-21",
+      "first_seen": "2026-12-21T22:17:37.169354+00:00",
+      "status": "sent"
+    },
+    "li-4504822870": {
+      "title": "Technical Sales Specialist - Aqua",
+      "company": "MSD",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504822870",
+      "date_posted": "2026-12-21",
+      "first_seen": "2026-12-21T22:17:39.035711+00:00",
+      "status": "sent"
+    },
+    "li-4496320922": {
+      "title": "Pre-Sales Engineer Intern",
+      "company": "Motorola Solutions",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496320922",
+      "date_posted": "2026-12-21",
+      "first_seen": "2026-12-21T22:17:41.132867+00:00",
+      "status": "sent"
+    },
+    "in-35f0cb27bf5b7309": {
+      "title": "Customer Operations Manager",
+      "company": "ELECTRUM",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=35f0cb27bf5b7309",
+      "date_posted": "2026-12-21",
+      "first_seen": "2026-12-21T22:17:42.486212+00:00",
       "status": "sent"
     }
   }
