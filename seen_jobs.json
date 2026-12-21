@@ -1,43 +1,7 @@
 {
-  "last_updated": "2026-12-20T18:59:21.808476+00:00",
+  "last_updated": "2026-12-21T00:00:21.125330+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4495359533": {
-      "title": "IT INFRASTRUCTURE & OPERATIONS STAFF",
-      "company": "NDN",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495359533",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:36.593130+00:00",
-      "status": "sent"
-    },
-    "li-4461969072": {
-      "title": "Product Implementation Assistant Manager",
-      "company": "Manulife",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4461969072",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T11:02:37.784728+00:00",
-      "status": "sent"
-    },
-    "li-4461952438": {
-      "title": "BCG Platinion AI Tech Architect (Hiring across Singapore, Malaysia, Thailand, Indonesia)",
-      "company": "Boston Consulting Group (BCG)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4461952438",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T19:14:54.732928+00:00",
-      "status": "rejected"
-    },
-    "li-4495382616": {
-      "title": "Data Warehouse Intern",
-      "company": "tiket.com",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495382616",
-      "date_posted": "2026-11-28",
-      "first_seen": "2026-11-28T19:14:54.873415+00:00",
-      "status": "sent"
-    },
     "li-4479383947": {
       "title": "Deliveries Demand Strategy, Assistant Manager",
       "company": "Grab",
@@ -9000,6 +8964,42 @@
       "job_url": "https://www.linkedin.com/jobs/view/4503609734",
       "date_posted": "2026-12-20",
       "first_seen": "2026-12-20T18:59:21.808280+00:00",
+      "status": "sent"
+    },
+    "li-4502828788": {
+      "title": "Junior SCADA & Industrial Automation Engineer",
+      "company": "Advangram",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4502828788",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-21T00:00:14.215793+00:00",
+      "status": "sent"
+    },
+    "li-4504531864": {
+      "title": "Quality Assurance",
+      "company": "VLink Inc",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504531864",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-21T00:00:16.832425+00:00",
+      "status": "sent"
+    },
+    "in-d558fae3a36aacaf": {
+      "title": "National Project Manager (NPM) [Open to internal and external applicants]",
+      "company": "United Nations Development Programme",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=d558fae3a36aacaf",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-21T00:00:19.936237+00:00",
+      "status": "sent"
+    },
+    "li-4502840493": {
+      "title": "HRIS Supervisor",
+      "company": "DKSH",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4502840493",
+      "date_posted": "2026-12-20",
+      "first_seen": "2026-12-21T00:00:21.125187+00:00",
       "status": "sent"
     }
   }
