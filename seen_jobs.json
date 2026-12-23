@@ -1,142 +1,7 @@
 {
-  "last_updated": "2026-12-22T20:38:02.791126+00:00",
+  "last_updated": "2026-12-23T00:52:21.902796+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4497379476": {
-      "title": "Product & Sales Specialist/Manager",
-      "company": "PT. Ariana Putra Mandiri",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497379476",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T03:43:37.345530+00:00",
-      "status": "sent"
-    },
-    "li-4497384136": {
-      "title": "IT Business Analyst - Middle",
-      "company": "PT IDstar Cipta Teknologi (IDstar)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497384136",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T03:43:38.587924+00:00",
-      "status": "sent"
-    },
-    "li-4497373741": {
-      "title": "Product & UX",
-      "company": "MyRobin.ID",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497373741",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T03:43:39.801903+00:00",
-      "status": "sent"
-    },
-    "li-4497374608": {
-      "title": "Project Manager",
-      "company": "Radya Labs",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497374608",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T03:43:41.023698+00:00",
-      "status": "sent"
-    },
-    "li-4498242631": {
-      "title": "Network Management Project",
-      "company": "CODE.ID",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498242631",
-      "date_posted": "2026-12-03",
-      "first_seen": "2026-12-04T03:43:42.198870+00:00",
-      "status": "sent"
-    },
-    "li-4498245578": {
-      "title": "IT System Analyst",
-      "company": "CODE.ID",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498245578",
-      "date_posted": "2026-12-03",
-      "first_seen": "2026-12-04T03:43:43.443290+00:00",
-      "status": "sent"
-    },
-    "li-4497366984": {
-      "title": "Business Analyst",
-      "company": "veroza.co",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497366984",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T03:43:44.732862+00:00",
-      "status": "sent"
-    },
-    "li-4495772439": {
-      "title": "Scrum Master",
-      "company": "Diksha Technologies",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495772439",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T03:43:46.045069+00:00",
-      "status": "sent"
-    },
-    "li-4497363978": {
-      "title": "IT System Analyst",
-      "company": "MSBU Konsultan",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497363978",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T03:43:47.216147+00:00",
-      "status": "sent"
-    },
-    "li-4497385227": {
-      "title": "IT OPRATIONAL",
-      "company": "PT. PRISMA SRI INFOTAMA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497385227",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T03:43:48.410856+00:00",
-      "status": "sent"
-    },
-    "li-4497501676": {
-      "title": "Data Architect",
-      "company": "Searce Inc",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497501676",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T14:09:00.221107+00:00",
-      "status": "rejected"
-    },
-    "li-4455796087": {
-      "title": "Sr Specialist SA Data Analytics, AGS-ASEAN Specialist Team",
-      "company": "Amazon Web Services (AWS)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4455796087",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T14:09:00.221125+00:00",
-      "status": "rejected"
-    },
-    "li-4482465079": {
-      "title": "Sr. Data & System Analyst",
-      "company": "Mondelēz International",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4482465079",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T14:09:00.221130+00:00",
-      "status": "rejected"
-    },
-    "in-eb62917f6897067e": {
-      "title": "GENERAL MANAGER – BEVERAGE DIVISION",
-      "company": "HireBox Indonesia",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=eb62917f6897067e",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T14:09:00.221134+00:00",
-      "status": "rejected"
-    },
-    "in-fa274af387ebd1a1": {
-      "title": "Low Value Grant Management Specialist",
-      "company": "Food and Agriculture Organization of the United Nations",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=fa274af387ebd1a1",
-      "date_posted": "2026-12-04",
-      "first_seen": "2026-12-04T14:09:00.221138+00:00",
-      "status": "rejected"
-    },
     "li-4481615670": {
       "title": "SAP Signavio",
       "company": "Accenture Southeast Asia",
@@ -9000,6 +8865,141 @@
       "job_url": "https://www.linkedin.com/jobs/view/4503199965",
       "date_posted": "2026-12-22",
       "first_seen": "2026-12-22T20:38:02.790967+00:00",
+      "status": "sent"
+    },
+    "li-4504612066": {
+      "title": "TikTok Shop by Tokopedia - IP Campaign Manager, Campaign & Community (FMCG) - Indonesia",
+      "company": "TikTok",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504612066",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:04.428763+00:00",
+      "status": "sent"
+    },
+    "li-4504600585": {
+      "title": "Public Policy Manager, Indonesia",
+      "company": "TikTok",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504600585",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:05.712278+00:00",
+      "status": "sent"
+    },
+    "li-4501335459": {
+      "title": "Technical Sales Support Specialist",
+      "company": "ABB",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501335459",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:06.884362+00:00",
+      "status": "sent"
+    },
+    "li-4503966572": {
+      "title": "Service Sales Specialist",
+      "company": "ABB",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503966572",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:08.046390+00:00",
+      "status": "sent"
+    },
+    "in-dd12f032bcecbe22": {
+      "title": "Associate Product Manager II (Accommodation - Supply)",
+      "company": "Global Tiket Network",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=dd12f032bcecbe22",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:09.301338+00:00",
+      "status": "sent"
+    },
+    "in-575f00bebec85aad": {
+      "title": "Product Manager (Accommodation - Extranet)",
+      "company": "Global Tiket Network",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=575f00bebec85aad",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:10.498900+00:00",
+      "status": "sent"
+    },
+    "li-4503548741": {
+      "title": "Commercial Finance and FP&A Manager",
+      "company": "Tentang Anak",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503548741",
+      "date_posted": "2026-12-23",
+      "first_seen": "2026-12-23T00:52:11.627741+00:00",
+      "status": "sent"
+    },
+    "li-4505459794": {
+      "title": "Corporate Strategic Analyst",
+      "company": "PT Surya Artha Nusantara Finance",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505459794",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:12.795074+00:00",
+      "status": "sent"
+    },
+    "li-4501143603": {
+      "title": "Manager Content Planning",
+      "company": "WPP Media",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501143603",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:13.941565+00:00",
+      "status": "sent"
+    },
+    "li-4504616967": {
+      "title": "Project Manager (ex developer)",
+      "company": "Adhyatama Teknologi Solusi",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504616967",
+      "date_posted": "2026-12-23",
+      "first_seen": "2026-12-23T00:52:15.081064+00:00",
+      "status": "sent"
+    },
+    "li-4505466563": {
+      "title": "Product Manager Banking Industry",
+      "company": "CODE.ID",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505466563",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:16.402765+00:00",
+      "status": "sent"
+    },
+    "li-4504614617": {
+      "title": "IT Product Manager (join ASAP only)",
+      "company": "Diksha Technologies",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504614617",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:17.615434+00:00",
+      "status": "sent"
+    },
+    "li-4505462692": {
+      "title": "Technical Business Analyst",
+      "company": "ATI Business Group",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505462692",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:19.304584+00:00",
+      "status": "sent"
+    },
+    "li-4505452977": {
+      "title": "IT Strategic Partner",
+      "company": "Bumi Amartha Teknologi Mandiri",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505452977",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:20.511063+00:00",
+      "status": "sent"
+    },
+    "li-4504490893": {
+      "title": "CEO Office Intern",
+      "company": "Dealls – Jobs, CV & Mentoring",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504490893",
+      "date_posted": "2026-12-22",
+      "first_seen": "2026-12-23T00:52:21.902597+00:00",
       "status": "sent"
     }
   }
