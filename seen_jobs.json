@@ -1,52 +1,7 @@
 {
-  "last_updated": "2026-12-23T18:23:33.482615+00:00",
+  "last_updated": "2026-12-24T00:59:24.729855+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4497784043": {
-      "title": "Management Trainee Program",
-      "company": "Viction Icon",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497784043",
-      "date_posted": "2026-12-06",
-      "first_seen": "2026-12-06T04:40:13.943224+00:00",
-      "status": "sent"
-    },
-    "li-4498933872": {
-      "title": "Corporate Finance/Business Development Specialist (Renewable Energy & Investment)",
-      "company": "Paesa Pasindo Engineering",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498933872",
-      "date_posted": "2026-12-06",
-      "first_seen": "2026-12-06T04:40:15.120817+00:00",
-      "status": "sent"
-    },
-    "li-4497764842": {
-      "title": "IT Project Manager",
-      "company": "MSBU Konsultan",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497764842",
-      "date_posted": "2026-12-06",
-      "first_seen": "2026-12-06T04:40:16.435480+00:00",
-      "status": "sent"
-    },
-    "li-4479024333": {
-      "title": "Fraud Operations Manager",
-      "company": "Traveloka",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4479024333",
-      "date_posted": "2026-12-06",
-      "first_seen": "2026-12-06T14:49:52.477401+00:00",
-      "status": "sent"
-    },
-    "li-4456766592": {
-      "title": "Controls Engineer - CGK, AWS Control, Deployment and Service Team",
-      "company": "Amazon Web Services (AWS)",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4456766592",
-      "date_posted": "2026-12-06",
-      "first_seen": "2026-12-06T14:49:53.735154+00:00",
-      "status": "sent"
-    },
     "li-4497789296": {
       "title": "Software Engineer & Developer (Junior)",
       "company": "Bintang Aplikasi Perkasa, PT",
@@ -9000,6 +8955,51 @@
       "job_url": "https://www.linkedin.com/jobs/view/4505989036",
       "date_posted": "2026-12-23",
       "first_seen": "2026-12-23T18:23:33.482470+00:00",
+      "status": "sent"
+    },
+    "li-4504930099": {
+      "title": "Fullstack Software Engineer - Global Payment",
+      "company": "ByteDance",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504930099",
+      "date_posted": "2026-12-23",
+      "first_seen": "2026-12-24T00:59:19.572666+00:00",
+      "status": "sent"
+    },
+    "li-4492011378": {
+      "title": "Innovation Excellence Executive",
+      "company": "PT HM Sampoerna Tbk.",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4492011378",
+      "date_posted": "2026-12-23",
+      "first_seen": "2026-12-24T00:59:20.811872+00:00",
+      "status": "sent"
+    },
+    "in-973644f9ba00ba34": {
+      "title": "Software Engineering Intern",
+      "company": "Fundnel Limited",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=973644f9ba00ba34",
+      "date_posted": "2026-12-23",
+      "first_seen": "2026-12-24T00:59:22.038985+00:00",
+      "status": "sent"
+    },
+    "li-4504924417": {
+      "title": "Retail Operations Assistant",
+      "company": "Serial",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504924417",
+      "date_posted": "2026-12-23",
+      "first_seen": "2026-12-24T00:59:23.492712+00:00",
+      "status": "sent"
+    },
+    "li-4505996840": {
+      "title": "Network Engineer",
+      "company": "PT Focus Solusi Infotama",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505996840",
+      "date_posted": "2026-12-23",
+      "first_seen": "2026-12-24T00:59:24.729760+00:00",
       "status": "sent"
     }
   }
