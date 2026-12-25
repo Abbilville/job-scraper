@@ -1,34 +1,7 @@
 {
-  "last_updated": "2026-12-24T18:01:45.463798+00:00",
+  "last_updated": "2026-12-25T09:39:41.515689+00:00",
   "total_seen": 1000,
   "jobs": {
-    "li-4401433136": {
-      "title": "Product Manager - User",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4401433136",
-      "date_posted": "2026-12-07",
-      "first_seen": "2026-12-07T17:47:41.834203+00:00",
-      "status": "sent"
-    },
-    "li-4399534607": {
-      "title": "Manager - Technology Consulting (Financial Services)",
-      "company": "EY",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4399534607",
-      "date_posted": "2026-12-07",
-      "first_seen": "2026-12-07T17:47:43.124899+00:00",
-      "status": "sent"
-    },
-    "li-4498470551": {
-      "title": "Full Stack Engineer ( Next.js, Python )",
-      "company": "MSBU Konsultan",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498470551",
-      "date_posted": "2026-12-07",
-      "first_seen": "2026-12-07T17:47:44.382829+00:00",
-      "status": "sent"
-    },
     "li-4499280564": {
       "title": "Forward Deployed Engineer",
       "company": "Michael Page",
@@ -9000,6 +8973,33 @@
       "job_url": "https://www.linkedin.com/jobs/view/4506199368",
       "date_posted": "2026-12-24",
       "first_seen": "2026-12-24T18:01:45.463647+00:00",
+      "status": "sent"
+    },
+    "li-4506326724": {
+      "title": "Electrical, PLC & VSD Engineer",
+      "company": "ANDRITZ",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506326724",
+      "date_posted": "2026-12-25",
+      "first_seen": "2026-12-25T09:39:39.176471+00:00",
+      "status": "sent"
+    },
+    "li-4504017845": {
+      "title": "Marketing Staff",
+      "company": "Vplus.id",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504017845",
+      "date_posted": "2026-12-25",
+      "first_seen": "2026-12-25T09:39:40.385571+00:00",
+      "status": "sent"
+    },
+    "li-4504033374": {
+      "title": "Management Trainee",
+      "company": "Vplus.id",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504033374",
+      "date_posted": "2026-12-25",
+      "first_seen": "2026-12-25T09:39:41.515529+00:00",
       "status": "sent"
     }
   }
