@@ -1,70 +1,7 @@
 {
-  "last_updated": "2026-12-26T17:05:43.409973+00:00",
+  "last_updated": "2026-12-26T21:11:34.187671+00:00",
   "total_seen": 1000,
   "jobs": {
-    "in-2ae3b15ccd385c76": {
-      "title": "Product Owner",
-      "company": "Mitra MSBU konsultan",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=2ae3b15ccd385c76",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T05:52:50.928871+00:00",
-      "status": "sent"
-    },
-    "in-b1a7c06cc570286e": {
-      "title": "Sales Manager, Packaging",
-      "company": "PPG",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=b1a7c06cc570286e",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T17:23:50.780807+00:00",
-      "status": "rejected"
-    },
-    "in-c7f03bc01cbb9515": {
-      "title": "Customer Growth Executive",
-      "company": "Infobip",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=c7f03bc01cbb9515",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T17:23:50.780825+00:00",
-      "status": "rejected"
-    },
-    "li-4400723505": {
-      "title": "Fullstack Engineer (SDE 2)",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4400723505",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T17:23:51.104033+00:00",
-      "status": "sent"
-    },
-    "li-4447901799": {
-      "title": "Software Engineer in Test (SEIT) - Data Team",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4447901799",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T17:23:52.346497+00:00",
-      "status": "sent"
-    },
-    "li-4491147940": {
-      "title": "Collection MIS Analyst",
-      "company": "Kredivo Group",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491147940",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T17:23:53.552367+00:00",
-      "status": "sent"
-    },
-    "li-4499013354": {
-      "title": "Strategy & Growth",
-      "company": "Shopee",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4499013354",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T17:23:54.773546+00:00",
-      "status": "sent"
-    },
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
       "company": "EY",
@@ -9000,6 +8937,69 @@
       "job_url": "https://www.linkedin.com/jobs/view/4497564303",
       "date_posted": "2026-12-26",
       "first_seen": "2026-12-26T17:05:43.409804+00:00",
+      "status": "sent"
+    },
+    "li-4505509095": {
+      "title": "AI & Cloud Solution Architect, BytePlus - Indonesia",
+      "company": "ByteDance",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505509095",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T21:11:27.827126+00:00",
+      "status": "rejected"
+    },
+    "li-4479498961": {
+      "title": "Sales Force Effectiveness Manager",
+      "company": "Procter & Gamble",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4479498961",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T21:11:28.058629+00:00",
+      "status": "sent"
+    },
+    "li-4490387731": {
+      "title": "Data Engineer (Software Asset Management)",
+      "company": "Thales",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4490387731",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T21:11:29.329855+00:00",
+      "status": "sent"
+    },
+    "li-4474594874": {
+      "title": "Frontend Engineer (Contract Basis)",
+      "company": "TechConnect",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4474594874",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T21:11:30.500056+00:00",
+      "status": "sent"
+    },
+    "li-4440034412": {
+      "title": "Marketing Intelligence",
+      "company": "TechConnect",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4440034412",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T21:11:31.735768+00:00",
+      "status": "sent"
+    },
+    "li-4446042347": {
+      "title": "Cost Controller",
+      "company": "WSP in Canada",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4446042347",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T21:11:33.001150+00:00",
+      "status": "sent"
+    },
+    "li-4482820848": {
+      "title": "BIM Coordinator",
+      "company": "Aurecon",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4482820848",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T21:11:34.187563+00:00",
       "status": "sent"
     }
   }
