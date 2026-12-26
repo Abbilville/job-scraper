@@ -1,61 +1,7 @@
 {
-  "last_updated": "2026-12-25T18:01:49.578060+00:00",
+  "last_updated": "2026-12-26T09:13:08.972590+00:00",
   "total_seen": 1000,
   "jobs": {
-    "in-d1d3a794bd37a942": {
-      "title": "HEAD BAR",
-      "company": "HW group",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=d1d3a794bd37a942",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T05:52:20.223755+00:00",
-      "status": "rejected"
-    },
-    "in-b11a90668287e173": {
-      "title": "Finance ERP Systems Intern",
-      "company": "PT Telkomsel Ekosistem Digital",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=b11a90668287e173",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T05:52:20.399540+00:00",
-      "status": "sent"
-    },
-    "in-08d0a0020a66d057": {
-      "title": "UNITY DEVELOPER",
-      "company": "PT Intikom Berlian Mustika",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=08d0a0020a66d057",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T05:52:21.608475+00:00",
-      "status": "sent"
-    },
-    "in-536a5d35ef471cc7": {
-      "title": "Quality Assurance Automation Engineer (Banking) – Katalon",
-      "company": "PT Intikom Berlian Mustika",
-      "site": "indeed",
-      "job_url": "https://id.indeed.com/viewjob?jk=536a5d35ef471cc7",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T05:52:22.944335+00:00",
-      "status": "sent"
-    },
-    "li-4496846053": {
-      "title": "Full Stack Engineer - HRIS",
-      "company": "PT Siaga Abdi Utama",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496846053",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T05:52:24.289840+00:00",
-      "status": "sent"
-    },
-    "li-4498673638": {
-      "title": "System Analyst (.NET)",
-      "company": "PT Adicipta Inovasi Teknologi",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498673638",
-      "date_posted": "2026-12-08",
-      "first_seen": "2026-12-08T05:52:25.577309+00:00",
-      "status": "sent"
-    },
     "li-4498686222": {
       "title": ".NET Developer",
       "company": "Indocyber Global Teknologi, PT",
@@ -9000,6 +8946,60 @@
       "job_url": "https://www.linkedin.com/jobs/view/4444989830",
       "date_posted": "2026-12-25",
       "first_seen": "2026-12-25T18:01:49.577872+00:00",
+      "status": "sent"
+    },
+    "li-4505272405": {
+      "title": "Medical devices and equipments expert",
+      "company": "Usaha baru",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505272405",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T09:13:04.039653+00:00",
+      "status": "rejected"
+    },
+    "li-4505267708": {
+      "title": "Cyber Security Consultant",
+      "company": "SOUL SECURITY",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505267708",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T09:13:04.283410+00:00",
+      "status": "sent"
+    },
+    "in-5d93c33122f028c4": {
+      "title": "Junior Data Scientist",
+      "company": "ilmuOne Data",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=5d93c33122f028c4",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T09:13:05.602771+00:00",
+      "status": "sent"
+    },
+    "li-4505276634": {
+      "title": "Management Trainee (Sudirman, Jakarta)",
+      "company": "PT Victory International (Cabang Jakarta Sudirman)",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505276634",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T09:13:06.713409+00:00",
+      "status": "sent"
+    },
+    "li-4505269836": {
+      "title": "Management Trainee (Sudirman, Jakarta)",
+      "company": "VIF Sona Topas Jakarta",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505269836",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T09:13:07.843834+00:00",
+      "status": "sent"
+    },
+    "li-4481360516": {
+      "title": "Oncology Brand Manager",
+      "company": "AstraZeneca",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4481360516",
+      "date_posted": "2026-12-26",
+      "first_seen": "2026-12-26T09:13:08.972379+00:00",
       "status": "sent"
     }
   }
