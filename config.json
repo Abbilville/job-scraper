@@ -31,6 +31,9 @@
     "linkedin_fetch_description": true
   },
   "filtering": {
+    "filter_mode": "highlight",
+    "require_stream_match": true,
+    "exclude_companies": [],
     "exclude_title_keywords": [
       "Senior",
       "Lead",
@@ -46,7 +49,43 @@
       "Cook",
       "Barista",
       "Nurse",
-      "Doctor"
+      "Doctor",
+      "Sr",
+      "Staff",
+      "Architect",
+      "CTO",
+      "CIO",
+      "CPO",
+      "Chief",
+      "Head",
+      "AVP",
+      "SVP",
+      "EVP",
+      "General Manager",
+      "Engineering Manager",
+      "Sales",
+      "Marketing",
+      "Brand",
+      "Procurement",
+      "HR",
+      "Recruiter",
+      "Talent Acquisition",
+      "Accounting",
+      "Tax",
+      "Legal",
+      "Logistics",
+      "Warehouse",
+      "Specifier",
+      "Technician",
+      "Civil",
+      "Mechanical",
+      "Electrical",
+      "Field Activation",
+      "Field Engineer",
+      "Content Creator",
+      "Customer Service",
+      "Presales",
+      "Pre-Sales"
     ],
     "allowed_experience_levels": [
       "internship",
@@ -55,6 +94,11 @@
       "mid_senior"
     ]
   },
+  "deduplication": {
+    "max_seen_history": 3000,
+    "repost_cooldown_days": 14,
+    "seen_ttl_days": 30
+  },
   "discord_routing": {
     "enable_stream_routing": true,
     "fallback_stream": "tech_engineering",
@@ -62,6 +106,7 @@
       "product_and_analysis": {
         "name": "Product & Business Analysis",
         "channel_webhook_env": "DISCORD_WEBHOOK_PRODUCT",
+        "role_id_env": "DISCORD_ROLE_PRODUCT",
         "role_id": "1555093143597088848",
         "keywords": [
           "Product Manager",
@@ -70,12 +115,20 @@
           "Product Owner",
           "Business Analyst",
           "System Analyst",
-          "IT Business Analyst"
+          "IT Business Analyst",
+          "Product Management",
+          "Product Analyst",
+          "Technical Product",
+          "IT Project Manager",
+          "Technical Project Manager",
+          "Functional Consultant",
+          "BA"
         ]
       },
       "data_and_ai": {
         "name": "Data & AI",
         "channel_webhook_env": "DISCORD_WEBHOOK_DATA",
+        "role_id_env": "DISCORD_ROLE_DATA",
         "role_id": "1555092804307521546",
         "keywords": [
           "Data Scientist",
@@ -86,12 +139,27 @@
           "Business Intelligence",
           "BI Analyst",
           "BI Developer",
-          "BI"
+          "BI Engineer",
+          "Power BI",
+          "AI",
+          "GenAI",
+          "Generative AI",
+          "ML",
+          "MLOps",
+          "Deep Learning",
+          "NLP",
+          "Computer Vision",
+          "Analytics Engineer",
+          "Data Science",
+          "Data Analytics",
+          "DataOps",
+          "Big Data"
         ]
       },
       "tech_engineering": {
         "name": "Tech & Engineering",
         "channel_webhook_env": "DISCORD_WEBHOOK_TECH",
+        "role_id_env": "DISCORD_ROLE_TECH",
         "role_id": "1555093143299432550",
         "keywords": [
           "Software",
@@ -102,7 +170,44 @@
           "DevOps",
           "Mobile",
           "Engineer",
-          "Developer"
+          "Developer",
+          "Back End",
+          "Back-End",
+          "Front End",
+          "Front-End",
+          "Full Stack",
+          "Full-Stack",
+          "Dev",
+          "SWE",
+          "SDE",
+          "SRE",
+          "Site Reliability",
+          "Platform Engineer",
+          "Cloud Engineer",
+          "Infrastructure",
+          "QA",
+          "Quality Assurance",
+          "SDET",
+          "Test Engineer",
+          "Security Engineer",
+          "Cybersecurity",
+          "Cyber Security",
+          "Application Support",
+          "Production Support",
+          "IT Trainee",
+          "Programmer",
+          "Web Developer",
+          "iOS",
+          "Android",
+          "Flutter",
+          "React",
+          "Java",
+          "Golang",
+          "DotNet",
+          ".NET",
+          "Python",
+          "Node.js",
+          "SAP"
         ]
       }
     }
@@ -135,7 +240,9 @@
         "aliases": [
           "ernst & young",
           "ernst and young",
-          "ernst young"
+          "ernst young",
+          "ey-parthenon",
+          "ey parthenon"
         ],
         "exact_aliases": [
           "ey"
@@ -225,7 +332,9 @@
           "sea labs",
           "garena",
           "seabank",
-          "shopeepay"
+          "shopeepay",
+          "monee",
+          "seamoney"
         ],
         "exact_aliases": [
           "sea"
@@ -298,14 +407,6 @@
           "finaccel"
         ],
         "domain": "kredivo.id"
-      },
-      {
-        "name": "eFishery",
-        "badge": "🚀 Top Tech Unicorn",
-        "aliases": [
-          "efishery"
-        ],
-        "domain": "efishery.com"
       },
       {
         "name": "Ajaib",
@@ -498,11 +599,13 @@
         "domain": "ocbc.id"
       },
       {
-        "name": "Bank BTPN / Jenius",
+        "name": "SMBC Indonesia (BTPN / Jenius)",
         "badge": "🏛️ Top Tier Banking",
         "aliases": [
           "btpn",
-          "bank btpn"
+          "bank btpn",
+          "smbc indonesia",
+          "bank smbc indonesia"
         ],
         "exact_aliases": [
           "jenius"
@@ -583,7 +686,8 @@
         "exact_aliases": [
           "paragon",
           "make over"
-        ]
+        ],
+        "domain": "paragon-innovation.com"
       },
       {
         "name": "Indofood",

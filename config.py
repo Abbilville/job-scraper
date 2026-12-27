@@ -11,6 +11,7 @@ load_dotenv()
 logger = logging.getLogger("job_alerts.config")
 
 CONFIG_JSON_PATH = os.getenv("CONFIG_JSON_PATH", "config.json")
+VALID_FILTER_MODES = frozenset({"highlight", "only_top", "all"})
 
 
 def _str_to_bool(val: Any, default: bool = False) -> bool:
@@ -94,7 +95,9 @@ class Config:
     # 2. Company & Filtering Settings
     filter_mode: str = "highlight"
     exclude_title_keywords: List[str] = field(default_factory=list)
+    exclude_companies: List[str] = field(default_factory=list)
     allowed_experience_levels: List[str] = field(default_factory=list)
+    require_stream_match: bool = True
     top_companies: Dict[str, List[Dict[str, Any]]] = field(default_factory=dict)
     custom_companies: List[str] = field(default_factory=list)
 
@@ -111,9 +114,33 @@ class Config:
 
     # 5. Storage & Operational Settings
     seen_jobs_file: str = "seen_jobs.json"
-    max_seen_history: int = 1000
+    max_seen_history: int = 3000
+    repost_cooldown_days: int = 14
+    seen_ttl_days: int = 30
     delay_between_alerts: float = 1.0
     dry_run: bool = False
+
+    def get_role_id_for_stream(self, stream_key: Optional[str]) -> Optional[str]:
+        """Resolve Discord role ID for a stream, prioritizing env override over config.json."""
+        if not stream_key:
+            return None
+
+        streams = self.discord_routing.get("streams", {})
+        stream_info = streams.get(stream_key)
+        if not isinstance(stream_info, dict):
+            return None
+
+        env_var_name = stream_info.get("role_id_env")
+        if env_var_name:
+            val = os.getenv(str(env_var_name).strip(), "").strip()
+            if val:
+                return val
+
+        role_id = stream_info.get("role_id")
+        if role_id is None:
+            return None
+        cleaned = str(role_id).strip()
+        return cleaned or None
 
     def get_webhook_for_stream(self, stream_key: Optional[str]) -> str:
         """Resolve webhook URL for a specific stream with fallback to default webhook.
@@ -148,6 +175,7 @@ def load_config(json_path: str = CONFIG_JSON_PATH) -> Config:
 
     search_cfg = data.get("search_settings", {})
     filter_cfg = data.get("filtering", {})
+    dedup_cfg = data.get("deduplication", {})
     top_co = data.get("top_companies", {})
     routing_cfg = data.get("discord_routing", {})
 
@@ -174,10 +202,35 @@ def load_config(json_path: str = CONFIG_JSON_PATH) -> Config:
 
     env_li_desc = os.getenv("LINKEDIN_FETCH_DESCRIPTION")
     linkedin_fetch_description = _str_to_bool(env_li_desc, bool(search_cfg.get("linkedin_fetch_description", True))) if env_li_desc and env_li_desc.strip() else bool(search_cfg.get("linkedin_fetch_description", True))
+
     filter_mode = _parse_str(os.getenv("FILTER_MODE"), str(filter_cfg.get("filter_mode", "highlight"))).lower()
+    if filter_mode not in VALID_FILTER_MODES:
+        logger.warning(
+            "FILTER_MODE '%s' tidak valid (harus salah satu dari %s). Menggunakan fallback 'highlight'.",
+            filter_mode,
+            sorted(VALID_FILTER_MODES),
+        )
+        filter_mode = "highlight"
+
     exclude_title = _parse_list(os.getenv("EXCLUDE_TITLE_KEYWORDS"), filter_cfg.get("exclude_title_keywords", []))
+    exclude_companies = _parse_list(os.getenv("EXCLUDE_COMPANIES"), filter_cfg.get("exclude_companies", []))
     allowed_exp = _parse_list(os.getenv("ALLOWED_EXPERIENCE_LEVELS"), filter_cfg.get("allowed_experience_levels", []))
-    custom_co = _parse_list(os.getenv("CUSTOM_TOP_COMPANIES", ""), top_co.get("Custom Companies", []))
+
+    env_require_stream = os.getenv("REQUIRE_STREAM_MATCH")
+    default_require_stream = bool(filter_cfg.get("require_stream_match", True))
+    require_stream_match = (
+        _str_to_bool(env_require_stream, default_require_stream)
+        if env_require_stream and env_require_stream.strip()
+        else default_require_stream
+    )
+
+    raw_custom = top_co.get("Custom Companies", [])
+    json_custom_co = (
+        [entry.strip() for entry in raw_custom if isinstance(entry, str) and entry.strip()]
+        if isinstance(raw_custom, list)
+        else []
+    )
+    custom_co = _parse_list(os.getenv("CUSTOM_TOP_COMPANIES", ""), json_custom_co)
 
     discord_webhook_url = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
     discord_webhook_tech = os.getenv("DISCORD_WEBHOOK_TECH", "").strip()
@@ -188,7 +241,18 @@ def load_config(json_path: str = CONFIG_JSON_PATH) -> Config:
     ai_api_key = os.getenv("AI_API_KEY", "").strip()
 
     seen_jobs_file = _parse_str(os.getenv("SEEN_JOBS_FILE"), "seen_jobs.json")
-    max_seen_history = _parse_int(os.getenv("MAX_SEEN_HISTORY"), 1000)
+    max_seen_history = _parse_int(
+        os.getenv("MAX_SEEN_HISTORY"),
+        _parse_int(dedup_cfg.get("max_seen_history"), 3000),
+    )
+    repost_cooldown_days = _parse_int(
+        os.getenv("REPOST_COOLDOWN_DAYS"),
+        _parse_int(dedup_cfg.get("repost_cooldown_days"), 14),
+    )
+    seen_ttl_days = _parse_int(
+        os.getenv("SEEN_TTL_DAYS"),
+        _parse_int(dedup_cfg.get("seen_ttl_days"), 30),
+    )
     delay_between_alerts = _parse_float(os.getenv("DELAY_BETWEEN_ALERTS"), 1.0)
     dry_run = _str_to_bool(os.getenv("DRY_RUN", "false"))
 
@@ -202,8 +266,11 @@ def load_config(json_path: str = CONFIG_JSON_PATH) -> Config:
         country_indeed=country_indeed,
         enable_indeed_fallback=enable_indeed_fallback,
         linkedin_fetch_description=linkedin_fetch_description,
+        filter_mode=filter_mode,
         exclude_title_keywords=exclude_title,
+        exclude_companies=exclude_companies,
         allowed_experience_levels=allowed_exp,
+        require_stream_match=require_stream_match,
         top_companies=top_co,
         custom_companies=custom_co,
         discord_routing=routing_cfg,
@@ -215,6 +282,8 @@ def load_config(json_path: str = CONFIG_JSON_PATH) -> Config:
         ai_api_key=ai_api_key,
         seen_jobs_file=seen_jobs_file,
         max_seen_history=max_seen_history,
+        repost_cooldown_days=repost_cooldown_days,
+        seen_ttl_days=seen_ttl_days,
         delay_between_alerts=delay_between_alerts,
         dry_run=dry_run,
     )

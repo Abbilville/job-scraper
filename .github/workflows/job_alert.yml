@@ -44,10 +44,27 @@ permissions:
 jobs:
   scrape-and-alert:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Restore seen_jobs.json from state branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin state >/dev/null 2>&1; then
+            git fetch --depth=1 origin state:refs/remotes/origin/state
+            if git cat-file -e refs/remotes/origin/state:seen_jobs.json 2>/dev/null; then
+              git show refs/remotes/origin/state:seen_jobs.json > seen_jobs.json
+              echo "Restored seen_jobs.json from origin/state."
+            else
+              echo "origin/state exists without seen_jobs.json; keeping workspace seed."
+            fi
+          else
+            echo "Branch origin/state does not exist yet; seeding from main's seen_jobs.json."
+          fi
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
@@ -61,12 +78,18 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run Job Alert Script
+        id: run_bot
         env:
           # Multi-channel webhooks (Stream routing)
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_WEBHOOK_TECH: ${{ secrets.DISCORD_WEBHOOK_TECH }}
           DISCORD_WEBHOOK_DATA: ${{ secrets.DISCORD_WEBHOOK_DATA }}
           DISCORD_WEBHOOK_PRODUCT: ${{ secrets.DISCORD_WEBHOOK_PRODUCT }}
+
+          # Optional Discord role mention overrides per stream
+          DISCORD_ROLE_TECH: ${{ secrets.DISCORD_ROLE_TECH || vars.DISCORD_ROLE_TECH || '' }}
+          DISCORD_ROLE_DATA: ${{ secrets.DISCORD_ROLE_DATA || vars.DISCORD_ROLE_DATA || '' }}
+          DISCORD_ROLE_PRODUCT: ${{ secrets.DISCORD_ROLE_PRODUCT || vars.DISCORD_ROLE_PRODUCT || '' }}
 
           # AI Extractor (Opsional VPS)
           AI_API_URL: ${{ secrets.AI_API_URL }}
@@ -78,14 +101,76 @@ jobs:
           FILTER_MODE: ${{ inputs.filter_mode || vars.FILTER_MODE || '' }}
           HOURS_OLD: ${{ inputs.hours_old || vars.HOURS_OLD || '' }}
           RESULTS_WANTED: ${{ inputs.results_wanted || vars.RESULTS_WANTED || '' }}
+          EXCLUDE_COMPANIES: ${{ vars.EXCLUDE_COMPANIES || '' }}
+          REQUIRE_STREAM_MATCH: ${{ vars.REQUIRE_STREAM_MATCH || '' }}
+          REPOST_COOLDOWN_DAYS: ${{ vars.REPOST_COOLDOWN_DAYS || '' }}
+          MAX_SEEN_HISTORY: ${{ vars.MAX_SEEN_HISTORY || '' }}
         run: |
           python main.py
 
-      - name: Commit & push seen_jobs.json
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: 'chore(bot): update seen_jobs.json [skip ci]'
-          file_pattern: 'seen_jobs.json'
-          commit_user_name: 'github-actions[bot]'
-          commit_user_email: '41898282+github-actions[bot]@users.noreply.github.com'
-          commit_author: 'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>'
+      - name: Persist seen_jobs.json to state branch
+        if: (success() || failure()) && (steps.run_bot.outcome == 'success' || steps.run_bot.outcome == 'failure')
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -f seen_jobs.json ]; then
+            echo "seen_jobs.json not found; skipping state persistence."
+            exit 0
+          fi
+
+          STATE_EXISTS=false
+          if git ls-remote --exit-code --heads origin state >/dev/null 2>&1; then
+            STATE_EXISTS=true
+            git fetch --depth=1 origin state:refs/remotes/origin/state
+            if git cat-file -e refs/remotes/origin/state:seen_jobs.json 2>/dev/null; then
+              if cmp -s seen_jobs.json <(git show refs/remotes/origin/state:seen_jobs.json); then
+                echo "No changes to seen_jobs.json compared to origin/state; skipping push."
+                exit 0
+              fi
+            fi
+          fi
+
+          TMP_WORKTREE="$(mktemp -d)"
+          cleanup() {
+            git worktree remove --force "$TMP_WORKTREE" >/dev/null 2>&1 || true
+            rm -rf "$TMP_WORKTREE"
+          }
+          trap cleanup EXIT
+
+          if [ "$STATE_EXISTS" = true ]; then
+            git worktree add --detach "$TMP_WORKTREE" refs/remotes/origin/state
+            git -C "$TMP_WORKTREE" checkout -B state
+          else
+            git worktree add --no-checkout --detach "$TMP_WORKTREE"
+            git -C "$TMP_WORKTREE" checkout --orphan state
+            git -C "$TMP_WORKTREE" read-tree --empty
+          fi
+
+          cp seen_jobs.json "$TMP_WORKTREE/seen_jobs.json"
+
+          git -C "$TMP_WORKTREE" config user.name "github-actions[bot]"
+          git -C "$TMP_WORKTREE" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$TMP_WORKTREE" add seen_jobs.json
+
+          if git -C "$TMP_WORKTREE" diff --cached --quiet; then
+            echo "No staged changes in state worktree; skipping push."
+            exit 0
+          fi
+
+          git -C "$TMP_WORKTREE" commit -m "chore(bot): update seen_jobs.json [skip ci]"
+
+          if ! git -C "$TMP_WORKTREE" push origin state; then
+            echo "Initial push failed; retrying after git pull --rebase..."
+            if ! git -C "$TMP_WORKTREE" pull --rebase origin state; then
+              git -C "$TMP_WORKTREE" rebase --abort >/dev/null 2>&1 || true
+              git -C "$TMP_WORKTREE" fetch --depth=1 origin state
+              git -C "$TMP_WORKTREE" reset --hard FETCH_HEAD
+              cp seen_jobs.json "$TMP_WORKTREE/seen_jobs.json"
+              git -C "$TMP_WORKTREE" add seen_jobs.json
+              if ! git -C "$TMP_WORKTREE" diff --cached --quiet; then
+                git -C "$TMP_WORKTREE" commit -m "chore(bot): update seen_jobs.json [skip ci]"
+              fi
+            fi
+            git -C "$TMP_WORKTREE" push origin state
+          fi
+          echo "Persisted seen_jobs.json to origin/state."

@@ -4,6 +4,8 @@ import logging
 import time
 from datetime import datetime, timezone
 from typing import Any, Callable, Dict, List, Optional, Set
+from urllib.parse import urlparse
+
 import requests
 
 from config import Config
@@ -20,19 +22,70 @@ COLOR_INDEED = 0x2164F3          # Indeed Blue
 COLOR_DEFAULT = 0x64748B         # Slate Gray (Neutral)
 
 PORTAL_LOGOS = {
-    "linkedin": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/linkedin.png",
+    "linkedin": "https://www.google.com/s2/favicons?domain=linkedin.com&sz=128",
     "indeed": "https://www.google.com/s2/favicons?domain=indeed.com&sz=128",
 }
+
+VALID_WEBHOOK_PREFIXES = (
+    "https://discord.com/api/webhooks/",
+    "https://discordapp.com/api/webhooks/",
+    "https://canary.discord.com/api/webhooks/",
+    "https://ptb.discord.com/api/webhooks/",
+)
+
+JOB_TYPE_LABELS = {
+    "fulltime": "Full-time",
+    "full_time": "Full-time",
+    "parttime": "Part-time",
+    "part_time": "Part-time",
+    "internship": "Internship",
+    "contract": "Contract",
+    "temporary": "Temporary",
+}
+
+
+def _is_valid_webhook_url(url: str) -> bool:
+    """Return True if `url` matches an allowed Discord webhook prefix with non-empty path."""
+    if not url or not isinstance(url, str):
+        return False
+    cleaned = url.strip()
+    if any(ch.isspace() for ch in cleaned):
+        return False
+    return any(
+        cleaned.startswith(prefix) and len(cleaned) > len(prefix)
+        for prefix in VALID_WEBHOOK_PREFIXES
+    )
+
+
+def _format_job_type(job_type: Any) -> str:
+    """Normalize raw scraper job_type values to human-readable labels."""
+    if isinstance(job_type, (list, tuple)):
+        job_type = next((item for item in job_type if item), None)
+    if not job_type:
+        return "Full-time"
+    raw = str(job_type).strip()
+    if not raw:
+        return "Full-time"
+    normalized = raw.lower().replace("-", "_").replace(" ", "_")
+    if normalized in JOB_TYPE_LABELS:
+        return JOB_TYPE_LABELS[normalized]
+    return raw.replace("_", " ").title()
 
 
 def _resolve_thumbnail_url(job: Dict[str, Any]) -> str:
     """Resolve a guaranteed raster PNG/JPEG thumbnail for Discord embed.
     Discord does NOT support SVG format for embed thumbnails.
     """
-    # 1. Scraped logo (if valid raster image, not SVG)
+    # 1. Scraped logo (if valid raster image, not SVG — ignore query params like .svg?v=2)
     logo = job.get("company_logo")
-    if logo and isinstance(logo, str) and logo.startswith("http") and not logo.lower().endswith(".svg"):
-        return logo
+    if logo and isinstance(logo, str):
+        cleaned_logo = logo.strip()
+        if (
+            cleaned_logo.startswith(("http://", "https://"))
+            and not any(ch.isspace() for ch in cleaned_logo)
+            and not urlparse(cleaned_logo).path.lower().endswith(".svg")
+        ):
+            return cleaned_logo
 
     # 2. Known top company logo via Google Favicon PNG (domain comes from the config.json catalog)
     company_match = job.get("company_match")
@@ -120,7 +173,12 @@ def build_job_embed(job: Dict[str, Any]) -> Dict[str, Any]:
     else:
         location = raw_location or "Indonesia"
 
-    url = job.get("job_url") or job.get("job_url_direct") or ""
+    raw_url = str(job.get("job_url") or job.get("job_url_direct") or "").strip()
+    url = (
+        raw_url
+        if raw_url.startswith(("http://", "https://")) and not any(ch.isspace() for ch in raw_url)
+        else ""
+    )
     site = str(job.get("site") or "LinkedIn").capitalize()
     date_posted = job.get("date_posted") or "Baru saja"
     job_type = job.get("job_type")
@@ -133,18 +191,22 @@ def build_job_embed(job: Dict[str, Any]) -> Dict[str, Any]:
     insights = job.get("insights")
     salary = _format_salary(job)
 
-    # Sub-header description: Company • Location • Optional Top Tier badge + full-width divider
+    # Sub-header description: Company • Location • Optional Top Tier badge + mobile-safe divider
     header_parts = [f"**{company}**", location]
     if is_top_tier and company_match:
         header_parts.append(company_match.badge)
-    divider = "─" * 58
-    description_text = " • ".join(header_parts) + f"\n{divider}"
-    fields = []
+    divider = "─" * 28
+    description_text = (" • ".join(header_parts) + f"\n{divider}")[:4096]
+    fields: List[Dict[str, Any]] = []
 
     # 1. 3-Column Modern Grid (Tipe Kerja, Pengalaman, Level)
-    formatted_type = str(job_type).replace("_", " ").title() if job_type else "Full-time"
+    formatted_type = _format_job_type(job_type)
     formatted_yoe = insights.yoe if (insights and insights.yoe) else "Tidak Disebutkan"
-    formatted_level = insights.seniority if (insights and insights.seniority and insights.seniority != "Not Specified") else "Semua Level"
+    formatted_level = (
+        insights.seniority
+        if (insights and insights.seniority and insights.seniority != "Not Specified")
+        else "Semua Level"
+    )
 
     fields.append({"name": "💼 Tipe Kerja", "value": formatted_type, "inline": True})
     fields.append({"name": "⏳ Pengalaman", "value": formatted_yoe, "inline": True})
@@ -183,14 +245,24 @@ def build_job_embed(job: Dict[str, Any]) -> Dict[str, Any]:
             "inline": False,
         })
 
+    # Enforce Discord field length limits
+    safe_fields = [
+        {
+            "name": str(f["name"])[:256],
+            "value": str(f["value"])[:1024],
+            "inline": bool(f.get("inline", False)),
+        }
+        for f in fields
+    ]
+
     # Clean, human footer with timestamp
-    footer_text = f"{site} • Diposting {date_posted}"
+    footer_text = f"{site} • Diposting {date_posted}"[:2048]
 
     embed: Dict[str, Any] = {
         "title": title,
         "description": description_text,
         "color": _get_embed_color(job, is_top_tier=is_top_tier),
-        "fields": fields,
+        "fields": safe_fields,
         "footer": {
             "text": footer_text,
         },
@@ -219,19 +291,33 @@ class DiscordNotifier:
         self.default_webhook_url = default_webhook_url.strip()
         self.config = config
         self.delay = max(0.2, delay)
+        self.session = requests.Session()
         # Track streams that have already pinged in this execution batch
         self.pinged_streams: Set[str] = set()
 
     def has_any_webhook(self) -> bool:
-        """Check if at least one webhook URL is configured."""
-        if self.default_webhook_url and self.default_webhook_url.startswith("https://discord.com/api/webhooks/"):
+        """Check if at least one valid webhook URL is configured."""
+        if _is_valid_webhook_url(self.default_webhook_url):
             return True
 
         if self.config:
-            for stream_key in ["tech_engineering", "data_and_ai", "product_and_analysis"]:
-                url = self.config.get_webhook_for_stream(stream_key)
-                if url and url.startswith("https://discord.com/api/webhooks/"):
-                    return True
+            streams = self.config.discord_routing.get("streams", {})
+            if isinstance(streams, dict):
+                for stream_key in streams.keys():
+                    url = self.config.get_webhook_for_stream(stream_key)
+                    if _is_valid_webhook_url(url):
+                        return True
+
+            if self.config.discord_routing.get("enable_stream_routing", True):
+                for legacy_url in (
+                    getattr(self.config, "discord_webhook_tech", ""),
+                    getattr(self.config, "discord_webhook_data", ""),
+                    getattr(self.config, "discord_webhook_product", ""),
+                ):
+                    if _is_valid_webhook_url(legacy_url):
+                        return True
+            elif _is_valid_webhook_url(getattr(self.config, "discord_webhook_url", "")):
+                return True
 
         return False
 
@@ -240,8 +326,8 @@ class DiscordNotifier:
         if self.config:
             stream_key = job.get("stream_key")
             url = self.config.get_webhook_for_stream(stream_key)
-            if url and url.startswith("https://discord.com/api/webhooks/"):
-                return url
+            if _is_valid_webhook_url(url):
+                return url.strip()
 
         return self.default_webhook_url
 
@@ -253,7 +339,7 @@ class DiscordNotifier:
     ) -> bool:
         """Send one job alert embed to the appropriate stream webhook with optional role mention."""
         target_webhook = self.get_webhook_for_job(job)
-        if not target_webhook or not target_webhook.startswith("https://discord.com/api/webhooks/"):
+        if not _is_valid_webhook_url(target_webhook):
             logger.warning(
                 "Tidak ada webhook URL yang valid untuk stream '%s' (job: '%s'). Melewati pengiriman.",
                 job.get("stream_key"),
@@ -275,8 +361,12 @@ class DiscordNotifier:
         if mention_role:
             role_id = job.get("role_id")
             if not role_id and self.config:
-                streams = self.config.discord_routing.get("streams", {})
-                role_id = streams.get(stream_key, {}).get("role_id")
+                get_role = getattr(self.config, "get_role_id_for_stream", None)
+                if callable(get_role):
+                    role_id = get_role(stream_key)
+                if not role_id:
+                    streams = self.config.discord_routing.get("streams", {})
+                    role_id = streams.get(stream_key, {}).get("role_id")
 
             if role_id:
                 payload["content"] = f"<@&{role_id}>"
@@ -284,7 +374,7 @@ class DiscordNotifier:
 
         for attempt in range(1, max_retries + 1):
             try:
-                response = requests.post(target_webhook, json=payload, timeout=15)
+                response = self.session.post(target_webhook, json=payload, timeout=15)
 
                 if response.status_code in (200, 204):
                     logger.info(
@@ -302,20 +392,39 @@ class DiscordNotifier:
                         retry_after = float(response.json().get("retry_after", 2.0))
                     except Exception:
                         pass
+                    wait_secs = max(0.0, min(retry_after, 30.0))
                     logger.warning(
                         "Discord Rate Limit tercapai. Menunggu %.2f detik (attempt %d/%d)...",
-                        retry_after,
+                        wait_secs,
                         attempt,
                         max_retries,
                     )
-                    time.sleep(retry_after)
+                    if attempt < max_retries:
+                        time.sleep(wait_secs)
                     continue
 
-                logger.error("Gagal mengirim webhook. HTTP %d: %s", response.status_code, response.text)
+                if 400 <= response.status_code < 500:
+                    logger.error(
+                        "Gagal mengirim webhook (client error permanen). HTTP %d: %s",
+                        response.status_code,
+                        response.text,
+                    )
+                    return False
+
+                logger.error(
+                    "Gagal mengirim webhook (attempt %d/%d). HTTP %d: %s",
+                    attempt,
+                    max_retries,
+                    response.status_code,
+                    response.text,
+                )
+                if attempt < max_retries:
+                    time.sleep(1.5 * attempt)
 
             except requests.RequestException as exc:
                 logger.error("Kesalahan jaringan saat mengirim webhook (attempt %d/%d): %s", attempt, max_retries, exc)
-                time.sleep(1.0)
+                if attempt < max_retries:
+                    time.sleep(1.5 * attempt)
 
         return False
 
