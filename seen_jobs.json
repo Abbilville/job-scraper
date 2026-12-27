@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T12:17:00.073025+00:00",
-  "total_seen": 1005,
+  "last_updated": "2026-12-27T19:17:41.379347+00:00",
+  "total_seen": 1012,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9050,6 +9050,76 @@
       "job_url": "https://www.linkedin.com/jobs/view/4464222583",
       "date_posted": "2026-12-27",
       "first_seen": "2026-12-27T12:17:00.063549+00:00",
+      "status": "sent"
+    },
+    "li-4453420375": {
+      "title": "SAP Material Management - Managerial Consultant",
+      "company": "EY",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4453420375",
+      "date_posted": "2026-12-27",
+      "first_seen": "2026-12-27T19:17:37.283865+00:00",
+      "status": "rejected"
+    },
+    "li-4456384690": {
+      "title": "Solutions Engineer",
+      "company": "Cisco",
+      "location": "Gambir, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4456384690",
+      "date_posted": "2026-12-27",
+      "first_seen": "2026-12-27T19:17:37.283904+00:00",
+      "status": "rejected"
+    },
+    "in-8c8756308c52421c": {
+      "title": "QA Automation Engineer (Java) – Insurance",
+      "company": "PT Intikom Berlian Mustika",
+      "location": "Jakarta, JW, Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=8c8756308c52421c",
+      "date_posted": "2026-12-27",
+      "first_seen": "2026-12-27T19:17:37.283915+00:00",
+      "status": "rejected"
+    },
+    "li-4446498310": {
+      "title": "IT Support - Infrastructure",
+      "company": "Kredivo Group",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4446498310",
+      "date_posted": "2026-12-27",
+      "first_seen": "2026-12-27T19:17:37.521821+00:00",
+      "status": "sent"
+    },
+    "li-4505535007": {
+      "title": "Android Developer",
+      "company": "Indocyber Global Teknologi, PT",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505535007",
+      "date_posted": "2026-12-27",
+      "first_seen": "2026-12-27T19:17:38.704675+00:00",
+      "status": "sent"
+    },
+    "in-0c42ece1699c0a4c": {
+      "title": "Quality Assurance Middle Tester – Banking",
+      "company": "PT Intikom Berlian Mustika",
+      "location": "Jakarta, JW, Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=0c42ece1699c0a4c",
+      "date_posted": "2026-12-27",
+      "first_seen": "2026-12-27T19:17:40.085688+00:00",
+      "status": "sent"
+    },
+    "li-4506644929": {
+      "title": "IT QA Manual 2 thn",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Pasar Minggu, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506644929",
+      "date_posted": "2026-12-27",
+      "first_seen": "2026-12-27T19:17:41.371092+00:00",
       "status": "sent"
     }
   }
