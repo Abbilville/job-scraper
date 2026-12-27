@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T02:55:00.822941+00:00",
-  "total_seen": 1004,
+  "last_updated": "2026-12-27T12:17:00.073025+00:00",
+  "total_seen": 1005,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9040,6 +9040,16 @@
       "job_url": "https://www.linkedin.com/jobs/view/4505514155",
       "date_posted": "2026-12-27",
       "first_seen": "2026-12-27T02:55:00.810521+00:00",
+      "status": "sent"
+    },
+    "li-4464222583": {
+      "title": "Fullstack Developer",
+      "company": "NTT DATA, Inc.",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4464222583",
+      "date_posted": "2026-12-27",
+      "first_seen": "2026-12-27T12:17:00.063549+00:00",
       "status": "sent"
     }
   }
