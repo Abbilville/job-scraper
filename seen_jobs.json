@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T19:17:41.379347+00:00",
-  "total_seen": 1012,
+  "last_updated": "2026-12-28T10:34:24.724067+00:00",
+  "total_seen": 1029,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9120,6 +9120,176 @@
       "job_url": "https://www.linkedin.com/jobs/view/4506644929",
       "date_posted": "2026-12-27",
       "first_seen": "2026-12-27T19:17:41.371092+00:00",
+      "status": "sent"
+    },
+    "li-4506689066": {
+      "title": "Software Developer Manager / Engineer Manager",
+      "company": "Xtremax",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506689066",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:07.720649+00:00",
+      "status": "rejected"
+    },
+    "in-1d5fb4112c96d7a9": {
+      "title": "Software Developer Manager / Engineer Manager",
+      "company": "Xtremax Pte. Ltd",
+      "location": "Jakarta, JW, Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=1d5fb4112c96d7a9",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:07.720691+00:00",
+      "status": "rejected"
+    },
+    "li-4499209992": {
+      "title": "Product Manager APAC",
+      "company": "Henkel",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499209992",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:07.720716+00:00",
+      "status": "rejected"
+    },
+    "li-4505555674": {
+      "title": ".NET Developer",
+      "company": "Indocyber Global Teknologi, PT",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505555674",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:08.157980+00:00",
+      "status": "sent"
+    },
+    "li-4505563411": {
+      "title": "Fullstack AI Engineer (Dotnet & React Js)",
+      "company": "PT Pronata Data Insani",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505563411",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:09.393759+00:00",
+      "status": "sent"
+    },
+    "li-4504772492": {
+      "title": "Junior Developer",
+      "company": "PT. Istidata Indopacific Solution Centre",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504772492",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:11.036598+00:00",
+      "status": "sent"
+    },
+    "li-4505565424": {
+      "title": "DevOps Engineer",
+      "company": "Bit Group Asia",
+      "location": "South Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505565424",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:12.179513+00:00",
+      "status": "sent"
+    },
+    "li-4504775348": {
+      "title": "System Analyst",
+      "company": "PT. Istidata Indopacific Solution Centre",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504775348",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:13.410668+00:00",
+      "status": "sent"
+    },
+    "li-4505559674": {
+      "title": "Quality Assurance",
+      "company": "Indocyber Global Teknologi, PT",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505559674",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:14.848668+00:00",
+      "status": "sent"
+    },
+    "li-4505570176": {
+      "title": "(Contract) SAP MM & FI-AA",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505570176",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:15.989023+00:00",
+      "status": "sent"
+    },
+    "li-4505552607": {
+      "title": "Middle Application Support",
+      "company": "PT Loren Tech Solutions",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505552607",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:17.195351+00:00",
+      "status": "sent"
+    },
+    "li-4505554779": {
+      "title": "Application Support Specialist",
+      "company": "PT Loren Tech Solutions",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505554779",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:18.649180+00:00",
+      "status": "sent"
+    },
+    "li-4506686357": {
+      "title": "Technical Support Engineer",
+      "company": "Hytera",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506686357",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:19.791256+00:00",
+      "status": "sent"
+    },
+    "li-4505573320": {
+      "title": "Information Technology Developer",
+      "company": "PT Idea Kolaborasi Utama (Ideaco)",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505573320",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:20.956040+00:00",
+      "status": "sent"
+    },
+    "in-5bbedf83723d500d": {
+      "title": "Software Engineer Intern",
+      "company": "ALTA ALTERNATIVE INVESTMENTS PTE. LTD.",
+      "location": "Jakarta, JW, Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=5bbedf83723d500d",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:22.167697+00:00",
+      "status": "sent"
+    },
+    "li-4505576029": {
+      "title": "Product Manager (Kontrak)",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505576029",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:23.502533+00:00",
+      "status": "sent"
+    },
+    "li-4505563318": {
+      "title": "Application Support Engineer",
+      "company": "PT Appfuxion Consulting Indonesia",
+      "location": "Tangerang, Banten, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505563318",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-28T10:34:24.711344+00:00",
       "status": "sent"
     }
   }
