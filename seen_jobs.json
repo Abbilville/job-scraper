@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T21:46:58.023388+00:00",
-  "total_seen": 1034,
+  "last_updated": "2026-12-29T05:10:53.858489+00:00",
+  "total_seen": 1048,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9340,6 +9340,146 @@
       "job_url": "https://www.linkedin.com/jobs/view/4505806174",
       "date_posted": "2026-12-28",
       "first_seen": "2026-12-28T21:46:58.016225+00:00",
+      "status": "sent"
+    },
+    "in-fe4eb6fd3fbe888f": {
+      "title": "IT Network & System Engineer",
+      "company": "PT. Prodata Sistem Teknologi",
+      "location": "Jakarta, JW, Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=fe4eb6fd3fbe888f",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:39.369970+00:00",
+      "status": "sent"
+    },
+    "li-4505837213": {
+      "title": "Fullstack Dotnet Developer",
+      "company": "MSBU Konsultan",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505837213",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:40.452714+00:00",
+      "status": "sent"
+    },
+    "li-4505826800": {
+      "title": "Full Stack Engineer",
+      "company": "PT Sukses Corp International",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505826800",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:41.582329+00:00",
+      "status": "sent"
+    },
+    "li-4505839159": {
+      "title": "Fullstack Developer [Java SpringBoot & ReactJS]",
+      "company": "Indocyber Global Teknologi, PT",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505839159",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:42.705636+00:00",
+      "status": "sent"
+    },
+    "li-4505818979": {
+      "title": "Frontend Developer",
+      "company": "Accord Innovations",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505818979",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:43.836613+00:00",
+      "status": "sent"
+    },
+    "li-4505840158": {
+      "title": "Angular Developer (Banking & Insurance)",
+      "company": "Asiatek Solusi Indonesia",
+      "location": "South Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505840158",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:45.054284+00:00",
+      "status": "sent"
+    },
+    "li-4505830712": {
+      "title": "Java Developer",
+      "company": "PT 360 Teknologi Indonesia",
+      "location": "Kelurahan Penjaringan, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505830712",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:46.147610+00:00",
+      "status": "sent"
+    },
+    "li-4505838264": {
+      "title": "Backend Developer (.NET, C#) With 2-3 YoE",
+      "company": "PT IDstar Cipta Teknologi (IDstar)",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505838264",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:47.243268+00:00",
+      "status": "sent"
+    },
+    "li-4505833548": {
+      "title": "Data Engineer - FinTech & GCP (Fluent in English)",
+      "company": "Nityo Infotech Indonesia",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505833548",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:48.338063+00:00",
+      "status": "sent"
+    },
+    "li-4505831488": {
+      "title": "DevSecOps Engineer",
+      "company": "ProHukum",
+      "location": "Kelapa Gading, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505831488",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:49.446715+00:00",
+      "status": "sent"
+    },
+    "li-4505821969": {
+      "title": "Data Engineer",
+      "company": "Leap Digital Indonesia (PT)",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505821969",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:50.528869+00:00",
+      "status": "sent"
+    },
+    "in-8e9f78a52ce999e7": {
+      "title": "Data Analytics Executive",
+      "company": "MR.DIY Indonesia",
+      "location": "Jakarta, JW, Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=8e9f78a52ce999e7",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:51.671508+00:00",
+      "status": "sent"
+    },
+    "li-4437023160": {
+      "title": "Data Engineer",
+      "company": "PT. Sharing Vision Indonesia",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4437023160",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T05:10:52.752147+00:00",
+      "status": "sent"
+    },
+    "li-4505816703": {
+      "title": "IT Project Manager (Pengalaman Banking, Join ASAP)",
+      "company": "Insura Media Solusi",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505816703",
+      "date_posted": "2026-12-28",
+      "first_seen": "2026-12-29T05:10:53.845281+00:00",
       "status": "sent"
     }
   }
