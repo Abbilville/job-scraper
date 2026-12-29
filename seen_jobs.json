@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T14:10:56.464367+00:00",
-  "total_seen": 1066,
+  "last_updated": "2026-12-29T21:39:38.963618+00:00",
+  "total_seen": 1070,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9660,6 +9660,46 @@
       "job_url": "https://www.linkedin.com/jobs/view/4497414376",
       "date_posted": "2026-12-29",
       "first_seen": "2026-12-29T14:10:56.451174+00:00",
+      "status": "sent"
+    },
+    "in-d1ee8c3a931fb16d": {
+      "title": "Junior Design Engineer",
+      "company": "FL Technics",
+      "location": "Jakarta, JW, Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=d1ee8c3a931fb16d",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T21:39:35.009345+00:00",
+      "status": "sent"
+    },
+    "li-4507076304": {
+      "title": "Golang Developer",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Tanah Abang, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507076304",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T21:39:36.294183+00:00",
+      "status": "sent"
+    },
+    "li-4507065872": {
+      "title": "IT Data Analyst / Data analis",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Tanah Abang, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507065872",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T21:39:37.645148+00:00",
+      "status": "sent"
+    },
+    "li-4506219636": {
+      "title": "QA Engineer (Automation & Manual)",
+      "company": "Asiatek Solusi Indonesia",
+      "location": "South Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506219636",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T21:39:38.950295+00:00",
       "status": "sent"
     }
   }
