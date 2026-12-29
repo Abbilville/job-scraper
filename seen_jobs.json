@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T05:10:53.858489+00:00",
-  "total_seen": 1048,
+  "last_updated": "2026-12-29T14:10:56.464367+00:00",
+  "total_seen": 1066,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9480,6 +9480,186 @@
       "job_url": "https://www.linkedin.com/jobs/view/4505816703",
       "date_posted": "2026-12-28",
       "first_seen": "2026-12-29T05:10:53.845281+00:00",
+      "status": "sent"
+    },
+    "li-4409292066": {
+      "title": "AI & Data Management Consultant",
+      "company": "NTT DATA Asia Pacific",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4409292066",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:36.913454+00:00",
+      "status": "rejected"
+    },
+    "li-4482435963": {
+      "title": "AI Project Executive (Monee Credit Product)",
+      "company": "Monee",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4482435963",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:36.913519+00:00",
+      "status": "rejected"
+    },
+    "li-4496847459": {
+      "title": "T&T Consultant - SAP BTP / BPA / CPI Technical Consultant - ID",
+      "company": "Deloitte",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496847459",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:37.339593+00:00",
+      "status": "sent"
+    },
+    "li-4490260607": {
+      "title": "Product Manager - API Specialist (Flight, Supply)",
+      "company": "tiket.com",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4490260607",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:38.538670+00:00",
+      "status": "sent"
+    },
+    "li-4366112460": {
+      "title": "Data Scientist (Risk Modeling) Executive Monee Credit",
+      "company": "Monee",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4366112460",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:39.938216+00:00",
+      "status": "sent"
+    },
+    "li-4437197588": {
+      "title": "Business Product Manager - Payment Gateway, ShopeePay",
+      "company": "Monee",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4437197588",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:41.224463+00:00",
+      "status": "sent"
+    },
+    "li-4409286273": {
+      "title": "Software Engineer",
+      "company": "NTT DATA, Inc.",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4409286273",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:42.396011+00:00",
+      "status": "sent"
+    },
+    "li-4409293060": {
+      "title": "Backend Developer",
+      "company": "NTT DATA, Inc.",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4409293060",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:43.754579+00:00",
+      "status": "sent"
+    },
+    "li-4505875464": {
+      "title": "Vuejs / Nuxtjs Dev (Talent IT)",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505875464",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:45.003833+00:00",
+      "status": "sent"
+    },
+    "li-4506208760": {
+      "title": "AI Engineer",
+      "company": "Diksha Technologies",
+      "location": "Gambir, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506208760",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:46.208681+00:00",
+      "status": "sent"
+    },
+    "li-4505866752": {
+      "title": "Android Kotlin & Java Dev ( Tech IT )",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505866752",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:47.408975+00:00",
+      "status": "sent"
+    },
+    "li-4505091021": {
+      "title": "Dotnet Developer",
+      "company": "Diksha Technologies",
+      "location": "Gambir, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505091021",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:48.616670+00:00",
+      "status": "sent"
+    },
+    "li-4505841261": {
+      "title": "Java Developer (Spring Boot)",
+      "company": "ONE INDONESIA",
+      "location": "Tebet, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505841261",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:50.024534+00:00",
+      "status": "sent"
+    },
+    "li-4505896862": {
+      "title": "System Analyst",
+      "company": "TechTiera Corporation",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505896862",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:51.277339+00:00",
+      "status": "sent"
+    },
+    "li-4505861774": {
+      "title": "Production Support Engineer (Jakarta)",
+      "company": "Orange Logic",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505861774",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:52.537495+00:00",
+      "status": "sent"
+    },
+    "li-4496463043": {
+      "title": "Field Application Engineer, PQ",
+      "company": "Eaton",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496463043",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:53.684465+00:00",
+      "status": "sent"
+    },
+    "li-4505085152": {
+      "title": "System Analyst",
+      "company": "Mekari",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505085152",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:54.873043+00:00",
+      "status": "sent"
+    },
+    "li-4497414376": {
+      "title": "Services Operations Systems Engineer",
+      "company": "Packet Systems Indonesia",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497414376",
+      "date_posted": "2026-12-29",
+      "first_seen": "2026-12-29T14:10:56.451174+00:00",
       "status": "sent"
     }
   }
