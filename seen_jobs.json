@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T21:39:38.963618+00:00",
-  "total_seen": 1070,
+  "last_updated": "2026-12-30T04:00:01.439672+00:00",
+  "total_seen": 1076,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9700,6 +9700,66 @@
       "job_url": "https://www.linkedin.com/jobs/view/4506219636",
       "date_posted": "2026-12-29",
       "first_seen": "2026-12-29T21:39:38.950295+00:00",
+      "status": "sent"
+    },
+    "li-4506275785": {
+      "title": "Fullstack Developer (React, Java spring boot)",
+      "company": "PT IDstar Cipta Teknologi (IDstar)",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506275785",
+      "date_posted": "2026-12-30",
+      "first_seen": "2026-12-30T03:59:54.683385+00:00",
+      "status": "sent"
+    },
+    "li-4506273854": {
+      "title": "Dotnet Dev (.NET)",
+      "company": "PT Amber Solusi Internasional",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506273854",
+      "date_posted": "2026-12-30",
+      "first_seen": "2026-12-30T03:59:55.776936+00:00",
+      "status": "sent"
+    },
+    "li-4502092139": {
+      "title": "Mobile Application Developer",
+      "company": "Samjin Research Indonesia",
+      "location": "Tanah Abang, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4502092139",
+      "date_posted": "2026-12-30",
+      "first_seen": "2026-12-30T03:59:57.459278+00:00",
+      "status": "sent"
+    },
+    "li-4506268999": {
+      "title": "ETL Dev",
+      "company": "Insura Media Solusi",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506268999",
+      "date_posted": "2026-12-30",
+      "first_seen": "2026-12-30T03:59:59.070727+00:00",
+      "status": "sent"
+    },
+    "li-4506274959": {
+      "title": "(3012) Technical Project Manager",
+      "company": "PT Amber Solusi Internasional",
+      "location": "Kelapa Gading, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506274959",
+      "date_posted": "2026-12-30",
+      "first_seen": "2026-12-30T04:00:00.243021+00:00",
+      "status": "sent"
+    },
+    "li-4506291291": {
+      "title": "IT Project Manager",
+      "company": "AVOWS CONSULTING LIMITED",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506291291",
+      "date_posted": "2026-12-30",
+      "first_seen": "2026-12-30T04:00:01.430955+00:00",
       "status": "sent"
     }
   }
