@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T09:57:16.971670+00:00",
-  "total_seen": 1093,
+  "last_updated": "2026-12-31T19:12:41.190576+00:00",
+  "total_seen": 1097,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9930,6 +9930,46 @@
       "job_url": "https://www.linkedin.com/jobs/view/4506596861",
       "date_posted": "2026-12-31",
       "first_seen": "2026-12-31T09:57:16.962031+00:00",
+      "status": "sent"
+    },
+    "li-4506755274": {
+      "title": "Software Engineer (Payment Network) - Global Payment - Indonesia",
+      "company": "ByteDance",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506755274",
+      "date_posted": "2026-12-31",
+      "first_seen": "2026-12-31T19:12:37.445536+00:00",
+      "status": "sent"
+    },
+    "li-4498724104": {
+      "title": "T&T Consultant - ETP As Service/Operate (SAP Datasphere) - ID",
+      "company": "Deloitte",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498724104",
+      "date_posted": "2026-12-31",
+      "first_seen": "2026-12-31T19:12:38.633540+00:00",
+      "status": "sent"
+    },
+    "li-4252939391": {
+      "title": "Data Engineer & Analytics",
+      "company": "Kredivo Group",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4252939391",
+      "date_posted": "2026-12-31",
+      "first_seen": "2026-12-31T19:12:39.926315+00:00",
+      "status": "sent"
+    },
+    "li-4507813622": {
+      "title": "Backend Developer Golang",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Tanah Abang, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507813622",
+      "date_posted": "2026-12-31",
+      "first_seen": "2026-12-31T19:12:41.181742+00:00",
       "status": "sent"
     }
   }
