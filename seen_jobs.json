@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T10:27:00.824487+00:00",
-  "total_seen": 1101,
+  "last_updated": "2027-01-01T19:12:05.355540+00:00",
+  "total_seen": 1106,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -10010,6 +10010,56 @@
       "job_url": "https://www.linkedin.com/jobs/view/4418723238",
       "date_posted": "2027-01-01",
       "first_seen": "2027-01-01T10:27:00.816921+00:00",
+      "status": "sent"
+    },
+    "li-4483838508": {
+      "title": "Systems Engineer (Storage)",
+      "company": "Packet Systems Indonesia",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4483838508",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T19:12:01.419604+00:00",
+      "status": "rejected"
+    },
+    "li-4491857500": {
+      "title": "T&T Consultant - AMS (SAP IM/PS) - SEA",
+      "company": "Deloitte",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491857500",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T19:12:01.783953+00:00",
+      "status": "sent"
+    },
+    "li-4507923012": {
+      "title": "Junior Software Developer",
+      "company": "PT",
+      "location": "Kembangan, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507923012",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T19:12:03.000412+00:00",
+      "status": "sent"
+    },
+    "li-4412747280": {
+      "title": ".NET Full Stack Developer (Project Based)",
+      "company": "Meratus Group",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4412747280",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T19:12:04.204826+00:00",
+      "status": "sent"
+    },
+    "li-4491306863": {
+      "title": "Solution Associate (AI Expertise)",
+      "company": "SAP",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491306863",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T19:12:05.343909+00:00",
       "status": "sent"
     }
   }
