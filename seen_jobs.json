@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T19:12:41.190576+00:00",
-  "total_seen": 1097,
+  "last_updated": "2027-01-01T10:27:00.824487+00:00",
+  "total_seen": 1101,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -9970,6 +9970,46 @@
       "job_url": "https://www.linkedin.com/jobs/view/4507813622",
       "date_posted": "2026-12-31",
       "first_seen": "2026-12-31T19:12:41.181742+00:00",
+      "status": "sent"
+    },
+    "li-4491372952": {
+      "title": "SharePoint & Power Platform Developer",
+      "company": "Avanade",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491372952",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T10:26:58.293973+00:00",
+      "status": "rejected"
+    },
+    "li-4506788208": {
+      "title": "Product Manager (Affiliate)",
+      "company": "Blibli",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506788208",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T10:26:58.551874+00:00",
+      "status": "sent"
+    },
+    "li-4491792985": {
+      "title": "Product Analyst – Flight Post Booking (1 year contract)",
+      "company": "Traveloka",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491792985",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T10:26:59.685262+00:00",
+      "status": "sent"
+    },
+    "li-4418723238": {
+      "title": "Security Managed Services Engineer (L1)",
+      "company": "NTT DATA, Inc.",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4418723238",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-01T10:27:00.816921+00:00",
       "status": "sent"
     }
   }
