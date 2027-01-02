@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T19:12:05.355540+00:00",
-  "total_seen": 1106,
+  "last_updated": "2027-01-02T01:45:41.408669+00:00",
+  "total_seen": 1107,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -10060,6 +10060,16 @@
       "job_url": "https://www.linkedin.com/jobs/view/4491306863",
       "date_posted": "2027-01-01",
       "first_seen": "2027-01-01T19:12:05.343909+00:00",
+      "status": "sent"
+    },
+    "li-4507109696": {
+      "title": "Finance Data Analyst",
+      "company": "Akulaku Group",
+      "location": "Jakarta, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507109696",
+      "date_posted": "2027-01-01",
+      "first_seen": "2027-01-02T01:45:41.396698+00:00",
       "status": "sent"
     }
   }
