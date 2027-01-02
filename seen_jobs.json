@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02T01:45:41.408669+00:00",
-  "total_seen": 1107,
+  "last_updated": "2027-01-02T09:44:08.409039+00:00",
+  "total_seen": 1110,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -10070,6 +10070,36 @@
       "job_url": "https://www.linkedin.com/jobs/view/4507109696",
       "date_posted": "2027-01-01",
       "first_seen": "2027-01-02T01:45:41.396698+00:00",
+      "status": "sent"
+    },
+    "li-4507129463": {
+      "title": "Data Engineer - FinTech & GCP (Proficient in English)",
+      "company": "Nityo Infotech Indonesia",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507129463",
+      "date_posted": "2027-01-02",
+      "first_seen": "2027-01-02T09:44:05.942158+00:00",
+      "status": "sent"
+    },
+    "in-ac206f89ca528549": {
+      "title": "Guru Coding & AI",
+      "company": "Axioma Education",
+      "location": "Tangerang, JW, Indonesia",
+      "site": "indeed",
+      "job_url": "https://id.indeed.com/viewjob?jk=ac206f89ca528549",
+      "date_posted": "2027-01-02",
+      "first_seen": "2027-01-02T09:44:07.128282+00:00",
+      "status": "sent"
+    },
+    "li-4507136031": {
+      "title": "Enterprise Resources Planning Implementation Consultant ( ERP/ MRP Business System Analyst - Manufacture )",
+      "company": "MSBU Konsultan",
+      "location": "Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507136031",
+      "date_posted": "2027-01-02",
+      "first_seen": "2027-01-02T09:44:08.400871+00:00",
       "status": "sent"
     }
   }
