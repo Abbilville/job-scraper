@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02T09:44:08.409039+00:00",
-  "total_seen": 1110,
+  "last_updated": "2027-01-02T17:39:25.782913+00:00",
+  "total_seen": 1113,
   "jobs": {
     "li-4421796481": {
       "title": "Business Consulting Finance (FSO) - Junior Consultant",
@@ -10100,6 +10100,36 @@
       "job_url": "https://www.linkedin.com/jobs/view/4507136031",
       "date_posted": "2027-01-02",
       "first_seen": "2027-01-02T09:44:08.400871+00:00",
+      "status": "sent"
+    },
+    "li-4492893296": {
+      "title": "Business Analyst",
+      "company": "DXC Technology",
+      "location": "Jakarta Metropolitan Area",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4492893296",
+      "date_posted": "2027-01-02",
+      "first_seen": "2027-01-02T17:39:23.688877+00:00",
+      "status": "rejected"
+    },
+    "li-4507989746": {
+      "title": "Frontend Reactjs Nextjs (S1)",
+      "company": "Entrepreneur Trust Digital | Entrust Digital",
+      "location": "Tanah Abang, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507989746",
+      "date_posted": "2027-01-02",
+      "first_seen": "2027-01-02T17:39:23.875033+00:00",
+      "status": "sent"
+    },
+    "li-4493236082": {
+      "title": "Integration DevOps Engineer",
+      "company": "Thales",
+      "location": "Gambir, Jakarta, Indonesia",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4493236082",
+      "date_posted": "2027-01-02",
+      "first_seen": "2027-01-02T17:39:25.773656+00:00",
       "status": "sent"
     }
   }
